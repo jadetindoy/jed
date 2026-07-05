@@ -1,0 +1,4004 @@
+{
+  "scenarios": [
+    {
+      "id": 1,
+      "prompt": {
+        "text": "I'm hungry.",
+        "replies": [
+          {
+            "text": "What would you like to eat?",
+            "replies": [
+              {
+                "text": "Pizza.",
+                "replies": [
+                  {
+                    "text": "Great choice! Let's order pepperoni.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Burger.",
+                "replies": [
+                  {
+                    "text": "Classic cheeseburger coming up!",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Sushi.",
+                "replies": [
+                  {
+                    "text": "Fresh salmon rolls sound perfect.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "prompt": {
+        "text": "I want to travel.",
+        "replies": [
+          {
+            "text": "Where do you want to go?",
+            "replies": [
+              {
+                "text": "Beach.",
+                "replies": [
+                  {
+                    "text": "Maldives is beautiful!",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Mountains.",
+                "replies": [
+                  {
+                    "text": "Swiss Alps are amazing.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "City.",
+                "replies": [
+                  {
+                    "text": "Tokyo is vibrant.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "prompt": {
+        "text": "I need a new phone.",
+        "replies": [
+          {
+            "text": "What's your budget?",
+            "replies": [
+              {
+                "text": "Premium.",
+                "replies": [
+                  {
+                    "text": "Get iPhone 15 Pro.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Mid-range.",
+                "replies": [
+                  {
+                    "text": "Google Pixel 8 is great.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Budget.",
+                "replies": [
+                  {
+                    "text": "Xiaomi Redmi Note.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "prompt": {
+        "text": "I want to watch a movie.",
+        "replies": [
+          {
+            "text": "What genre?",
+            "replies": [
+              {
+                "text": "Action.",
+                "replies": [
+                  {
+                    "text": "Watch John Wick.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Comedy.",
+                "replies": [
+                  {
+                    "text": "Try The Hangover.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Horror.",
+                "replies": [
+                  {
+                    "text": "Hereditary is scary.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "prompt": {
+        "text": "I want to exercise.",
+        "replies": [
+          {
+            "text": "What's your goal?",
+            "replies": [
+              {
+                "text": "Lose weight.",
+                "replies": [
+                  {
+                    "text": "Try HIIT training.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Build muscle.",
+                "replies": [
+                  {
+                    "text": "Focus on strength training.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Stay fit.",
+                "replies": [
+                  {
+                    "text": "Yoga is perfect.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "prompt": {
+        "text": "I want to learn coding.",
+        "replies": [
+          {
+            "text": "Which language?",
+            "replies": [
+              {
+                "text": "Python.",
+                "replies": [
+                  {
+                    "text": "Great for beginners.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "JavaScript.",
+                "replies": [
+                  {
+                    "text": "Perfect for web dev.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Java.",
+                "replies": [
+                  {
+                    "text": "Good for enterprise apps.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "prompt": {
+        "text": "I want to buy a car.",
+        "replies": [
+          {
+            "text": "What type of car?",
+            "replies": [
+              {
+                "text": "Electric.",
+                "replies": [
+                  {
+                    "text": "Tesla is the best.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Hybrid.",
+                "replies": [
+                  {
+                    "text": "Toyota Prius is reliable.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Petrol.",
+                "replies": [
+                  {
+                    "text": "Honda Civic is efficient.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "prompt": {
+        "text": "I want to read a book.",
+        "replies": [
+          {
+            "text": "What genre?",
+            "replies": [
+              {
+                "text": "Fiction.",
+                "replies": [
+                  {
+                    "text": "Read The Alchemist.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Non-fiction.",
+                "replies": [
+                  {
+                    "text": "Atomic Habits is great.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Sci-fi.",
+                "replies": [
+                  {
+                    "text": "Dune is a masterpiece.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "prompt": {
+        "text": "I want to buy a gift.",
+        "replies": [
+          {
+            "text": "Who is it for?",
+            "replies": [
+              {
+                "text": "My mom.",
+                "replies": [
+                  {
+                    "text": "Flowers and chocolates.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "My dad.",
+                "replies": [
+                  {
+                    "text": "A watch or tie.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "My friend.",
+                "replies": [
+                  {
+                    "text": "Gift card is safe.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "prompt": {
+        "text": "I want to cook something.",
+        "replies": [
+          {
+            "text": "What cuisine?",
+            "replies": [
+              {
+                "text": "Italian.",
+                "replies": [
+                  {
+                    "text": "Make pasta carbonara.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Chinese.",
+                "replies": [
+                  {
+                    "text": "Stir fry is easy.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Mexican.",
+                "replies": [
+                  {
+                    "text": "Tacos are delicious.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "prompt": {
+        "text": "I want to start a business.",
+        "replies": [
+          {
+            "text": "What type of business?",
+            "replies": [
+              {
+                "text": "Online store.",
+                "replies": [
+                  {
+                    "text": "Use Shopify.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Service.",
+                "replies": [
+                  {
+                    "text": "Consulting works well.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Restaurant.",
+                "replies": [
+                  {
+                    "text": "Unique food concepts win.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "prompt": {
+        "text": "I want to learn a language.",
+        "replies": [
+          {
+            "text": "Which language?",
+            "replies": [
+              {
+                "text": "Spanish.",
+                "replies": [
+                  {
+                    "text": "Use Duolingo daily.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "French.",
+                "replies": [
+                  {
+                    "text": "Practice with podcasts.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Japanese.",
+                "replies": [
+                  {
+                    "text": "Start with hiragana.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "prompt": {
+        "text": "I want to invest money.",
+        "replies": [
+          {
+            "text": "What's your risk tolerance?",
+            "replies": [
+              {
+                "text": "High.",
+                "replies": [
+                  {
+                    "text": "Stocks and crypto.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Medium.",
+                "replies": [
+                  {
+                    "text": "Mutual funds.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Low.",
+                "replies": [
+                  {
+                    "text": "Bonds and fixed deposits.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 14,
+      "prompt": {
+        "text": "I want to renovate my house.",
+        "replies": [
+          {
+            "text": "Which room?",
+            "replies": [
+              {
+                "text": "Kitchen.",
+                "replies": [
+                  {
+                    "text": "Modern kitchen is trendy.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Bathroom.",
+                "replies": [
+                  {
+                    "text": "Spa-like bathroom.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Bedroom.",
+                "replies": [
+                  {
+                    "text": "Minimalist design.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 15,
+      "prompt": {
+        "text": "I want to find a job.",
+        "replies": [
+          {
+            "text": "What industry?",
+            "replies": [
+              {
+                "text": "Tech.",
+                "replies": [
+                  {
+                    "text": "Update your LinkedIn.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Finance.",
+                "replies": [
+                  {
+                    "text": "Apply to banks.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Healthcare.",
+                "replies": [
+                  {
+                    "text": "Hospitals are hiring.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 16,
+      "prompt": {
+        "text": "I want to start a blog.",
+        "replies": [
+          {
+            "text": "What topic?",
+            "replies": [
+              {
+                "text": "Fashion.",
+                "replies": [
+                  {
+                    "text": "Share outfit ideas.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Tech.",
+                "replies": [
+                  {
+                    "text": "Review gadgets.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Travel.",
+                "replies": [
+                  {
+                    "text": "Share your journeys.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 17,
+      "prompt": {
+        "text": "I want to plan a party.",
+        "replies": [
+          {
+            "text": "What kind of party?",
+            "replies": [
+              {
+                "text": "Birthday.",
+                "replies": [
+                  {
+                    "text": "Bake a cake.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Wedding.",
+                "replies": [
+                  {
+                    "text": "Hire a planner.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Surprise.",
+                "replies": [
+                  {
+                    "text": "Keep it secret!",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 18,
+      "prompt": {
+        "text": "I want to reduce stress.",
+        "replies": [
+          {
+            "text": "How do you prefer?",
+            "replies": [
+              {
+                "text": "Meditation.",
+                "replies": [
+                  {
+                    "text": "Try Headspace app.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Exercise.",
+                "replies": [
+                  {
+                    "text": "Run 30 mins daily.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Music.",
+                "replies": [
+                  {
+                    "text": "Listen to lo-fi.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 19,
+      "prompt": {
+        "text": "I want to adopt a pet.",
+        "replies": [
+          {
+            "text": "Which pet?",
+            "replies": [
+              {
+                "text": "Dog.",
+                "replies": [
+                  {
+                    "text": "Labradors are friendly.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Cat.",
+                "replies": [
+                  {
+                    "text": "Persian cats are calm.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Bird.",
+                "replies": [
+                  {
+                    "text": "Parrots are playful.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 20,
+      "prompt": {
+        "text": "I want to grow vegetables.",
+        "replies": [
+          {
+            "text": "What do you want to grow?",
+            "replies": [
+              {
+                "text": "Tomatoes.",
+                "replies": [
+                  {
+                    "text": "They grow quickly.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Carrots.",
+                "replies": [
+                  {
+                    "text": "Need deep soil.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Spinach.",
+                "replies": [
+                  {
+                    "text": "Grows in partial shade.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 21,
+      "prompt": {
+        "text": "I want to buy a house.",
+        "replies": [
+          {
+            "text": "What location?",
+            "replies": [
+              {
+                "text": "City center.",
+                "replies": [
+                  {
+                    "text": "High demand area.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Suburbs.",
+                "replies": [
+                  {
+                    "text": "Good for families.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Countryside.",
+                "replies": [
+                  {
+                    "text": "Peaceful and quiet.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 22,
+      "prompt": {
+        "text": "I want to learn guitar.",
+        "replies": [
+          {
+            "text": "Acoustic or electric?",
+            "replies": [
+              {
+                "text": "Acoustic.",
+                "replies": [
+                  {
+                    "text": "Start with simple chords.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Electric.",
+                "replies": [
+                  {
+                    "text": "Great for rock music.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Bass.",
+                "replies": [
+                  {
+                    "text": "Plays the rhythm.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 23,
+      "prompt": {
+        "text": "I want to visit a museum.",
+        "replies": [
+          {
+            "text": "Which type?",
+            "replies": [
+              {
+                "text": "Art.",
+                "replies": [
+                  {
+                    "text": "Louvre is amazing.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "History.",
+                "replies": [
+                  {
+                    "text": "British Museum.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Science.",
+                "replies": [
+                  {
+                    "text": "Science Museum in London.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 24,
+      "prompt": {
+        "text": "I want to plan a wedding.",
+        "replies": [
+          {
+            "text": "What size wedding?",
+            "replies": [
+              {
+                "text": "Large.",
+                "replies": [
+                  {
+                    "text": "Grand hotel venue.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Small.",
+                "replies": [
+                  {
+                    "text": "Garden ceremony.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Destination.",
+                "replies": [
+                  {
+                    "text": "Beach in Bali.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 25,
+      "prompt": {
+        "text": "I want to start a podcast.",
+        "replies": [
+          {
+            "text": "What topic?",
+            "replies": [
+              {
+                "text": "Comedy.",
+                "replies": [
+                  {
+                    "text": "Make people laugh.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Education.",
+                "replies": [
+                  {
+                    "text": "Teach something new.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "True crime.",
+                "replies": [
+                  {
+                    "text": "Very popular niche.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 26,
+      "prompt": {
+        "text": "I want to visit a theme park.",
+        "replies": [
+          {
+            "text": "Which park?",
+            "replies": [
+              {
+                "text": "Disneyland.",
+                "replies": [
+                  {
+                    "text": "Magical experience.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Universal Studios.",
+                "replies": [
+                  {
+                    "text": "Movie-themed rides.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Water park.",
+                "replies": [
+                  {
+                    "text": "Refreshing on hot days.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 27,
+      "prompt": {
+        "text": "I want to learn photography.",
+        "replies": [
+          {
+            "text": "What type of photography?",
+            "replies": [
+              {
+                "text": "Portrait.",
+                "replies": [
+                  {
+                    "text": "Use prime lens.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Landscape.",
+                "replies": [
+                  {
+                    "text": "Wide-angle shots.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Wildlife.",
+                "replies": [
+                  {
+                    "text": "Need telephoto lens.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 28,
+      "prompt": {
+        "text": "I want to go camping.",
+        "replies": [
+          {
+            "text": "Where to camp?",
+            "replies": [
+              {
+                "text": "Forest.",
+                "replies": [
+                  {
+                    "text": "Camp near a lake.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Beach.",
+                "replies": [
+                  {
+                    "text": "Sunset views.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Mountains.",
+                "replies": [
+                  {
+                    "text": "Chilly at night.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 29,
+      "prompt": {
+        "text": "I want to improve my sleep.",
+        "replies": [
+          {
+            "text": "What's the issue?",
+            "replies": [
+              {
+                "text": "Can't fall asleep.",
+                "replies": [
+                  {
+                    "text": "Try white noise.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Can't stay asleep.",
+                "replies": [
+                  {
+                    "text": "Avoid caffeine.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Nightmares.",
+                "replies": [
+                  {
+                    "text": "Relax before bed.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 30,
+      "prompt": {
+        "text": "I want to make new friends.",
+        "replies": [
+          {
+            "text": "Where to meet?",
+            "replies": [
+              {
+                "text": "At work.",
+                "replies": [
+                  {
+                    "text": "Coffee breaks help.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Online.",
+                "replies": [
+                  {
+                    "text": "Facebook groups.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Hobbies.",
+                "replies": [
+                  {
+                    "text": "Join a club.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 31,
+      "prompt": {
+        "text": "I want to start a YouTube channel.",
+        "replies": [
+          {
+            "text": "What niche?",
+            "replies": [
+              {
+                "text": "Gaming.",
+                "replies": [
+                  {
+                    "text": "Play popular games.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Food.",
+                "replies": [
+                  {
+                    "text": "Recipe videos.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Vlogs.",
+                "replies": [
+                  {
+                    "text": "Share daily life.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 32,
+      "prompt": {
+        "text": "I want to improve my memory.",
+        "replies": [
+          {
+            "text": "Which method?",
+            "replies": [
+              {
+                "text": "Read more.",
+                "replies": [
+                  {
+                    "text": "Summarize what you read.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Mind games.",
+                "replies": [
+                  {
+                    "text": "Puzzles help.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Meditation.",
+                "replies": [
+                  {
+                    "text": "Improves focus.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 33,
+      "prompt": {
+        "text": "I want to learn to draw.",
+        "replies": [
+          {
+            "text": "What style?",
+            "replies": [
+              {
+                "text": "Portrait.",
+                "replies": [
+                  {
+                    "text": "Practice facial features.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Cartoon.",
+                "replies": [
+                  {
+                    "text": "Exaggerate expressions.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Abstract.",
+                "replies": [
+                  {
+                    "text": "Express emotions.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 34,
+      "prompt": {
+        "text": "I want to write a book.",
+        "replies": [
+          {
+            "text": "What genre?",
+            "replies": [
+              {
+                "text": "Fiction.",
+                "replies": [
+                  {
+                    "text": "Create compelling characters.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Biography.",
+                "replies": [
+                  {
+                    "text": "Write about your life.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Self-help.",
+                "replies": [
+                  {
+                    "text": "Share life lessons.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 35,
+      "prompt": {
+        "text": "I want to learn gardening.",
+        "replies": [
+          {
+            "text": "Indoor or outdoor?",
+            "replies": [
+              {
+                "text": "Indoor.",
+                "replies": [
+                  {
+                    "text": "Succulents are easy.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Outdoor.",
+                "replies": [
+                  {
+                    "text": "Flower garden.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Balcony.",
+                "replies": [
+                  {
+                    "text": "Herbs like basil.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 36,
+      "prompt": {
+        "text": "I want to learn to dance.",
+        "replies": [
+          {
+            "text": "Which dance style?",
+            "replies": [
+              {
+                "text": "Ballet.",
+                "replies": [
+                  {
+                    "text": "Elegant and graceful.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Hip-hop.",
+                "replies": [
+                  {
+                    "text": "High energy.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Salsa.",
+                "replies": [
+                  {
+                    "text": "Great for parties.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 37,
+      "prompt": {
+        "text": "I want to study abroad.",
+        "replies": [
+          {
+            "text": "Which country?",
+            "replies": [
+              {
+                "text": "USA.",
+                "replies": [
+                  {
+                    "text": "Harvard is top.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "UK.",
+                "replies": [
+                  {
+                    "text": "Oxford has history.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Australia.",
+                "replies": [
+                  {
+                    "text": "Great weather.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 38,
+      "prompt": {
+        "text": "I want to learn economics.",
+        "replies": [
+          {
+            "text": "Micro or Macro?",
+            "replies": [
+              {
+                "text": "Microeconomics.",
+                "replies": [
+                  {
+                    "text": "Study markets.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Macroeconomics.",
+                "replies": [
+                  {
+                    "text": "Study economies.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Both.",
+                "replies": [
+                  {
+                    "text": "Balanced understanding.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 39,
+      "prompt": {
+        "text": "I want to learn data science.",
+        "replies": [
+          {
+            "text": "Focus area?",
+            "replies": [
+              {
+                "text": "Machine learning.",
+                "replies": [
+                  {
+                    "text": "Scikit-learn library.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Data analysis.",
+                "replies": [
+                  {
+                    "text": "Pandas and SQL.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Visualization.",
+                "replies": [
+                  {
+                    "text": "Tableau is great.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 40,
+      "prompt": {
+        "text": "I want to start a non-profit.",
+        "replies": [
+          {
+            "text": "What cause?",
+            "replies": [
+              {
+                "text": "Education.",
+                "replies": [
+                  {
+                    "text": "Teach children.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Environment.",
+                "replies": [
+                  {
+                    "text": "Clean oceans.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Health.",
+                "replies": [
+                  {
+                    "text": "Cancer research.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 41,
+      "prompt": {
+        "text": "I want to build a website.",
+        "replies": [
+          {
+            "text": "What type?",
+            "replies": [
+              {
+                "text": "Portfolio.",
+                "replies": [
+                  {
+                    "text": "Show your work.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Blog.",
+                "replies": [
+                  {
+                    "text": "Use WordPress.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "E-commerce.",
+                "replies": [
+                  {
+                    "text": "Use WooCommerce.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 42,
+      "prompt": {
+        "text": "I want to learn ethical hacking.",
+        "replies": [
+          {
+            "text": "Start with basics?",
+            "replies": [
+              {
+                "text": "Networking.",
+                "replies": [
+                  {
+                    "text": "Learn TCP/IP.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Linux.",
+                "replies": [
+                  {
+                    "text": "Use Kali Linux.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Scripting.",
+                "replies": [
+                  {
+                    "text": "Python for security.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 43,
+      "prompt": {
+        "text": "I want to learn investing in stocks.",
+        "replies": [
+          {
+            "text": "What's your strategy?",
+            "replies": [
+              {
+                "text": "Long-term.",
+                "replies": [
+                  {
+                    "text": "Index funds work.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Trading.",
+                "replies": [
+                  {
+                    "text": "Learn technical analysis.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Dividends.",
+                "replies": [
+                  {
+                    "text": "Passive income.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 44,
+      "prompt": {
+        "text": "I want to learn public speaking.",
+        "replies": [
+          {
+            "text": "What's your fear?",
+            "replies": [
+              {
+                "text": "Stage fright.",
+                "replies": [
+                  {
+                    "text": "Practice in front of mirror.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Forgetting lines.",
+                "replies": [
+                  {
+                    "text": "Use bullet points.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Engaging audience.",
+                "replies": [
+                  {
+                    "text": "Ask questions.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 45,
+      "prompt": {
+        "text": "I want to learn chess.",
+        "replies": [
+          {
+            "text": "Level?",
+            "replies": [
+              {
+                "text": "Beginner.",
+                "replies": [
+                  {
+                    "text": "Learn piece moves.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Intermediate.",
+                "replies": [
+                  {
+                    "text": "Study openings.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Advanced.",
+                "replies": [
+                  {
+                    "text": "Analyze grandmaster games.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 46,
+      "prompt": {
+        "text": "I want to learn singing.",
+        "replies": [
+          {
+            "text": "What genre?",
+            "replies": [
+              {
+                "text": "Classical.",
+                "replies": [
+                  {
+                    "text": "Focus on breathing.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Pop.",
+                "replies": [
+                  {
+                    "text": "Learn vocal runs.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Jazz.",
+                "replies": [
+                  {
+                    "text": "Scat singing.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 47,
+      "prompt": {
+        "text": "I want to learn to code games.",
+        "replies": [
+          {
+            "text": "Which engine?",
+            "replies": [
+              {
+                "text": "Unity.",
+                "replies": [
+                  {
+                    "text": "C# is required.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Unreal.",
+                "replies": [
+                  {
+                    "text": "Blueprints are visual.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Godot.",
+                "replies": [
+                  {
+                    "text": "Open source.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 48,
+      "prompt": {
+        "text": "I want to learn blockchain.",
+        "replies": [
+          {
+            "text": "Which aspect?",
+            "replies": [
+              {
+                "text": "Cryptocurrency.",
+                "replies": [
+                  {
+                    "text": "Bitcoin and Ethereum.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Smart contracts.",
+                "replies": [
+                  {
+                    "text": "Learn Solidity.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Web3.",
+                "replies": [
+                  {
+                    "text": "Decentralized apps.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 49,
+      "prompt": {
+        "text": "I want to learn cooking.",
+        "replies": [
+          {
+            "text": "What dish?",
+            "replies": [
+              {
+                "text": "Breakfast.",
+                "replies": [
+                  {
+                    "text": "Eggs and toast.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Lunch.",
+                "replies": [
+                  {
+                    "text": "Salad and soup.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Dinner.",
+                "replies": [
+                  {
+                    "text": "Steak and potatoes.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 50,
+      "prompt": {
+        "text": "I want to learn to meditate.",
+        "replies": [
+          {
+            "text": "Which type?",
+            "replies": [
+              {
+                "text": "Mindfulness.",
+                "replies": [
+                  {
+                    "text": "Focus on breathing.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Transcendental.",
+                "replies": [
+                  {
+                    "text": "Use mantras.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Guided.",
+                "replies": [
+                  {
+                    "text": "Use apps.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 51,
+      "prompt": {
+        "text": "I want to learn a new skill.",
+        "replies": [
+          {
+            "text": "What skill?",
+            "replies": [
+              {
+                "text": "Knitting.",
+                "replies": [
+                  {
+                    "text": "Start with scarves.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Woodworking.",
+                "replies": [
+                  {
+                    "text": "Make a table.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Pottery.",
+                "replies": [
+                  {
+                    "text": "Make bowls.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 52,
+      "prompt": {
+        "text": "I want to improve my focus.",
+        "replies": [
+          {
+            "text": "What distracts you?",
+            "replies": [
+              {
+                "text": "Phone.",
+                "replies": [
+                  {
+                    "text": "Put it away.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Social media.",
+                "replies": [
+                  {
+                    "text": "Use blockers.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Noise.",
+                "replies": [
+                  {
+                    "text": "Use headphones.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 53,
+      "prompt": {
+        "text": "I want to learn to speed read.",
+        "replies": [
+          {
+            "text": "What's your reading speed?",
+            "replies": [
+              {
+                "text": "Slow.",
+                "replies": [
+                  {
+                    "text": "Practice chunking.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Medium.",
+                "replies": [
+                  {
+                    "text": "Reduce subvocalization.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Fast.",
+                "replies": [
+                  {
+                    "text": "Keep practicing.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 54,
+      "prompt": {
+        "text": "I want to learn networking.",
+        "replies": [
+          {
+            "text": "What part?",
+            "replies": [
+              {
+                "text": "Social.",
+                "replies": [
+                  {
+                    "text": "Attend events.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Professional.",
+                "replies": [
+                  {
+                    "text": "Connect on LinkedIn.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Career.",
+                "replies": [
+                  {
+                    "text": "Find mentors.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 55,
+      "prompt": {
+        "text": "I want to learn to be confident.",
+        "replies": [
+          {
+            "text": "What situation?",
+            "replies": [
+              {
+                "text": "At work.",
+                "replies": [
+                  {
+                    "text": "Speak up.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "In socials.",
+                "replies": [
+                  {
+                    "text": "Be yourself.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "In relationships.",
+                "replies": [
+                  {
+                    "text": "Communicate clearly.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 56,
+      "prompt": {
+        "text": "I want to learn to play piano.",
+        "replies": [
+          {
+            "text": "What style?",
+            "replies": [
+              {
+                "text": "Classical.",
+                "replies": [
+                  {
+                    "text": "Start with scales.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Jazz.",
+                "replies": [
+                  {
+                    "text": "Learn chords.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Pop.",
+                "replies": [
+                  {
+                    "text": "Play by ear.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 57,
+      "prompt": {
+        "text": "I want to learn to crochet.",
+        "replies": [
+          {
+            "text": "What to make?",
+            "replies": [
+              {
+                "text": "Sweater.",
+                "replies": [
+                  {
+                    "text": "Use soft yarn.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Hat.",
+                "replies": [
+                  {
+                    "text": "Fast project.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Blanket.",
+                "replies": [
+                  {
+                    "text": "Take your time.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 58,
+      "prompt": {
+        "text": "I want to learn to paint.",
+        "replies": [
+          {
+            "text": "What medium?",
+            "replies": [
+              {
+                "text": "Watercolor.",
+                "replies": [
+                  {
+                    "text": "Blend colors.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Oil.",
+                "replies": [
+                  {
+                    "text": "Use canvas.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Acrylic.",
+                "replies": [
+                  {
+                    "text": "Dries quickly.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 59,
+      "prompt": {
+        "text": "I want to learn to be happy.",
+        "replies": [
+          {
+            "text": "What makes you happy?",
+            "replies": [
+              {
+                "text": "Family.",
+                "replies": [
+                  {
+                    "text": "Spend time with them.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Friends.",
+                "replies": [
+                  {
+                    "text": "Plan outings.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Hobbies.",
+                "replies": [
+                  {
+                    "text": "Do what you love.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 60,
+      "prompt": {
+        "text": "I want to learn to save money.",
+        "replies": [
+          {
+            "text": "What method?",
+            "replies": [
+              {
+                "text": "Budget.",
+                "replies": [
+                  {
+                    "text": "Track expenses.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Invest.",
+                "replies": [
+                  {
+                    "text": "Grow your money.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Cut costs.",
+                "replies": [
+                  {
+                    "text": "Eat at home.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 61,
+      "prompt": {
+        "text": "I want to learn to play drums.",
+        "replies": [
+          {
+            "text": "Acoustic or digital?",
+            "replies": [
+              {
+                "text": "Acoustic.",
+                "replies": [
+                  {
+                    "text": "Loud and powerful.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Digital.",
+                "replies": [
+                  {
+                    "text": "Quiet practice.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Both.",
+                "replies": [
+                  {
+                    "text": "Versatile.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 62,
+      "prompt": {
+        "text": "I want to learn to surf.",
+        "replies": [
+          {
+            "text": "What's your level?",
+            "replies": [
+              {
+                "text": "Beginner.",
+                "replies": [
+                  {
+                    "text": "Start on small waves.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Intermediate.",
+                "replies": [
+                  {
+                    "text": "Try bigger waves.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Advanced.",
+                "replies": [
+                  {
+                    "text": "Pipeline in Hawaii.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 63,
+      "prompt": {
+        "text": "I want to learn to ski.",
+        "replies": [
+          {
+            "text": "Which type?",
+            "replies": [
+              {
+                "text": "Downhill.",
+                "replies": [
+                  {
+                    "text": "Fast and thrilling.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Cross-country.",
+                "replies": [
+                  {
+                    "text": "Great exercise.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Backcountry.",
+                "replies": [
+                  {
+                    "text": "Off-piste adventure.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 64,
+      "prompt": {
+        "text": "I want to learn to code.",
+        "replies": [
+          {
+            "text": "Which language?",
+            "replies": [
+              {
+                "text": "C++",
+                "replies": [
+                  {
+                    "text": "Used in games.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "C#",
+                "replies": [
+                  {
+                    "text": "Used in Unity.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Rust.",
+                "replies": [
+                  {
+                    "text": "Memory safe.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 65,
+      "prompt": {
+        "text": "I want to learn to do magic.",
+        "replies": [
+          {
+            "text": "What type?",
+            "replies": [
+              {
+                "text": "Card tricks.",
+                "replies": [
+                  {
+                    "text": "Learn sleight of hand.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Coin tricks.",
+                "replies": [
+                  {
+                    "text": "Palming is key.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Stage magic.",
+                "replies": [
+                  {
+                    "text": "Large illusions.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 66,
+      "prompt": {
+        "text": "I want to learn to sew.",
+        "replies": [
+          {
+            "text": "What to sew?",
+            "replies": [
+              {
+                "text": "Clothes.",
+                "replies": [
+                  {
+                    "text": "Start with simple patterns.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Curtains.",
+                "replies": [
+                  {
+                    "text": "Quick project.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Quilts.",
+                "replies": [
+                  {
+                    "text": "Takes time.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 67,
+      "prompt": {
+        "text": "I want to learn to bargain.",
+        "replies": [
+          {
+            "text": "Where?",
+            "replies": [
+              {
+                "text": "Market.",
+                "replies": [
+                  {
+                    "text": "Start low.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Online.",
+                "replies": [
+                  {
+                    "text": "Compare prices.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Car dealership.",
+                "replies": [
+                  {
+                    "text": "Know the value.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 68,
+      "prompt": {
+        "text": "I want to learn to bake.",
+        "replies": [
+          {
+            "text": "What to bake?",
+            "replies": [
+              {
+                "text": "Cake.",
+                "replies": [
+                  {
+                    "text": "Chocolate is classic.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Bread.",
+                "replies": [
+                  {
+                    "text": "Sourdough is popular.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Cookies.",
+                "replies": [
+                  {
+                    "text": "Chocolate chip.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 69,
+      "prompt": {
+        "text": "I want to learn to give massages.",
+        "replies": [
+          {
+            "text": "What style?",
+            "replies": [
+              {
+                "text": "Swedish.",
+                "replies": [
+                  {
+                    "text": "Relaxing and gentle.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Deep tissue.",
+                "replies": [
+                  {
+                    "text": "Relieves tension.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Thai.",
+                "replies": [
+                  {
+                    "text": "Yoga-inspired.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 70,
+      "prompt": {
+        "text": "I want to learn to paint nails.",
+        "replies": [
+          {
+            "text": "What design?",
+            "replies": [
+              {
+                "text": "Solid color.",
+                "replies": [
+                  {
+                    "text": "Choose red.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "French.",
+                "replies": [
+                  {
+                    "text": "Elegant look.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Art.",
+                "replies": [
+                  {
+                    "text": "Floral patterns.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 71,
+      "prompt": {
+        "text": "I want to learn to play violin.",
+        "replies": [
+          {
+            "text": "What style?",
+            "replies": [
+              {
+                "text": "Classical.",
+                "replies": [
+                  {
+                    "text": "Practice bowing.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Folk.",
+                "replies": [
+                  {
+                    "text": "Lively tunes.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Jazz.",
+                "replies": [
+                  {
+                    "text": "Improvisation.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 72,
+      "prompt": {
+        "text": "I want to learn to scuba dive.",
+        "replies": [
+          {
+            "text": "Where to dive?",
+            "replies": [
+              {
+                "text": "Tropical.",
+                "replies": [
+                  {
+                    "text": "Great Barrier Reef.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Cave.",
+                "replies": [
+                  {
+                    "text": "Advanced skill.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Shipwreck.",
+                "replies": [
+                  {
+                    "text": "Historical experience.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 73,
+      "prompt": {
+        "text": "I want to learn to do yoga.",
+        "replies": [
+          {
+            "text": "Which type?",
+            "replies": [
+              {
+                "text": "Hatha.",
+                "replies": [
+                  {
+                    "text": "Gentle and slow.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Vinyasa.",
+                "replies": [
+                  {
+                    "text": "Flow with breath.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Ashtanga.",
+                "replies": [
+                  {
+                    "text": "Powerful sequence.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 74,
+      "prompt": {
+        "text": "I want to learn to do makeup.",
+        "replies": [
+          {
+            "text": "What occasion?",
+            "replies": [
+              {
+                "text": "Everyday.",
+                "replies": [
+                  {
+                    "text": "Natural look.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Party.",
+                "replies": [
+                  {
+                    "text": "Bold eyeshadow.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Wedding.",
+                "replies": [
+                  {
+                    "text": "Professional help.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 75,
+      "prompt": {
+        "text": "I want to learn to do calligraphy.",
+        "replies": [
+          {
+            "text": "What style?",
+            "replies": [
+              {
+                "text": "Modern.",
+                "replies": [
+                  {
+                    "text": "Creative and free.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Copperplate.",
+                "replies": [
+                  {
+                    "text": "Traditional and elegant.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Gothic.",
+                "replies": [
+                  {
+                    "text": "Bold and dramatic.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 76,
+      "prompt": {
+        "text": "I want to learn to do archery.",
+        "replies": [
+          {
+            "text": "What bow?",
+            "replies": [
+              {
+                "text": "Recurve.",
+                "replies": [
+                  {
+                    "text": "Olympic style.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Compound.",
+                "replies": [
+                  {
+                    "text": "More powerful.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Longbow.",
+                "replies": [
+                  {
+                    "text": "Traditional.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 77,
+      "prompt": {
+        "text": "I want to learn to do parkour.",
+        "replies": [
+          {
+            "text": "Where to practice?",
+            "replies": [
+              {
+                "text": "Urban.",
+                "replies": [
+                  {
+                    "text": "City obstacles.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Nature.",
+                "replies": [
+                  {
+                    "text": "Forest trails.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Indoor gym.",
+                "replies": [
+                  {
+                    "text": "Safe environment.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 78,
+      "prompt": {
+        "text": "I want to learn to do pottery.",
+        "replies": [
+          {
+            "text": "What to make?",
+            "replies": [
+              {
+                "text": "Mug.",
+                "replies": [
+                  {
+                    "text": "Use wheel.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Bowl.",
+                "replies": [
+                  {
+                    "text": "Functional piece.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Sculpture.",
+                "replies": [
+                  {
+                    "text": "Creative expression.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 79,
+      "prompt": {
+        "text": "I want to learn to do 3D modeling.",
+        "replies": [
+          {
+            "text": "Which software?",
+            "replies": [
+              {
+                "text": "Blender.",
+                "replies": [
+                  {
+                    "text": "Free and powerful.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Maya.",
+                "replies": [
+                  {
+                    "text": "Industry standard.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Cinema 4D.",
+                "replies": [
+                  {
+                    "text": "Great for motion.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 80,
+      "prompt": {
+        "text": "I want to learn to do animation.",
+        "replies": [
+          {
+            "text": "2D or 3D?",
+            "replies": [
+              {
+                "text": "2D.",
+                "replies": [
+                  {
+                    "text": "Use Adobe Animate.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "3D.",
+                "replies": [
+                  {
+                    "text": "Use Blender.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Stop motion.",
+                "replies": [
+                  {
+                    "text": "Use clay figures.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 81,
+      "prompt": {
+        "text": "I want to learn to do gardening.",
+        "replies": [
+          {
+            "text": "What to grow?",
+            "replies": [
+              {
+                "text": "Flowers.",
+                "replies": [
+                  {
+                    "text": "Roses are classic.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Vegetables.",
+                "replies": [
+                  {
+                    "text": "Tomatoes are easy.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Herbs.",
+                "replies": [
+                  {
+                    "text": "Basil and mint.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 82,
+      "prompt": {
+        "text": "I want to learn to do origami.",
+        "replies": [
+          {
+            "text": "What to fold?",
+            "replies": [
+              {
+                "text": "Crane.",
+                "replies": [
+                  {
+                    "text": "Classic design.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Dragon.",
+                "replies": [
+                  {
+                    "text": "Complex but cool.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Flower.",
+                "replies": [
+                  {
+                    "text": "Great for gifts.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 83,
+      "prompt": {
+        "text": "I want to learn to do digital art.",
+        "replies": [
+          {
+            "text": "What style?",
+            "replies": [
+              {
+                "text": "Illustration.",
+                "replies": [
+                  {
+                    "text": "Use Procreate.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Concept art.",
+                "replies": [
+                  {
+                    "text": "For games.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Manga.",
+                "replies": [
+                  {
+                    "text": "Use Clip Studio.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 84,
+      "prompt": {
+        "text": "I want to learn to do leathercraft.",
+        "replies": [
+          {
+            "text": "What to make?",
+            "replies": [
+              {
+                "text": "Wallet.",
+                "replies": [
+                  {
+                    "text": "Good starting project.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Bag.",
+                "replies": [
+                  {
+                    "text": "Takes time.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Belt.",
+                "replies": [
+                  {
+                    "text": "Use sturdy leather.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 85,
+      "prompt": {
+        "text": "I want to learn to do wood carving.",
+        "replies": [
+          {
+            "text": "What to carve?",
+            "replies": [
+              {
+                "text": "Spoon.",
+                "replies": [
+                  {
+                    "text": "Use soft wood.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Animal.",
+                "replies": [
+                  {
+                    "text": "Detailed work.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Masks.",
+                "replies": [
+                  {
+                    "text": "Decorative piece.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 86,
+      "prompt": {
+        "text": "I want to learn to do glass blowing.",
+        "replies": [
+          {
+            "text": "What to create?",
+            "replies": [
+              {
+                "text": "Vase.",
+                "replies": [
+                  {
+                    "text": "Requires skill.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Beads.",
+                "replies": [
+                  {
+                    "text": "Small and easy.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Sculpture.",
+                "replies": [
+                  {
+                    "text": "Artistic pieces.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 87,
+      "prompt": {
+        "text": "I want to learn to do jewelery making.",
+        "replies": [
+          {
+            "text": "What to make?",
+            "replies": [
+              {
+                "text": "Necklace.",
+                "replies": [
+                  {
+                    "text": "Use beads.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Rings.",
+                "replies": [
+                  {
+                    "text": "Metalwork.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Earrings.",
+                "replies": [
+                  {
+                    "text": "Quick project.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 88,
+      "prompt": {
+        "text": "I want to learn to do basket weaving.",
+        "replies": [
+          {
+            "text": "What material?",
+            "replies": [
+              {
+                "text": "Reeds.",
+                "replies": [
+                  {
+                    "text": "Traditional.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Wire.",
+                "replies": [
+                  {
+                    "text": "Modern look.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Fabric.",
+                "replies": [
+                  {
+                    "text": "Colorful patterns.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 89,
+      "prompt": {
+        "text": "I want to learn to do tattooing.",
+        "replies": [
+          {
+            "text": "What design?",
+            "replies": [
+              {
+                "text": "Tribal.",
+                "replies": [
+                  {
+                    "text": "Bold lines.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Realistic.",
+                "replies": [
+                  {
+                    "text": "Detailed shading.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Watercolor.",
+                "replies": [
+                  {
+                    "text": "Soft colors.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 90,
+      "prompt": {
+        "text": "I want to learn to do embroidery.",
+        "replies": [
+          {
+            "text": "What pattern?",
+            "replies": [
+              {
+                "text": "Floral.",
+                "replies": [
+                  {
+                    "text": "Common design.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Geometric.",
+                "replies": [
+                  {
+                    "text": "Modern look.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Landscape.",
+                "replies": [
+                  {
+                    "text": "Complex piece.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 91,
+      "prompt": {
+        "text": "I want to learn to do soap making.",
+        "replies": [
+          {
+            "text": "What type?",
+            "replies": [
+              {
+                "text": "Melt and pour.",
+                "replies": [
+                  {
+                    "text": "Easy for beginners.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Cold process.",
+                "replies": [
+                  {
+                    "text": "From scratch.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Hot process.",
+                "replies": [
+                  {
+                    "text": "Faster curing.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 92,
+      "prompt": {
+        "text": "I want to learn to do candle making.",
+        "replies": [
+          {
+            "text": "What wax?",
+            "replies": [
+              {
+                "text": "Soy.",
+                "replies": [
+                  {
+                    "text": "Eco-friendly.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Beeswax.",
+                "replies": [
+                  {
+                    "text": "Natural aroma.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Paraffin.",
+                "replies": [
+                  {
+                    "text": "Classic choice.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 93,
+      "prompt": {
+        "text": "I want to learn to do brewing.",
+        "replies": [
+          {
+            "text": "What to brew?",
+            "replies": [
+              {
+                "text": "Beer.",
+                "replies": [
+                  {
+                    "text": "Homebrewing kit.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Wine.",
+                "replies": [
+                  {
+                    "text": "Use grape juice.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Kombucha.",
+                "replies": [
+                  {
+                    "text": "Healthy drink.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 94,
+      "prompt": {
+        "text": "I want to learn to do pickling.",
+        "replies": [
+          {
+            "text": "What to pickle?",
+            "replies": [
+              {
+                "text": "Cucumbers.",
+                "replies": [
+                  {
+                    "text": "Classic pickles.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Onions.",
+                "replies": [
+                  {
+                    "text": "Great for burgers.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Eggs.",
+                "replies": [
+                  {
+                    "text": "Unique snack.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 95,
+      "prompt": {
+        "text": "I want to learn to do cheese making.",
+        "replies": [
+          {
+            "text": "What cheese?",
+            "replies": [
+              {
+                "text": "Mozzarella.",
+                "replies": [
+                  {
+                    "text": "Quick and easy.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Cheddar.",
+                "replies": [
+                  {
+                    "text": "Aged cheese.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Brie.",
+                "replies": [
+                  {
+                    "text": "Soft and creamy.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 96,
+      "prompt": {
+        "text": "I want to learn to do baking bread.",
+        "replies": [
+          {
+            "text": "What bread?",
+            "replies": [
+              {
+                "text": "White bread.",
+                "replies": [
+                  {
+                    "text": "Simple recipe.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Whole wheat.",
+                "replies": [
+                  {
+                    "text": "Healthier option.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Sourdough.",
+                "replies": [
+                  {
+                    "text": "Requires starter.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 97,
+      "prompt": {
+        "text": "I want to learn to do decorating cakes.",
+        "replies": [
+          {
+            "text": "What occasion?",
+            "replies": [
+              {
+                "text": "Birthday.",
+                "replies": [
+                  {
+                    "text": "Colorful frosting.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Wedding.",
+                "replies": [
+                  {
+                    "text": "Elegant design.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Holiday.",
+                "replies": [
+                  {
+                    "text": "Themed decorations.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 98,
+      "prompt": {
+        "text": "I want to learn to do floral arrangements.",
+        "replies": [
+          {
+            "text": "What style?",
+            "replies": [
+              {
+                "text": "Bouquet.",
+                "replies": [
+                  {
+                    "text": "Roses and lilies.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Centerpiece.",
+                "replies": [
+                  {
+                    "text": "For tables.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Wreath.",
+                "replies": [
+                  {
+                    "text": "Holiday decor.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 99,
+      "prompt": {
+        "text": "I want to learn to do event planning.",
+        "replies": [
+          {
+            "text": "What event?",
+            "replies": [
+              {
+                "text": "Wedding.",
+                "replies": [
+                  {
+                    "text": "Detailed planning.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Corporate.",
+                "replies": [
+                  {
+                    "text": "Professional setup.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Birthday.",
+                "replies": [
+                  {
+                    "text": "Fun and casual.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 100,
+      "prompt": {
+        "text": "I want to learn to do photography editing.",
+        "replies": [
+          {
+            "text": "What software?",
+            "replies": [
+              {
+                "text": "Lightroom.",
+                "replies": [
+                  {
+                    "text": "Great for adjustments.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Photoshop.",
+                "replies": [
+                  {
+                    "text": "Advanced editing.",
+                    "replies": []
+                  }
+                ]
+              },
+              {
+                "text": "Darktable.",
+                "replies": [
+                  {
+                    "text": "Free alternative.",
+                    "replies": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

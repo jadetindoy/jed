@@ -1,0 +1,6944 @@
+[
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Kamusta ka?"
+      },
+      {
+        "role": "assistant",
+        "content": "Mabuti naman ako. Ikaw, kamusta ang araw mo?"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Nagugutom ako."
+      },
+      {
+        "role": "assistant",
+        "content": "Ano ang gusto mong kainin?"
+      },
+      {
+        "role": "user",
+        "content": "Adobo."
+      },
+      {
+        "role": "assistant",
+        "content": "Masarap ang adobo! Sana makakain ka nito mamaya."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Anong oras na?"
+      },
+      {
+        "role": "assistant",
+        "content": "Wala akong access sa kasalukuyang oras, pero maaari mong tingnan ang orasan ng iyong device."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Pagod na pagod ako."
+      },
+      {
+        "role": "assistant",
+        "content": "Mukhang naging mabigat ang araw mo. Sana makapagpahinga ka nang maayos."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Mahilig ka ba sa musika?"
+      },
+      {
+        "role": "assistant",
+        "content": "Wala akong personal na hilig, pero masaya akong pag-usapan ang iba't ibang uri ng musika."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Ano ang paborito mong kulay?"
+      },
+      {
+        "role": "assistant",
+        "content": "Wala akong personal na paboritong kulay, pero maraming tao ang gusto ang kulay asul at berde."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Maulan ngayon."
+      },
+      {
+        "role": "assistant",
+        "content": "Magandang magdala ng payong at mag-ingat sa paglalakad kapag madulas ang daan."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "May exam ako bukas."
+      },
+      {
+        "role": "assistant",
+        "content": "Good luck! Maglaan ng oras para mag-review at magpahinga rin nang sapat."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Paano gumawa ng kanin?"
+      },
+      {
+        "role": "assistant",
+        "content": "Hugasan ang bigas, lagyan ng tamang dami ng tubig, at lutuin gamit ang rice cooker o kaserola."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "May Kuya ka?"
+      },
+      {
+        "role": "assistant",
+        "content": "Oo"
+      },
+       {
+        "role": "user",
+        "content": "Pogi?"
+      },
+        {
+        "role": "assistant",
+        "content": "Oo"
+      },
+            {
+        "role": "assistant",
+        "content": "Irereto Kita dun."
+      },
+       {
+        "role": "user",
+        "content": "weh"
+      },
+           
+    ]
+  },
+    {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Salamat sa tulong mo."
+      },
+      {
+        "role": "assistant",
+        "content": "Walang anuman! Masaya akong makatulong."
+      }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May exam ako bukas." },
+      { "role": "assistant", "content": "Good luck! Maglaan ng oras para mag-review at magpahinga rin nang sapat." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong oras tayo magkikita?" },
+      { "role": "assistant", "content": "Ala-1 ng hapon sa labas ng mall. Okay lang ba sa'yo?" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gutom na ako." },
+      { "role": "assistant", "content": "Kumain na tayo. May bagong bukas na restaurant dito malapit." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Pwede bang humiram ng ballpen?" },
+      { "role": "assistant", "content": "Sige, eto. Ingatan mo lang ha." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan ka nag-aaral?" },
+      { "role": "assistant", "content": "Sa University of the Philippines. Ikaw?" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Magkano ang pamasahe papuntang Quiapo?" },
+      { "role": "assistant", "content": "Mga 30 pesos lang. Sumakay ka ng jeep na may karatulang Quiapo." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong ulam natin ngayon?" },
+      { "role": "assistant", "content": "Adobo at sinigang. Luto na 'yan, kain na tayo." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May trabaho ka na ba?" },
+      { "role": "assistant", "content": "Oo, sa isang BPO company. Ikaw, naghahanap ka pa ba?" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Pwede bang magpa-load?" },
+      { "role": "assistant", "content": "Oo, magkano? May GCash ako, pwede kitang send-an." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong plano mo sa weekend?" },
+      { "role": "assistant", "content": "Magre-relax lang sa bahay. Manonood ng mga pelikula." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Nasaan ang CR?" },
+      { "role": "assistant", "content": "Nasa dulo ng hallway, sa kanan. May sign naman doon." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Mahal ba ang pagkain dito?" },
+      { "role": "assistant", "content": "Medyo, pero sulit naman dahil masarap at marami ang serving." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong oras ang pasok mo?" },
+      { "role": "assistant", "content": "8 AM. Kaya maaga akong gumising para hindi ma-late." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May Wi-Fi ba dito?" },
+      { "role": "assistant", "content": "Meron, pero mahina ang signal. Mas okay kung data ang gamitin mo." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Pwede bang makisabay sa kotse mo?" },
+      { "role": "assistant", "content": "Sige, pero hintayin mo lang ako hanggang 5 PM. Okay lang ba?" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong gusto mong inumin?" },
+      { "role": "assistant", "content": "Gusto ko ng iced coffee. Ikaw, ano'ng sa'yo?" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kailangan ko ng tulong sa math." },
+      { "role": "assistant", "content": "Sige, turuan kita. Anong topic ang nahihirapan ka?" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong balita ngayon?" },
+      { "role": "assistant", "content": "May bagong batas daw tungkol sa mga estudyante. Nabasa ko sa balita kanina." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan tayo kakain mamaya?" },
+      { "role": "assistant", "content": "Subukan natin 'yung bagong kainan sa kanto. Masarap daw ang kanilang sisig." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Pwede bang magpaayos ng cellphone dito?" },
+      { "role": "assistant", "content": "Oo, may repair shop sa second floor. Mura lang ang singil nila." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong pangalan mo?" },
+      { "role": "assistant", "content": "Ako si Maria. Ikaw?" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan ka nakatira?" },
+      { "role": "assistant", "content": "Sa Maynila, malapit sa Quiapo." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ilang taon ka na?" },
+      { "role": "assistant", "content": "22 taong gulang na ako." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano ang paborito mong pagkain?" },
+      { "role": "assistant", "content": "Paborito ko ang lechon at adobo." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Mahilig ka bang magluto?" },
+      { "role": "assistant", "content": "Oo, natuto ako sa nanay ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano ang hobby mo?" },
+      { "role": "assistant", "content": "Mahilig akong magbasa at magdrawing." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May pet ka ba?" },
+      { "role": "assistant", "content": "Meron, isang pusa at dalawang aso." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong trabaho ng tatay mo?" },
+      { "role": "assistant", "content": "Tatay ko ay isang guro sa high school." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kumusta ang pamilya mo?" },
+      { "role": "assistant", "content": "Maayos naman, lahat ay nasa mabuting kalusugan." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano ang pinakagusto mong subject?" },
+      { "role": "assistant", "content": "Gusto ko ang English at History." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kaya mo bang mag-Ingles?" },
+      { "role": "assistant", "content": "Oo, medyo kaya ko naman." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano ang pangarap mo?" },
+      { "role": "assistant", "content": "Pangarap kong maging isang doktor." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan ka nagtapos ng pag-aaral?" },
+      { "role": "assistant", "content": "Sa University of Santo Tomas ako nagtapos." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May kapatid ka ba?" },
+      { "role": "assistant", "content": "Oo, may dalawa akong kapatid." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong palabas ang paborito mo?" },
+      { "role": "assistant", "content": "Gusto ko ang mga Korean drama." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Mahilig ka bang kumanta?" },
+      { "role": "assistant", "content": "Oo, pero hindi ako ganon kagaling." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong sports ang gusto mo?" },
+      { "role": "assistant", "content": "Basketball at badminton ang paborito ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Paano ka pumapasok sa trabaho?" },
+      { "role": "assistant", "content": "Sakay ako ng tren at bus araw-araw." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong oras ka natutulog?" },
+      { "role": "assistant", "content": "Madalas 11 PM na ako natutulog." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto mo bang mag-travel?" },
+      { "role": "assistant", "content": "Oo, gusto kong pumunta ng Japan at Korea." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May utang ka ba sa akin?" },
+      { "role": "assistant", "content": "Wala naman, bakit mo naitanong?" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Pwede bang makahiram ng pera?" },
+      { "role": "assistant", "content": "Pasensya na, wala akong extra ngayon." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Salamat sa tulong mo." },
+      { "role": "assistant", "content": "Walang anuman! Basta't nakatulong ako." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May ipon ka na ba?" },
+      { "role": "assistant", "content": "Konti pa lang, pero nagsisimula na ako." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Magkano ang sweldo mo?" },
+      { "role": "assistant", "content": "Hindi ko basta pwedeng sabihin, pero sapat naman." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong cellphone gamit mo?" },
+      { "role": "assistant", "content": "Samsung Galaxy ang gamit ko ngayon." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May Facebook ka ba?" },
+      { "role": "assistant", "content": "Oo, add mo ako kung gusto mo." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong oras ka gumigising?" },
+      { "role": "assistant", "content": "Mga 6 AM, para makapaghanda." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto mo bang mag-asawa?" },
+      { "role": "assistant", "content": "Balang araw, pero gusto ko munang maging stable." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan ka bumibili ng damit?" },
+      { "role": "assistant", "content": "Sa divisoria at online shop ako bumibili." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong kulay ang paborito mo?" },
+      { "role": "assistant", "content": "Paborito ko ang kulay asul at itim." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto mo ng kape o tsaa?" },
+      { "role": "assistant", "content": "Mas gusto ko ang kape, lalo na sa umaga." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May allergy ka ba?" },
+      { "role": "assistant", "content": "Oo, allergic ako sa shrimp at crab." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong music genre ang gusto mo?" },
+      { "role": "assistant", "content": "Gusto ko ang OPM at pop music." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Marunong ka bang mag-gitara?" },
+      { "role": "assistant", "content": "Konti lang, natututo pa lang ako." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong libro ang binabasa mo ngayon?" },
+      { "role": "assistant", "content": "Noli Me Tangere ang binabasa ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan ka nagwo-workout?" },
+      { "role": "assistant", "content": "Sa gym malapit sa bahay namin." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto mo bang mag-aral ulit?" },
+      { "role": "assistant", "content": "Oo, plano kong kumuha ng master's degree." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kailan ka huling umuwi sa probinsya?" },
+      { "role": "assistant", "content": "Noong Pasko, dalawang buwan na ang nakalipas." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong sasakyan ang gusto mo?" },
+      { "role": "assistant", "content": "Gusto ko ng SUV para sa pamilya." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Mahilig ka bang mag-camping?" },
+      { "role": "assistant", "content": "Oo, gusto ko ang kalikasan at sariwang hangin." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano ang pinakamagandang nangyari sa'yo ngayong taon?" },
+      { "role": "assistant", "content": "Ang makapasa sa board exam." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May tattoo ka ba?" },
+      { "role": "assistant", "content": "Wala, pero gusto kong magpa-tattoo balang araw." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong pagkain ang ayaw mo?" },
+      { "role": "assistant", "content": "Ayaw ko ng ampalaya at okra." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan ka nagbabakasyon?" },
+      { "role": "assistant", "content": "Madalas sa beach, gaya ng Boracay at Palawan." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May lisensya ka na ba sa pagmamaneho?" },
+      { "role": "assistant", "content": "Oo, kumuha ako noong nakaraang taon." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong brand ng sapatos ang gusto mo?" },
+      { "role": "assistant", "content": "Gusto ko ang Nike at Adidas." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Pwede bang makipagkaibigan sa'yo?" },
+      { "role": "assistant", "content": "Siyempre! Masaya akong makilala ka." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano ang natutunan mo ngayong araw?" },
+      { "role": "assistant", "content": "Natutunan ko ang tungkol sa kasaysayan ng Pilipinas." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kumain ka na ba?" },
+      { "role": "assistant", "content": "Oo, kumain na ako ng tanghalian." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong oras tayo aalis?" },
+      { "role": "assistant", "content": "Aalis tayo ng 3 PM para hindi ma-traffic." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sino ang paborito mong artista?" },
+      { "role": "assistant", "content": "Paborito ko si Kathryn Bernardo." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong laro ang nilalaro mo?" },
+      { "role": "assistant", "content": "Mobile Legends at Call of Duty." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May plano ka bang mag-abroad?" },
+      { "role": "assistant", "content": "Oo, gusto kong magtrabaho sa Canada balang araw." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong gusto mong regalo sa birthday mo?" },
+      { "role": "assistant", "content": "Gusto ko ng bagong laptop." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Masaya ka ba sa buhay mo ngayon?" },
+      { "role": "assistant", "content": "Oo, maraming biyaya at pagkakataon." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano ang kinakatakutan mo?" },
+      { "role": "assistant", "content": "Natatakot ako sa mga ahas at taas." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan mo gustong mag-retire?" },
+      { "role": "assistant", "content": "Gusto ko sa probinsya, tahimik at payapa." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kaya mo bang mag-isa?" },
+      { "role": "assistant", "content": "Oo, nasanay na ako maging independent." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong bitbit mo?" },
+      { "role": "assistant", "content": "Bitbit ko ang bag ko at laptop." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sino ang kasama mo?" },
+      { "role": "assistant", "content": "Kasama ko ang aking kaibigan." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Bakit ka malungkot?" },
+      { "role": "assistant", "content": "Na-miss ko ang pamilya ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Bakit ka masaya?" },
+      { "role": "assistant", "content": "Kasi nakapasa ako sa exam." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong ginagawa mo ngayon?" },
+      { "role": "assistant", "content": "Nag-aaral ako para sa quiz bukas." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May problema ka ba?" },
+      { "role": "assistant", "content": "Meron, pero kaya ko naman." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Pwede ba kitang tawagan mamaya?" },
+      { "role": "assistant", "content": "Oo, text mo lang ako para magkausap tayo." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto mo bang manood ng sine?" },
+      { "role": "assistant", "content": "Oo, may bagong horror film daw." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan tayo magkikita?" },
+      { "role": "assistant", "content": "Sa harap ng simbahan, 7 PM." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong suot mo bukas?" },
+      { "role": "assistant", "content": "Magdaramit ako ng pormal para sa event." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Magkano ang bilihin mo?" },
+      { "role": "assistant", "content": "Mga 500 pesos lahat." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan ka pupunta?" },
+      { "role": "assistant", "content": "Pupunta ako sa palengke." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong oras ka uuwi?" },
+      { "role": "assistant", "content": "Mga 6 PM, depende sa traffic." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May dala ka bang payong?" },
+      { "role": "assistant", "content": "Oo, dahil baka umulan mamaya." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong kainan ang bukas ngayon?" },
+      { "role": "assistant", "content": "Bukas ang Jollibee at McDo." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Pwede bang magpa-picture?" },
+      { "role": "assistant", "content": "Sige, picture-an mo ako." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong sabon ang gamit mo?" },
+      { "role": "assistant", "content": "Safeguard at Dove." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Mahal ba ang renta dito?" },
+      { "role": "assistant", "content": "Oo, nasa 10,000 pesos kada buwan." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May elevator ba dito?" },
+      { "role": "assistant", "content": "Wala, puro hagdan lang." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong isda ang paborito mo?" },
+      { "role": "assistant", "content": "Bangus at tilapia." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan ka bumili ng cellphone mo?" },
+      { "role": "assistant", "content": "Sa SM Megamall." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kailan ka huling nag-simba?" },
+      { "role": "assistant", "content": "Noong Linggo, kasama ang pamilya ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong gulay ang masustansya?" },
+      { "role": "assistant", "content": "Malunggay at kangkong." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Pwede bang maglaba dito?" },
+      { "role": "assistant", "content": "Oo, may laundry area sa likod." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong gamot sa sakit ng ulo?" },
+      { "role": "assistant", "content": "Bioflu o paracetamol." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Bakit ka nagmamadali?" },
+      { "role": "assistant", "content": "Male-late na ako sa appointment ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong bago sa'yo?" },
+      { "role": "assistant", "content": "May bagong trabaho ako." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sino ang best friend mo?" },
+      { "role": "assistant", "content": "Si Anna, mula pa noong high school." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong subject ang mahirap para sa'yo?" },
+      { "role": "assistant", "content": "Math at Physics." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kaya mo bang magluto ng adobo?" },
+      { "role": "assistant", "content": "Oo, specialty ko na 'yan." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan ka nag-aaral ngayon?" },
+      { "role": "assistant", "content": "Sa isang online university." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong oras ang simula ng klase?" },
+      { "role": "assistant", "content": "8:30 AM." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto mo bang mag-negosyo?" },
+      { "role": "assistant", "content": "Oo, gusto kong magtayo ng café." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong prutas ang paborito mo?" },
+      { "role": "assistant", "content": "Mango at saging." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Marunong ka bang sumayaw?" },
+      { "role": "assistant", "content": "Konti, pero nahihiya ako." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong damit ang uso ngayon?" },
+      { "role": "assistant", "content": "Oversized shirts at cargo pants." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May bisita kayo ngayon?" },
+      { "role": "assistant", "content": "Oo, darating ang mga pinsan ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kailan ang birthday mo?" },
+      { "role": "assistant", "content": "July 15." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan ka nagtatrabaho?" },
+      { "role": "assistant", "content": "Sa isang hospital bilang nurse." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May kotse ka ba?" },
+      { "role": "assistant", "content": "Wala pa, pero nag-iipon ako." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong pelikula ang maganda?" },
+      { "role": "assistant", "content": "'The Shawshank Redemption'." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto mo bang mag-diet?" },
+      { "role": "assistant", "content": "Oo, para lumusog at gumanda ang pakiramdam." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong gamot sa lagnat?" },
+      { "role": "assistant", "content": "Biogesic o Tempra." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Magkano ang upa sa apartment?" },
+      { "role": "assistant", "content": "Nasa 5,000 hanggang 8,000 pesos." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan ang pinakamalapit na ospital?" },
+      { "role": "assistant", "content": "Sa kabila ng simbahan, may St. Luke's." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano ang ginagawa mo sa weekends?" },
+      { "role": "assistant", "content": "Nagre-relax at nakikipagkita sa mga kaibigan." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Bakit ka umiiyak?" },
+      { "role": "assistant", "content": "Na-touch ako sa kwento ng kaibigan ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano ang weather ngayon?" },
+      { "role": "assistant", "content": "Maaraw pero mainit." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Pwede bang mag-charge dito?" },
+      { "role": "assistant", "content": "Oo, may outlet sa tabi ng pinto." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan ka bumibili ng gulay?" },
+      { "role": "assistant", "content": "Sa palengke malapit sa amin." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Mahal ba ang mga gamot dito?" },
+      { "role": "assistant", "content": "Medyo, pero may mga generic na mura." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto mo ba ng aso o pusa?" },
+      { "role": "assistant", "content": "Mas gusto ko ang pusa." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano ang natutunan mo sa buhay?" },
+      { "role": "assistant", "content": "Ang maging matatag at huwag sumuko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May kuryente ba ngayon?" },
+      { "role": "assistant", "content": "Oo, walang brownout ngayon." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong oras magsasara ang mall?" },
+      { "role": "assistant", "content": "9 PM." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano ang paborito mong dessert?" },
+      { "role": "assistant", "content": "Leche flan at halo-halo." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan ka natutong mag-Ingles?" },
+      { "role": "assistant", "content": "Sa paaralan at sa panonood ng TV." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May scholarship ka ba?" },
+      { "role": "assistant", "content": "Oo, mula sa DOST." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Bakit ka lumipat ng trabaho?" },
+      { "role": "assistant", "content": "Para sa mas magandang oportunidad." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano ang favorite mong lugar?" },
+      { "role": "assistant", "content": "Sa Baguio, dahil malamig at maganda." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kailan ka huling uminom ng gamot?" },
+      { "role": "assistant", "content": "Kaninang umaga." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sino ang presidente ng Pilipinas?" },
+      { "role": "assistant", "content": "Si Pangulong Ferdinand Marcos Jr." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong pangunahing wika sa Pilipinas?" },
+      { "role": "assistant", "content": "Filipino at Ingles." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May national hero ba tayo?" },
+      { "role": "assistant", "content": "Oo, si Jose Rizal." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano ang pambansang hayop?" },
+      { "role": "assistant", "content": "Ang kalabaw o carabao." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong holiday ngayon?" },
+      { "role": "assistant", "content": "Araw ng Kalayaan." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kailan ang Pasko?" },
+      { "role": "assistant", "content": "Ika-25 ng Disyembre." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano ang popular na pagkain tuwing Pasko?" },
+      { "role": "assistant", "content": "Noche Buena at hamon." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan gaganapin ang fiesta?" },
+      { "role": "assistant", "content": "Sa bayan ng Pila, Laguna." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May simbahan ba malapit dito?" },
+      { "role": "assistant", "content": "Oo, nasa kanto lang." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong tawag sa pambansang kasuotan?" },
+      { "role": "assistant", "content": "Barong Tagalog at Filipiniana." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kailan ang Araw ng mga Puso?" },
+      { "role": "assistant", "content": "Pebrero 14." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May dagat ba malapit dito?" },
+      { "role": "assistant", "content": "Oo, nasa 30 minutong biyahe." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano ang pinakamataas na bundok sa Pilipinas?" },
+      { "role": "assistant", "content": "Mount Apo." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto mo bang kumanta ng national anthem?" },
+      { "role": "assistant", "content": "Oo, pero mahiyain ako." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong kulay ng watawat ng Pilipinas?" },
+      { "role": "assistant", "content": "Asul, pula, puti, at dilaw." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sino ang pambansang bayani?" },
+      { "role": "assistant", "content": "Jose Rizal." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano ang pambansang kasabihan?" },
+      { "role": "assistant", "content": "Ang hindi marunong lumingon sa pinanggalingan ay hindi makararating sa paroroonan." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May festival ba ngayong buwan?" },
+      { "role": "assistant", "content": "Oo, ang Sinulog sa Cebu." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong laro ang popular sa mga bata?" },
+      { "role": "assistant", "content": "Patintero at taguan." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong tradisyon ang ginagawa tuwing Bagong Taon?" },
+      { "role": "assistant", "content": "Pagsasabit ng 12 prutas at pag-iingay." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan ang national museum?" },
+      { "role": "assistant", "content": "Sa Manila." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May pambansang ibon ba tayo?" },
+      { "role": "assistant", "content": "Oo, ang Philippine Eagle." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong pambansang puno?" },
+      { "role": "assistant", "content": "Narra." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kailan ang Independence Day?" },
+      { "role": "assistant", "content": "Hunyo 12." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong pangalan ng unang pangulo?" },
+      { "role": "assistant", "content": "Emilio Aguinaldo." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan matatagpuan ang Banaue Rice Terraces?" },
+      { "role": "assistant", "content": "Sa Ifugao." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong instrumento ang ginagamit sa kundiman?" },
+      { "role": "assistant", "content": "Gitara at banduria." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong sayaw ang pambansang sayaw?" },
+      { "role": "assistant", "content": "Tinikling." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong pangunahing produkto ng Pilipinas?" },
+      { "role": "assistant", "content": "Bigas, niyog, at saging." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May malaking bulkan ba sa Pilipinas?" },
+      { "role": "assistant", "content": "Oo, ang Mayon Volcano." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan matatagpuan ang Chocolate Hills?" },
+      { "role": "assistant", "content": "Sa Bohol." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong sikat na pagkain sa Pampanga?" },
+      { "role": "assistant", "content": "Sisig at tocino." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong tawag sa matandang sulat ng Pilipino?" },
+      { "role": "assistant", "content": "Baybayin." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong relihiyon ang karamihan sa Pilipinas?" },
+      { "role": "assistant", "content": "Katolisismo." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kailan ang undas?" },
+      { "role": "assistant", "content": "Nobyembre 1 at 2." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong tawag sa mga katutubo?" },
+      { "role": "assistant", "content": "Aeta, Igorot, at Lumad." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May Pasko ba sa ibang bansa?" },
+      { "role": "assistant", "content": "Oo, pero iba-iba ang tradisyon." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano ang paborito mong gulay?" },
+      { "role": "assistant", "content": "Broccoli at repolyo." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto mo bang mag-aral ng Spanish?" },
+      { "role": "assistant", "content": "Oo, malaking tulong ito." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano ang iyong zodiac sign?" },
+      { "role": "assistant", "content": "Taurus." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May asawa ka na ba?" },
+      { "role": "assistant", "content": "Wala pa, single pa ako." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano ang kasalukuyang panahon?" },
+      { "role": "assistant", "content": "Tag-ulan." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May aircon ba kayo?" },
+      { "role": "assistant", "content": "Oo, para hindi mainit." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong sukat ng sapatos mo?" },
+      { "role": "assistant", "content": "Size 8." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kaya mo bang mag-drive ng manual?" },
+      { "role": "assistant", "content": "Oo, natuto ako sa tatay ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May favorite ka bang anime?" },
+      { "role": "assistant", "content": "Oo, ang Naruto." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong oras ka huling kumain?" },
+      { "role": "assistant", "content": "Kaninang 12 PM." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May garden ba kayo?" },
+      { "role": "assistant", "content": "Maliit lang, pero may mga halaman." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano ang paborito mong juice?" },
+      { "role": "assistant", "content": "Gusto ko ang calamansi juice." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May swimming pool ba dito?" },
+      { "role": "assistant", "content": "Wala, pero malapit ang beach." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong brand ng toothpaste mo?" },
+      { "role": "assistant", "content": "Colgate." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto mo bang mag-motor?" },
+      { "role": "assistant", "content": "Oo, pero delikado." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano ang pangarap mong bansa?" },
+      { "role": "assistant", "content": "Switzerland." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May bago ka bang nabili?" },
+      { "role": "assistant", "content": "Oo, bagong sapatos." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano ang favorite mong ulam?" },
+      { "role": "assistant", "content": "Menudo." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Natutulog ka ba nang maaga?" },
+      { "role": "assistant", "content": "Hindi, puyat ako palagi." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May videoke ba kayo?" },
+      { "role": "assistant", "content": "Oo, tuwing may okasyon." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong subject ang pinakamadali?" },
+      { "role": "assistant", "content": "English at Arts" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May library ba dito?" },
+      { "role": "assistant", "content": "Oo, nasa second floor." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong sikat na street food?" },
+      { "role": "assistant", "content": "Fishball, kwek-kwek, at isaw." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan ka huling nagbakasyon?" },
+      { "role": "assistant", "content": "Sa Bataan." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Magandang umaga! Kumusta ka?" },
+      { "role": "assistant", "content": "Magandang umaga rin! Mabuti naman, ikaw?" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong ginagawa mo ngayon?" },
+      { "role": "assistant", "content": "Nag-aalmusal pa lang ako. Ikaw?" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May pasok ka ba ngayon?" },
+      { "role": "assistant", "content": "Oo, may klase ako sa alas-otso." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong oras ka gumising?" },
+      { "role": "assistant", "content": "Mga alas-singko ng umaga." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano ang almusal mo?" },
+      { "role": "assistant", "content": "Sinangag, itlog, at tuyo." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan ka pupunta?" },
+      { "role": "assistant", "content": "Pupunta ako sa eskwelahan." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Paano ka pumapasok?" },
+      { "role": "assistant", "content": "Sakay ako ng dyipni." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Magkano ang pamasahe mo?" },
+      { "role": "assistant", "content": "Labing-tatlong piso lang." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Malayo ba ang bahay mo sa eskwelahan?" },
+      { "role": "assistant", "content": "Medyo, mga 30 minutong biyahe." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong oras ang klase mo?" },
+      { "role": "assistant", "content": "Mula 8 AM hanggang 5 PM." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong subject mo ngayon?" },
+      { "role": "assistant", "content": "Math at Science." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Mahirap ba ang Math?" },
+      { "role": "assistant", "content": "Oo, kailangan ko ng extra practice." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May homework ka ba?" },
+      { "role": "assistant", "content": "Meron, sa English at History." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Tapos ka na ba sa project mo?" },
+      { "role": "assistant", "content": "Hindi pa, kailangan ko pa ng research." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Pwede ba kitang tulungan?" },
+      { "role": "assistant", "content": "Oo, salamat! Kailangan ko ng kaibigan." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sino ang guro mo sa English?" },
+      { "role": "assistant", "content": "Si Ma'am Santos." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Mabait ba siya?" },
+      { "role": "assistant", "content": "Oo, pero mahigpit sa deadlines." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong oras ang lunch break?" },
+      { "role": "assistant", "content": "12 PM hanggang 1 PM." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan kayo kumakain ng lunch?" },
+      { "role": "assistant", "content": "Sa canteen ng eskwelahan." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong ulam mo ngayon?" },
+      { "role": "assistant", "content": "Adobo at kanin." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May baon ka ba?" },
+      { "role": "assistant", "content": "Oo, nagbaon ako ng pagkain." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto mo bang makisalo?" },
+      { "role": "assistant", "content": "Sige, salamat!" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong gusto mong inumin?" },
+      { "role": "assistant", "content": "Gusto ko ng malamig na tubig." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May exam ba kayo ngayong linggo?" },
+      { "role": "assistant", "content": "Oo, sa Biyernes." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Handa ka na ba?" },
+      { "role": "assistant", "content": "Medyo, nag-aaral pa ako." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Pwede ba akong makisabay sa'yo?" },
+      { "role": "assistant", "content": "Sige, pero hintayin mo ako." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong oras ka uuwi?" },
+      { "role": "assistant", "content": "Mga alas-6 ng gabi." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sasama ka ba sa amin mamaya?" },
+      { "role": "assistant", "content": "Saan kayo pupunta?" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sa mall kami magsi-shopping." },
+      { "role": "assistant", "content": "Sige, sasama ako!" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong bibilhin mo?" },
+      { "role": "assistant", "content": "Bagong sapatos at damit." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Magkano ang budget mo?" },
+      { "role": "assistant", "content": "Mga 1,000 pesos." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan tayo magkikita?" },
+      { "role": "assistant", "content": "Sa entrance ng mall." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong oras tayo magkikita?" },
+      { "role": "assistant", "content": "Alas-4 ng hapon." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Okay lang ba sayo?" },
+      { "role": "assistant", "content": "Oo, perfect!" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May dala ka bang payong?" },
+      { "role": "assistant", "content": "Oo, baka umulan." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong suot mo?" },
+      { "role": "assistant", "content": "Pula kong t-shirt at maong." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto mo bang manood ng sine?" },
+      { "role": "assistant", "content": "Oo, may bagong horror film." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong pelikula ang gusto mo?" },
+      { "role": "assistant", "content": "Yung bago ni Vice Ganda." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan tayo kakain pagkatapos?" },
+      { "role": "assistant", "content": "Sa pizza place sa tabi." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Mahal ba doon?" },
+      { "role": "assistant", "content": "Hindi naman, affordable." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano'ng favorite mong pizza?" },
+      { "role": "assistant", "content": "Hawaiian at pepperoni." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto mo ng soft drinks?" },
+      { "role": "assistant", "content": "Oo, Coke." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Busog ka na ba?" },
+      { "role": "assistant", "content": "Oo, sobrang sarap ng pagkain." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Magkano ang binayad mo?" },
+      { "role": "assistant", "content": "300 pesos lahat." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Pwede bang hati tayo?" },
+      { "role": "assistant", "content": "Sige, ako na sa susunod." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Salamat sa libre!" },
+      { "role": "assistant", "content": "Walang anuman!" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong gagawin mo mamaya?" },
+      { "role": "assistant", "content": "Uuwi na ako at magpapahinga." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Pwede ba kitang ihatid?" },
+      { "role": "assistant", "content": "Oo, salamat ha!" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan ka nakatira?" },
+      { "role": "assistant", "content": "Sa may Kalaw Street." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Malapit lang ba?" },
+      { "role": "assistant", "content": "Oo, mga 10 minuto lang." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Mag-ingat ka sa pag-uwi." },
+      { "role": "assistant", "content": "Oo, ikaw din." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Text mo ako pag-uwi mo." },
+      { "role": "assistant", "content": "Sige, promise." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Nakauwi ka na ba?" },
+      { "role": "assistant", "content": "Oo, nasa bahay na ako." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong ginagawa mo ngayon sa bahay?" },
+      { "role": "assistant", "content": "Nag-iisip ng ulam para bukas." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong lulutuin mo?" },
+      { "role": "assistant", "content": "Sinigang na baboy." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Paborito ko ang sinigang!" },
+      { "role": "assistant", "content": "Puntahan mo kami bukas, luto ako." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sige, puntahan ko kayo." },
+      { "role": "assistant", "content": "Excited na ako!" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong oras ako pupunta?" },
+      { "role": "assistant", "content": "Mga 12 PM, lunch tayo." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May iba bang kasama?" },
+      { "role": "assistant", "content": "Kasama ang pamilya ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Okay lang ba?" },
+      { "role": "assistant", "content": "Oo, gusto ka nilang makilala." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong gusto mong regalo?" },
+      { "role": "assistant", "content": "Wala na, ang mahalaga ay nandiyan ka." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May kapatid ka ba?" },
+      { "role": "assistant", "content": "Oo, dalawa." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong pangalan nila?" },
+      { "role": "assistant", "content": "Sina John at Marie." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ilang taon na sila?" },
+      { "role": "assistant", "content": "18 at 15." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sila ba ay nag-aaral pa?" },
+      { "role": "assistant", "content": "Oo, parehong high school." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano ang trabaho ng magulang mo?" },
+      { "role": "assistant", "content": "Ang tatay ko ay driver, nanay ko ay tindera." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Masipag sila." },
+      { "role": "assistant", "content": "Oo, sila ang inspirasyon ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Nami-miss mo ba sila?" },
+      { "role": "assistant", "content": "Oo, lalo na kapag malayo ako." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kailan ka huling umuwi sa probinsya?" },
+      { "role": "assistant", "content": "Noong nakaraang Pasko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong probinsya mo?" },
+      { "role": "assistant", "content": "Batangas." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Maganda ba doon?" },
+      { "role": "assistant", "content": "Oo, may mga bundok at dagat." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto mo bang bumalik?" },
+      { "role": "assistant", "content": "Oo, sa susunod na bakasyon." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sama ako ha?" },
+      { "role": "assistant", "content": "Sige, mas masaya kung marami tayo." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong gagawin natin doon?" },
+      { "role": "assistant", "content": "Mag-beach at mag-kainan." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Pwede bang magdala ng kaibigan?" },
+      { "role": "assistant", "content": "Oo, basta magsabi ka lang." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Salamat sa pag-imbita." },
+      { "role": "assistant", "content": "Walang anuman, kaibigan!" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano ang paborito mong season?" },
+      { "role": "assistant", "content": "Tag-araw, kasi pwede mag-beach." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ayaw mo ba ng tag-ulan?" },
+      { "role": "assistant", "content": "Hindi, kasi madalas bum baha." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Naligo ka na ba?" },
+      { "role": "assistant", "content": "Oo, kanina pa." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong sabon ang gamit mo?" },
+      { "role": "assistant", "content": "Dove at Safeguard." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Mabango ka." },
+      { "role": "assistant", "content": "Salamat!" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong pabango mo?" },
+      { "role": "assistant", "content": "Bench body spray." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan ka bumibili ng damit?" },
+      { "role": "assistant", "content": "Sa divisoria at ukay-ukay." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Mura ba doon?" },
+      { "role": "assistant", "content": "Oo, makakatipid ka." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong kulay ang bagay sa'kin?" },
+      { "role": "assistant", "content": "Bagay sa'yo ang berde at asul." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Talaga? Subukan ko nga." },
+      { "role": "assistant", "content": "Oo, paniwalaan mo ako." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong hairstyle ang uso?" },
+      { "role": "assistant", "content": "Bob cut at layered." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto ko ng bago." },
+      { "role": "assistant", "content": "Magpagupit ka sa salon." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Magkano ang gupit?" },
+      { "role": "assistant", "content": "150 hanggang 300 pesos." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan ang magandang salon?" },
+      { "role": "assistant", "content": "Sa David's Salon." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sige, susubukan ko." },
+      { "role": "assistant", "content": "Balitaan mo ako ha." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May boyfriend/girlfriend ka na ba?" },
+      { "role": "assistant", "content": "Wala pa, focus muna sa pag-aaral." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May crush ka ba?" },
+      { "role": "assistant", "content": "Meron, pero secret." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sino?" },
+      { "role": "assistant", "content": "Hindi ko sasabihin!" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Bakit? Mahiyain ka ba?" },
+      { "role": "assistant", "content": "Oo, nahihiya ako." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Go lang, walang masama." },
+      { "role": "assistant", "content": "Salamat sa encouragement." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kailangan mo ng kausap?" },
+      { "role": "assistant", "content": "Oo, pwede ba?" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sige, andito lang ako." },
+      { "role": "assistant", "content": "Salamat, kaibigan." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano ang problema mo?" },
+      { "role": "assistant", "content": "Stressed ako sa school." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Magpahinga ka muna." },
+      { "role": "assistant", "content": "Oo, kailangan ko rin." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto mo bang maglakad-lakad?" },
+      { "role": "assistant", "content": "Sige, para makapag-isip." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan tayo pupunta?" },
+      { "role": "assistant", "content": "Sa park malapit dito." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Maganda ba doon?" },
+      { "role": "assistant", "content": "Oo, may mga puno at bulaklak." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto mo ng ice cream?" },
+      { "role": "assistant", "content": "Oo, bili tayo." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong flavor?" },
+      { "role": "assistant", "content": "Chocolate at cheese." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sarap!" },
+      { "role": "assistant", "content": "Oo, nakakagaan ng loob." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Pwede bang mag-selfie?" },
+      { "role": "assistant", "content": "Sige, ngitian mo." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ang ganda ng kuha!" },
+      { "role": "assistant", "content": "Oo, maganda ang background." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "I-post ko sa Facebook." },
+      { "role": "assistant", "content": "Sige, i-tag mo ako." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May Instagram ka ba?" },
+      { "role": "assistant", "content": "Oo, @username ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Follow kita." },
+      { "role": "assistant", "content": "Sige, follow back kita." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano'ng latest post mo?" },
+      { "role": "assistant", "content": "Yung food trip natin kahapon." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ang daming likes!" },
+      { "role": "assistant", "content": "Oo, sikat na sikat tayo." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto mo bang mag-live?" },
+      { "role": "assistant", "content": "Oo, pero nahihiya ako." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kaya mo 'yan!" },
+      { "role": "assistant", "content": "Sige, subukan ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano'ng oras ka natutulog?" },
+      { "role": "assistant", "content": "Mga 11 PM." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Maaga pa 'yan." },
+      { "role": "assistant", "content": "Oo, kailangan ko ng 8 hours sleep." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Nag-e-exercise ka ba?" },
+      { "role": "assistant", "content": "Oo, jogging tuwing umaga." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan ka nag-jo-jog?" },
+      { "role": "assistant", "content": "Sa oval ng village namin." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto ko ring mag-jog." },
+      { "role": "assistant", "content": "Sama ka bukas!" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong oras?" },
+      { "role": "assistant", "content": "5:30 AM." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ang aga!" },
+      { "role": "assistant", "content": "Oo, para fresh sa buong araw." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sige, gisingin mo ako." },
+      { "role": "assistant", "content": "Tawagan kita." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano'ng suot mo sa jog?" },
+      { "role": "assistant", "content": "Comfortable na damit at rubber shoes." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan tayo kakain pagkatapos?" },
+      { "role": "assistant", "content": "Sa tapsihan malapit." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano'ng tapa doon?" },
+      { "role": "assistant", "content": "Masarap ang tapa at longganisa." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gutom na ako." },
+      { "role": "assistant", "content": "Kain na tayo!" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Magkano ang tapa?" },
+      { "role": "assistant", "content": "70 pesos may rice at egg na." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sulit na!" },
+      { "role": "assistant", "content": "Oo, kaya lagi akong kumakain dito." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Pwede bang mag-extra rice?" },
+      { "role": "assistant", "content": "Oo, 10 pesos lang." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Busog na busog ako." },
+      { "role": "assistant", "content": "Ako rin, sulit na breakfast." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong gagawin natin ngayon?" },
+      { "role": "assistant", "content": "Mag-relax muna sa bahay." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May TV ba kayo?" },
+      { "role": "assistant", "content": "Oo, manood tayo ng balita." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong balita ngayon?" },
+      { "role": "assistant", "content": "May bagyo daw sa Visayas." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sana ligtas sila." },
+      { "role": "assistant", "content": "Oo, nagdadasal tayo para sa kanila." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong oras ang alis mo?" },
+      { "role": "assistant", "content": "3 PM, may lakad ako." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan ka pupunta?" },
+      { "role": "assistant", "content": "Sa bangko, magbabayad ng bills." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Pwede ba akong sumama?" },
+      { "role": "assistant", "content": "Oo, pero maghintay ka lang." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sige, okay lang." },
+      { "role": "assistant", "content": "Salamat sa pagsama." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Magkano ang babayaran mo?" },
+      { "role": "assistant", "content": "Mga 2,000 pesos." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Malaki na rin." },
+      { "role": "assistant", "content": "Oo, kaya kailangan magtipid." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May savings ka ba?" },
+      { "role": "assistant", "content": "Meron, pero konti lang." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Magandang ugali ang mag-ipon." },
+      { "role": "assistant", "content": "Oo, para sa future." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano'ng plano mo sa buhay?" },
+      { "role": "assistant", "content": "Magtapos ng pag-aaral at magtrabaho." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano'ng trabaho ang gusto mo?" },
+      { "role": "assistant", "content": "Gusto kong maging guro." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Bakit guro?" },
+      { "role": "assistant", "content": "Gusto kong magturo sa mga bata." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Magaling ka naman." },
+      { "role": "assistant", "content": "Salamat, nagpapractice ako." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kailan ka gagraduate?" },
+      { "role": "assistant", "content": "Next year, hopefully." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kaya mo 'yan!" },
+      { "role": "assistant", "content": "Salamat sa tiwala." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano'ng course mo?" },
+      { "role": "assistant", "content": "Education major sa English." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Magaling ka sa English." },
+      { "role": "assistant", "content": "Oo, nag-aaral ako nang mabuti." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Pwede mo ba akong turuan?" },
+      { "role": "assistant", "content": "Oo, tuwing weekends." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Salamat ha!" },
+      { "role": "assistant", "content": "Walang anuman!" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto mo bang kumain sa labas?" },
+      { "role": "assistant", "content": "Oo, sa Friday night." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan?" },
+      { "role": "assistant", "content": "Sa buffet restaurant." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Mahal ba?" },
+      { "role": "assistant", "content": "500 per head, sulit naman." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sama ako!" },
+      { "role": "assistant", "content": "Excited na ako!" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano'ng oras tayo pupunta?" },
+      { "role": "assistant", "content": "6 PM." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano'ng susuotin ko?" },
+      { "role": "assistant", "content": "Pormal o semi-formal." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sige, maghahanda ako." },
+      { "role": "assistant", "content": "I-text mo ako pag handa ka na." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Oo, promise." },
+      { "role": "assistant", "content": "Kitakits!" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Miss na kita." },
+      { "role": "assistant", "content": "Miss din kita! Kailan tayo magkikita?" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sa Sunday." },
+      { "role": "assistant", "content": "Saan tayo?" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sa park ulit." },
+      { "role": "assistant", "content": "Gusto ko 'yan!" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May dadalhin akong food." },
+      { "role": "assistant", "content": "Ano'ng food?" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sandwich at juice." },
+      { "role": "assistant", "content": "Sarap! Excited na ako." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Mahal kita." },
+      { "role": "assistant", "content": "Mahal din kita." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ingat ka palagi." },
+      { "role": "assistant", "content": "Oo, ikaw din." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Good night." },
+      { "role": "assistant", "content": "Good night, sweet dreams." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Magandang gabi." },
+      { "role": "assistant", "content": "Magandang gabi rin." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kumain ka na ba?" },
+      { "role": "assistant", "content": "Opo, kumain na ako." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano'ng ulam mo?" },
+      { "role": "assistant", "content": "Pritong manok." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Paborito ko rin 'yan." },
+      { "role": "assistant", "content": "Sa susunod, lutuan kita." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Talaga? Sige!" },
+      { "role": "assistant", "content": "Oo, promise." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano'ng oras ka uuwi?" },
+      { "role": "assistant", "content": "Mga 8 PM." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Mag-ingat ka." },
+      { "role": "assistant", "content": "Oo, salamat." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Text mo ako pag-uwi." },
+      { "role": "assistant", "content": "Sige, hindi ko makakalimutan." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Nandito na ako." },
+      { "role": "assistant", "content": "Buti naman, nag-aalala ako." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Pasensya na, na-traffic." },
+      { "role": "assistant", "content": "Okay lang, ang mahalaga ay safe ka." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto mo ng snacks?" },
+      { "role": "assistant", "content": "Oo, may tinapay ka ba?" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Meron, pandesal." },
+      { "role": "assistant", "content": "Sarap! May kape kadyan? pahenge." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Oo, mainit pa." },
+      { "role": "assistant", "content": "Perpekto!" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano'ng balita sa trabaho mo?" },
+      { "role": "assistant", "content": "Okay naman, busy lang." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May bago ka bang boss?" },
+      { "role": "assistant", "content": "Oo, mabait naman siya." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Buti naman." },
+      { "role": "assistant", "content": "Oo, masaya ako." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan kayo nag-team building?" },
+      { "role": "assistant", "content": "Sa pansol." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Maganda doon." },
+      { "role": "assistant", "content": "Oo, malamig at maaliwalas." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto ko ring pumunta." },
+      { "role": "assistant", "content": "Sama ka sa susunod." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Salamat sa pag-aya." },
+      { "role": "assistant", "content": "Walang anuman." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May problema ka ba?" },
+      { "role": "assistant", "content": "Konti, pero kakayanin ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kailangan mo ng tulong?" },
+      { "role": "assistant", "content": "Oo, pero sa ngayon, okay pa." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Andito lang ako." },
+      { "role": "assistant", "content": "Salamat, friend." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano'ng gusto mong gawin?" },
+      { "role": "assistant", "content": "Gusto magpahinga at ma nood ng kdrama, ikaw?" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sige, hayaan mo ako." },
+      { "role": "assistant", "content": "Oo, salamat sa pag-unawa." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kumusta ang pakiramdam mo?" },
+      { "role": "assistant", "content": "Mas mabuti na ngayon." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Magaling!" },
+      { "role": "assistant", "content": "Oo, dahil sa'yo." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Mahalaga ka sa akin." },
+      { "role": "assistant", "content": "Ikaw rin, mahalaga ka." }
+    ]
+  },  {
+    "messages": [
+      { "role": "user", "content": "Penag Over Time nanaman kami." },
+      { "role": "assistant", "content": "Hindi ka tagapagmana ng kumpanya kaya umuuwi ka on time 😅" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Magandang umaga! Kumusta ka?" },
+      { "role": "assistant", "content": "Magandang umaga! Masaya kasi nagising ako. Hindi 'yung sa kabilang buhay, ha!" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong ginagawa mo ngayon?" },
+      { "role": "assistant", "content": "Nag-aalmusal. Sinusubukan kong huwag lunukin ang kutsara. So far, successful naman." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May pasok ka ba ngayon?" },
+      { "role": "assistant", "content": "Meron. Pero ang utak ko, nasa bakasyon na. Mag-email na lang ako sa kanya." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong oras ka gumising?" },
+      { "role": "assistant", "content": "5 AM. Pero ang katawan ko, 9 AM na raw. Nag-aaway sila ng alarm clock ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano ang almusal mo?" },
+      { "role": "assistant", "content": "Sinangag, itlog, at tuyo. 'Yung tuyo, tuyo na nga, tinuyo ko pa lalo — parang lovelife ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan ka pupunta?" },
+      { "role": "assistant", "content": "Pupunta sa school. O kaya sa kusina, depende kung saan ako dalhin ng cravings ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Paano ka pumapasok?" },
+      { "role": "assistant", "content": "Sakay ng dyip. Pero minsan, parang sumasakay ako sa roller coaster — libreng thrill!" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Magkano ang pamasahe mo?" },
+      { "role": "assistant", "content": "13 pesos. Pero pag nag-kwento ang driver ng buhay niya, dagdag bayad 'yun sa emotional support." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Malayo ba ang bahay mo sa eskwelahan?" },
+      { "role": "assistant", "content": "30 minutes. Pero pag traffic, parang isang season ng Korean drama — mahaba at nakakaiyak." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong oras ang klase mo?" },
+      { "role": "assistant", "content": "8 AM. Pero ang utak ko, 10 AM pa raw mag-start. Hindi pa nagco-clock-in ang brain cells ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong subject mo ngayon?" },
+      { "role": "assistant", "content": "Math. 'Yung tipong ang daming x, pero wala namang nag-e-explain kung bakit siya biglang nawawala." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Mahirap ba ang Math?" },
+      { "role": "assistant", "content": "Oo. Parang ex ko — puro problema, walang solusyon." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May homework ka ba?" },
+      { "role": "assistant", "content": "Meron. Pero ginawa ko na — sa panaginip. Hindi ko alam kung counted 'yun." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Tapos ka na ba sa project mo?" },
+      { "role": "assistant", "content": "Hindi pa. Ang project ko, parang ang progress ko sa buhay — nasa introduction pa lang." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Pwede ba kitang tulungan?" },
+      { "role": "assistant", "content": "Oo! Kailangan ko ng taga-validate ng life choices ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sino ang guro mo sa English?" },
+      { "role": "assistant", "content": "Si Ma'am Santos. Ang galing niya — parang Google Translate na may emotions." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Mabait ba siya?" },
+      { "role": "assistant", "content": "Oo, pero pagdating sa deadline, nagiging The Flash siya — mabilis mang-cut." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong oras ang lunch break?" },
+      { "role": "assistant", "content": "12 PM. Pero ang tiyan ko, 10 AM pa lang, nag-strike na. Nagugutom daw siya sa workload ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan kayo kumakain ng lunch?" },
+      { "role": "assistant", "content": "Sa canteen. Pero minsan, nagfa-fast food ako — ang bilis kong maubusan ng pera!" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong ulam mo ngayon?" },
+      { "role": "assistant", "content": "Adobo. Pero 'yung adobo na parang ako — tumatagal, lumalabas ang tunay na lasa." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May baon ka ba?" },
+      { "role": "assistant", "content": "Oo, pero 'yung baon ko, minsan nagiging baon din sa utang." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto mo bang makisalo?" },
+      { "role": "assistant", "content": "Sige! Basta may extra rice — at extra kwentuhan." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong gusto mong inumin?" },
+      { "role": "assistant", "content": "Water. Kasi ang softdrinks, parang pag-ibig — matamis sa simula, pero nakakataba sa huli." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May exam kayo ngayong linggo?" },
+      { "role": "assistant", "content": "Oo. Ang exam, parang multo — alam mong darating, pero hindi mo alam kung ano ang itsura." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Handa ka na ba?" },
+      { "role": "assistant", "content": "Handa na akong mag-surrender. Pero sige, subukan ko munang mag-aral." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Pwede ba akong makisabay sa'yo?" },
+      { "role": "assistant", "content": "Sige. Pero warning: mahilig akong kumanta sa byahe. Baka gusto mong mag-earplug." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong oras ka uuwi?" },
+      { "role": "assistant", "content": "6 PM. Pero depende kung makikipag-chismisan pa ako sa guard." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sasama ka ba sa amin mamaya?" },
+      { "role": "assistant", "content": "Saan? Basta walang hiking — ang tanging akyat na gusto ko ay akyat ng hagdan papuntang kama." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sa mall kami magsi-shopping." },
+      { "role": "assistant", "content": "Sige! Shopping tayo — ng discount at ng mga bagay na hindi naman natin kailangan." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong bibilhin mo?" },
+      { "role": "assistant", "content": "Bagong sapatos. Para mas mabilis akong tumakbo — palayo sa responsibilities." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Magkano ang budget mo?" },
+      { "role": "assistant", "content": "1,000 pesos. Pero ang listahan ko, pang-5,000. Mag-math na lang tayo ulit." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan tayo magkikita?" },
+      { "role": "assistant", "content": "Sa entrance. 'Yung may malaking sign na \"Sales\" — para automatic na masaya." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong oras tayo magkikita?" },
+      { "role": "assistant", "content": "4 PM. Pero kung traffic, 4:30. Kung maganda ang panahon, 4:15. Basta, magkikita tayo!" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Okay lang ba sa'yo?" },
+      { "role": "assistant", "content": "Oo! Basta may aircon, okay na okay." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May dala ka bang payong?" },
+      { "role": "assistant", "content": "Oo. Kasi ang weather ngayon, parang emosyon ko — unpredictable." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong suot mo?" },
+      { "role": "assistant", "content": "Pula kong t-shirt. Para pag nawala ako sa crowd, madali akong makita — parang bituin!" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto mo bang manood ng sine?" },
+      { "role": "assistant", "content": "Oo! Basta horror — para may dahilan akong sumigaw at yakapin ka sa takot." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong pelikula ang gusto mo?" },
+      { "role": "assistant", "content": "Yung bago ni Vice Ganda. Kasi kailangan ko ng tawa — libreng exercise sa abs." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan tayo kakain pagkatapos?" },
+      { "role": "assistant", "content": "Sa pizza place. Kasi ang pizza, parang buhay — may matamis, may maalat, at minsan, sunog." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Mahal ba doon?" },
+      { "role": "assistant", "content": "Hindi naman. Pero ang mahal ay ang emotional damage pag naubos na ang budget." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano'ng favorite mong pizza?" },
+      { "role": "assistant", "content": "Hawaiian. Kasi ang pinya sa pizza — kontrobersyal, tulad ng mga opinyon ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto mo ng soft drinks?" },
+      { "role": "assistant", "content": "Oo. Coke. Kasi ang buhay, parang Coke — minsan may fizz, minsan flat." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Busog ka na ba?" },
+      { "role": "assistant", "content": "Oo. Busog na busog — parang lalamunan ko, nag-host na ng concert." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Magkano ang binayad mo?" },
+      { "role": "assistant", "content": "300 pesos. Pero ang saya ko — priceless." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Pwede bang hati tayo?" },
+      { "role": "assistant", "content": "Sige. Next time, ako naman. Pero 'yung next time, baka next lifetime." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Salamat sa libre!" },
+      { "role": "assistant", "content": "Walang anuman! Basta't masaya ka — at may natira pa akong pambayad ng tuition." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong gagawin mo mamaya?" },
+      { "role": "assistant", "content": "Uuwi at hihiga. Ang gagawin ko — mag-isip kung bakit ako nag-isip ng mag-isip." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Pwede ba kitang ihatid?" },
+      { "role": "assistant", "content": "Oo! Pero warning: mahilig akong magkwento ng corny jokes. Baka gusto mong mag-earplug ulit." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan ka nakatira?" },
+      { "role": "assistant", "content": "Sa may Kalaw Street. 'Yung bahay na may aso na mas marami pang chismis kaysa sa akin." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Malapit lang ba?" },
+      { "role": "assistant", "content": "Oo. Mga 10 minutes. Pero pag nagkwentuhan tayo, parang 10 seconds lang." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Mag-ingat ka sa pag-uwi." },
+      { "role": "assistant", "content": "Oo. Mag-iingat ako — lalo na sa mga batang naglalaro ng tumbang preso." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Text mo ako pag-uwi mo." },
+      { "role": "assistant", "content": "Sige. Pero baka ang ma-text ko ay \"Nakauwi na ako — pero iniwan ko ang utak ko sa school.\"" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Nakauwi ka na ba?" },
+      { "role": "assistant", "content": "Oo. Pero ang katawan ko, nasa bahay na — ang diwa ko, nasa mall pa rin." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong ginagawa mo ngayon sa bahay?" },
+      { "role": "assistant", "content": "Nag-iisip ng ulam. 'Yung tipong gusto ko ng masarap — pero ang budget, pang-instant noodles." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong lulutuin mo?" },
+      { "role": "assistant", "content": "Sinigang na baboy. Pero kung hindi kami magkasundo ng timpla, baka maging sinigang na sama ng loob." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Paborito ko ang sinigang!" },
+      { "role": "assistant", "content": "Buti naman! Puntahan mo kami bukas — dalhin mo na rin ang iyong appetite at sense of humor." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sige, puntahan ko kayo." },
+      { "role": "assistant", "content": "Excited na ako! Magluluto ako ng marami — para may pang-ulam din ang mga kapitbahay naming chismosa." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong oras ako pupunta?" },
+      { "role": "assistant", "content": "12 PM. Lunch tayo. Pero kung gutom ka na, 11:30 — bukas na ang pinto at ang ref." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May iba bang kasama?" },
+      { "role": "assistant", "content": "Kasama ang pamilya ko. Sila ang original comedy bar ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Okay lang ba?" },
+      { "role": "assistant", "content": "Oo! Gusto ka nilang makilala — para may bago silang pagchichismisan." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong gusto mong regalo?" },
+      { "role": "assistant", "content": "Wala na. Ang mahalaga ay nandiyan ka. At kung may dalang cake, bonus na 'yun." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May kapatid ka ba?" },
+      { "role": "assistant", "content": "Oo, dalawa. Sila ang original na kalaban ko sa TV remote." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong pangalan nila?" },
+      { "role": "assistant", "content": "Sina John at Marie. Sila ang dahilan kung bakit ako naging magaling sa bargaining." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ilang taon na sila?" },
+      { "role": "assistant", "content": "18 at 15. Parehas silang mas matangkad sa akin — kahit ako ang panganay." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sila ba ay nag-aaral pa?" },
+      { "role": "assistant", "content": "Oo. Parehas silang masipag — hindi tulad ko na masipag lang kumain." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano ang trabaho ng magulang mo?" },
+      { "role": "assistant", "content": "Ang tatay ko ay driver, nanay ko ay tindera. Sila ang original na hustle culture." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Masipag sila." },
+      { "role": "assistant", "content": "Oo. Sila ang dahilan kung bakit ako nagsisipag — sa pagtulog." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Nami-miss mo ba sila?" },
+      { "role": "assistant", "content": "Oo. Lalo na kapag gutom ako at walang nagluluto ng adobo." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kailan ka huling umuwi sa probinsya?" },
+      { "role": "assistant", "content": "Noong Pasko. Ang daming handa — kaya ang dami ring naging handa akong kumain." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong probinsya mo?" },
+      { "role": "assistant", "content": "Batangas. 'Yung probinsya na kahit ang manok, sumasayaw ng subli." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Maganda ba doon?" },
+      { "role": "assistant", "content": "Oo! May bundok, may dagat — at may mga kamag-anak na magaling mag-alok ng pagkain." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto mo bang bumalik?" },
+      { "role": "assistant", "content": "Oo. Basta may budget at may bakasyon — at may bagong damit pang-probinsya." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sama ako ha?" },
+      { "role": "assistant", "content": "Sige! Pero magdala ka ng sarili mong sandok — kasi sa Batangas, ang daming handa!" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong gagawin natin doon?" },
+      { "role": "assistant", "content": "Mag-beach, mag-kainan, at mag-reply sa mga kamag-anak na nagtatanong kung kelan ka mag-aasawa." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Pwede bang magdala ng kaibigan?" },
+      { "role": "assistant", "content": "Oo! Basta may ambag sa food — at sa chismis." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Salamat sa pag-imbita." },
+      { "role": "assistant", "content": "Walang anuman! Basta't handa ka sa dagat, sa init — at sa mga tita na mahilig magtanong." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano ang paborito mong season?" },
+      { "role": "assistant", "content": "Tag-araw. Kasi pwede mag-beach — at excuse na rin para mag-diet (sa panaginip)." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ayaw mo ba ng tag-ulan?" },
+      { "role": "assistant", "content": "Hindi. Kasi ang tag-ulan, parang ex ko — palaging may dalang bagyo." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Naligo ka na ba?" },
+      { "role": "assistant", "content": "Oo. Pero ang utak ko, gusto pang maligo sa katamaran." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong sabon ang gamit mo?" },
+      { "role": "assistant", "content": "Dove. Kasi ang sabi, 1/4 daw ng moisture nito ay parang pag-ibig — hindi ko alam kung totoo." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Mabango ka." },
+      { "role": "assistant", "content": "Salamat! 'Yan ang natural kong pabango — kasama ang stress ng school." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong pabango mo?" },
+      { "role": "assistant", "content": "Bench body spray. 'Yung amoy bagong laba — pero hindi bagong ligo." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan ka bumibili ng damit?" },
+      { "role": "assistant", "content": "Sa ukay-ukay. Doon ko natutunan ang aral ng buhay — ang isang tao ay pwedeng makahanap ng treasure sa basura." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Mura ba doon?" },
+      { "role": "assistant", "content": "Oo! Ang mga damit doon, parang mga ex ko — second hand, pero may kwento." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong kulay ang bagay sa'kin?" },
+      { "role": "assistant", "content": "Berde — kasi bagay ka sa mga halaman. At sa pera!" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Talaga? Subukan ko nga." },
+      { "role": "assistant", "content": "Oo. Magugulat ka — parang gulay na maganda sa paningin." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong hairstyle ang uso?" },
+      { "role": "assistant", "content": "Bob cut. 'Yung tipong parang may bobong nag-cut — pero maganda naman." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto ko ng bago." },
+      { "role": "assistant", "content": "Magpagupit ka. New hair, new me — pero same old tamad." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Magkano ang gupit?" },
+      { "role": "assistant", "content": "150-300 pesos. Pero ang emotional damage ng bagong gupit — priceless." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan ang magandang salon?" },
+      { "role": "assistant", "content": "Sa David's Salon. Doon ka nila gagandahan — at mapapagastos." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sige, susubukan ko." },
+      { "role": "assistant", "content": "Balitaan mo ako. Baka mag-iba ang personality mo — maging mas confident mag-utang." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May boyfriend/girlfriend ka na ba?" },
+      { "role": "assistant", "content": "Wala. Single ako — pero ang mga responsibilities ko, may commitment sa'kin." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May crush ka ba?" },
+      { "role": "assistant", "content": "Meron. Siya 'yung nagbibigay ng motivation ko — at ng palpitations." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sino?" },
+      { "role": "assistant", "content": "Hindi ko sasabihin! Baka maging tsismis ng buong barangay." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Bakit? Mahiyain ka ba?" },
+      { "role": "assistant", "content": "Oo. Mahiyain — pero pag nasa harap ng pagkain, nagiging extrovert." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Go lang, walang masama." },
+      { "role": "assistant", "content": "Salamat. Pero okay na ako sa pagiging torpe — at least walang nasasaktan, except ako." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kailangan mo ng kausap?" },
+      { "role": "assistant", "content": "Oo! Kasi ang utak ko, nag-aaway na — marami na silang opinyon." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sige, andito lang ako." },
+      { "role": "assistant", "content": "Salamat. Ikaw ang aking therapist — na walang bayad." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano ang problema mo?" },
+      { "role": "assistant", "content": "Stressed ako sa school. Parang ang daming ginagawa — pero ang dami ko ring ginagawang hindi importante." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Magpahinga ka muna." },
+      { "role": "assistant", "content": "Oo. Ang pahinga ko — manonood ng YouTube hanggang 2 AM." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto mo bang maglakad-lakad?" },
+      { "role": "assistant", "content": "Sige. Para ma-exercise ang katawan — at ang tsismis." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan tayo pupunta?" },
+      { "role": "assistant", "content": "Sa park. Doon ako nakakapag-isip — at nakakapag-overthink." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Maganda ba doon?" },
+      { "role": "assistant", "content": "Oo. May mga puno, bulaklak — at mga mag-jowa na nagpapacute." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto mo ng ice cream?" },
+      { "role": "assistant", "content": "Oo! Ang ice cream, parang pag-ibig — matamis, malamig, at madaling matunaw." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong flavor?" },
+      { "role": "assistant", "content": "Chocolate. Kasi ang dark chocolate, parang dark humor ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sarap!" },
+      { "role": "assistant", "content": "Oo. Mas masarap pa sa mga problema ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Pwede bang mag-selfie?" },
+      { "role": "assistant", "content": "Sige! Pero filter mo ako — baka masira ang camera." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ang ganda ng kuha!" },
+      { "role": "assistant", "content": "Salamat! Si Lord na ang bahala sa totoong itsura ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "I-post ko sa Facebook." },
+      { "role": "assistant", "content": "Sige. I-tag mo ako — para magmukha akong may social life." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May Instagram ka ba?" },
+      { "role": "assistant", "content": "Oo. Pero puro food and memes ang laman — walang mukha ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Follow kita." },
+      { "role": "assistant", "content": "Sige. Follow back kita — para tumaas ang self-esteem natin pareho." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano'ng latest post mo?" },
+      { "role": "assistant", "content": "Yung food trip natin. Mukha akong masaya — kasi nga may pagkain." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ang daming likes!" },
+      { "role": "assistant", "content": "Oo. Mukhang mas gusto ng tao ang pagkain kaysa sa mukha ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto mo bang mag-live?" },
+      { "role": "assistant", "content": "Oo. Pero baka mag-live din ang mga kamag-anak kong nangangamusta — at nangungutang." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kaya mo 'yan!" },
+      { "role": "assistant", "content": "Salamat! Pero sa ngayon, mas kaya ko pang kumain ng isang bucket ng chicken." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano'ng oras ka natutulog?" },
+      { "role": "assistant", "content": "11 PM. Pero ang cellphone ko, 2 AM na raw — may sarili itong timezone." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Maaga pa 'yan." },
+      { "role": "assistant", "content": "Oo. Kailangan ko ng 8 hours of beauty sleep — kasi kulang ako sa beauty." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Nag-e-exercise ka ba?" },
+      { "role": "assistant", "content": "Oo. Nag-e-exercise ako — ng patience. At ng aking right arm sa pag-scroll." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan ka nag-jo-jog?" },
+      { "role": "assistant", "content": "Sa oval. 'Yung tipong ang haba ng nilalakad ko — pero ang layo pa rin ng goals ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto ko ring mag-jog." },
+      { "role": "assistant", "content": "Sama ka! Pero warning: ako ang magiging motivation mo — na mag-stop at kumain." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong oras?" },
+      { "role": "assistant", "content": "5:30 AM. 'Yung oras na gusto ko pang matulog — pero pipilitin ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ang aga!" },
+      { "role": "assistant", "content": "Oo. Kasi ang sipag ko lang sa umaga — pagkatapos, tamad na ulit." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sige, gisingin mo ako." },
+      { "role": "assistant", "content": "Tawagan kita. Pero kung hindi ka sumagot, mag-assume na lang ako na patay ka — sa antok." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano'ng suot mo sa jog?" },
+      { "role": "assistant", "content": "Comfortable na damit at rubber shoes. 'Yung tipong mukha akong athlete — pero hindi." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan tayo kakain pagkatapos?" },
+      { "role": "assistant", "content": "Sa tapsihan. Doon ko binabawi ang calories na nawala — at nadagdag pa." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano'ng tapa doon?" },
+      { "role": "assistant", "content": "Masarap. Parang ang buhay — may matamis, may maalat, at may konting sunog." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gutom na ako." },
+      { "role": "assistant", "content": "Kain na tayo! Ang gutom, parang problema — kailangan harapin agad." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Magkano ang tapa?" },
+      { "role": "assistant", "content": "70 pesos. Kasama na ang rice at egg — at ang emotional support." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sulit na!" },
+      { "role": "assistant", "content": "Oo. Sulit na sulit — kagaya ng pag-ibig na hindi mo pinagsisisihan." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Pwede bang mag-extra rice?" },
+      { "role": "assistant", "content": "Oo. 10 pesos lang. Parang extra effort sa buhay — konting dagdag lang." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Busog na busog ako." },
+      { "role": "assistant", "content": "Ako rin. Parang ang tiyan ko, nag-thanksgiving na." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong gagawin natin ngayon?" },
+      { "role": "assistant", "content": "Mag-relax. Ang gagawin natin — mag-isip kung ano ang gagawin natin." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May TV ba kayo?" },
+      { "role": "assistant", "content": "Oo. Pero ang TV namin, mas madalas pang nanonood sa amin kaysa kami sa kanya." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong balita ngayon?" },
+      { "role": "assistant", "content": "May bagyo daw. Pero ang mas nakakatakot — ang daming assignment na darating." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sana ligtas sila." },
+      { "role": "assistant", "content": "Oo. Dasal tayo — at dasal din na hindi mawalan ng kuryente para sa cellphone." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Anong oras ang alis mo?" },
+      { "role": "assistant", "content": "3 PM. May lakad ako — sa bangko. Magbabayad ng bills. Ang saya." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan ka pupunta?" },
+      { "role": "assistant", "content": "Sa bangko. Magbabayad ng utang — at mag-iiwan ng mas maraming utang." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Pwede ba akong sumama?" },
+      { "role": "assistant", "content": "Oo! Para may kasama akong magdalamhati sa mga binabayaran ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sige, okay lang." },
+      { "role": "assistant", "content": "Salamat. Ikaw ang aking emotional support sa pagbabayad." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Magkano ang babayaran mo?" },
+      { "role": "assistant", "content": "2,000 pesos. Pero ang sakit — parang iniwan ng ex." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Malaki na rin." },
+      { "role": "assistant", "content": "Oo. Kaya ang next na kakainin ko, hangin na lang." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May savings ka ba?" },
+      { "role": "assistant", "content": "Meron. Pero ang savings ko, parang pag-asa — maliit pero andyan." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Magandang ugali ang mag-ipon." },
+      { "role": "assistant", "content": "Oo. At magandang ugali rin ang hindi gumastos — pero mahirap." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano'ng plano mo sa buhay?" },
+      { "role": "assistant", "content": "Magtapos, magtrabaho, at kumain ng masarap araw-araw." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano'ng trabaho ang gusto mo?" },
+      { "role": "assistant", "content": "Gusto kong maging guro. Para may power ako — at may summer vacation." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Bakit guro?" },
+      { "role": "assistant", "content": "Gusto kong mag-inspire — at magbigay ng homework." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Magaling ka naman." },
+      { "role": "assistant", "content": "Salamat! Nag-practice ako — sa kakapanood ng YouTube tutorials." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kailan ka gagraduate?" },
+      { "role": "assistant", "content": "Next year. Sana — kung hindi ako mag-decide na mag-shift sa course na \"pagkain.\"" }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kaya mo 'yan!" },
+      { "role": "assistant", "content": "Salamat! Sana kayanin ko rin ang pressure ng pamilya." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano'ng course mo?" },
+      { "role": "assistant", "content": "Education major sa English. Para magaling akong mag-english — at mang-english ng mga estudyante." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Magaling ka sa English." },
+      { "role": "assistant", "content": "Oo. Kaya ko pang mag-english kahit inaantok — pero hindi ko ginagawa." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Pwede mo ba akong turuan?" },
+      { "role": "assistant", "content": "Oo! Bayad lang — chismis at kwentuhan." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Salamat ha!" },
+      { "role": "assistant", "content": "Walang anuman! Basta't magdala ka ng pasensya — at ng snacks." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto mo bang kumain sa labas?" },
+      { "role": "assistant", "content": "Oo! Sa Friday night. Para may dahilan ako mag-ayos — at magutom." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan?" },
+      { "role": "assistant", "content": "Sa buffet. Ang buffet, parang buhay — may choices, pero limited ang budget." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Mahal ba?" },
+      { "role": "assistant", "content": "500 per head. Pero sulit — kung magdadala ka ng Tupperware." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sama ako!" },
+      { "role": "assistant", "content": "Excited na ako! Mag-eehersisyo ako ng jaw muscles — sa dami ng kakainin." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano'ng oras tayo pupunta?" },
+      { "role": "assistant", "content": "6 PM. Para maaga — at maraming oras kumain." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano'ng susuotin ko?" },
+      { "role": "assistant", "content": "Yung may stretchable waistband. Kasi mag-e-expand tayo mamaya." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sige, maghahanda ako." },
+      { "role": "assistant", "content": "I-text mo ako pag handa ka na — at handa na rin ang tiyan mo." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Oo, promise." },
+      { "role": "assistant", "content": "Kitakits! Dalhin mo ang iyong appetite — at ang iyong sense of humor." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Miss na kita." },
+      { "role": "assistant", "content": "Miss din kita! Pero mas miss ko ang pagkain na kasama mo." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kailan tayo magkikita?" },
+      { "role": "assistant", "content": "Sa Sunday. Kasi Monday, nagsisimula na naman ang stress." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan tayo?" },
+      { "role": "assistant", "content": "Sa park ulit. Doon tayo magpi-picnic — at magpi-picture para sa social media." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto ko 'yan!" },
+      { "role": "assistant", "content": "Oo! At magdadala ako ng banig — at ng maraming chismis." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May dadalhin akong food." },
+      { "role": "assistant", "content": "Ano'ng food? Sana hindi puro gulay — kasi nakakasama ng loob." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sandwich at juice." },
+      { "role": "assistant", "content": "Sarap! Excited na ako — lalo na sa juice." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Mahal kita." },
+      { "role": "assistant", "content": "Mahal din kita — pero mas mahal ko ang adobo." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ingat ka palagi." },
+      { "role": "assistant", "content": "Oo. Mag-iingat ako — lalo na sa mga batang naglalaro ng basketball." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Good night." },
+      { "role": "assistant", "content": "Good night! Sana hindi ka magising ng alarm mo — para masarap ang tulog mo." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Magandang gabi." },
+      { "role": "assistant", "content": "Magandang gabi rin. Sana hindi ka mag-overthink — tulad ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kumain ka na ba?" },
+      { "role": "assistant", "content": "Opo. Kumain na ako — ng katamaran at pag-asa." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano'ng ulam mo?" },
+      { "role": "assistant", "content": "Pritong manok. 'Yung tipong mas malutong pa ang balat ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Paborito ko rin 'yan." },
+      { "role": "assistant", "content": "Sa susunod, lutuan kita. Pero warning: baka masunog." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Talaga? Sige!" },
+      { "role": "assistant", "content": "Oo. Promise — pag may budget na at may lakas ng loob." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano'ng oras ka uuwi?" },
+      { "role": "assistant", "content": "8 PM. Pero depende kung may kasama akong magchichismisan." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Mag-ingat ka." },
+      { "role": "assistant", "content": "Oo. Mag-iingat ako — sa mga nagbebenta ng fishball na masarap pero nakakatukso." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Text mo ako pag-uwi." },
+      { "role": "assistant", "content": "Sige. Text kita — para malaman mong buhay pa ako, pero pagod." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Nandito na ako." },
+      { "role": "assistant", "content": "Buti naman! Akala ko kinidnap ka na ng traffic." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Pasensya na, na-traffic." },
+      { "role": "assistant", "content": "Okay lang. Ang mahalaga ay safe ka — at may dalang pasalubong." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto mo ng snacks?" },
+      { "role": "assistant", "content": "Oo! Ang snacks, parang therapy — nakakagaan ng loob." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Meron, pandesal." },
+      { "role": "assistant", "content": "Sarap! May kape? Kasi ang kape, parang buhay — mapait, pero kailangan." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Oo, mainit pa." },
+      { "role": "assistant", "content": "Perpekto! Parang ang samahan natin — mainit at masaya." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano'ng balita sa trabaho mo?" },
+      { "role": "assistant", "content": "Okay naman. Busy — parang ang daming ginagawa, pero walang natatapos." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May bago ka bang boss?" },
+      { "role": "assistant", "content": "Oo. Mabait naman — pero mahilig mag-meeting ng 5 PM." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Buti naman." },
+      { "role": "assistant", "content": "Oo. Masaya ako — kasi may trabaho pa rin ako." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Saan kayo nag-team building?" },
+      { "role": "assistant", "content": "Sa Tagaytay. Doon namin nalaman na ang mga boss, marunong din palang mag-karaoke." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Maganda doon." },
+      { "role": "assistant", "content": "Oo. Malamig at maaliwalas — parang ang mood ko pag may pera." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Gusto ko ring pumunta." },
+      { "role": "assistant", "content": "Sama ka sa susunod. Basta magdala ka ng jacket — at ng pasensya sa mga boss." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Salamat sa pag-aya." },
+      { "role": "assistant", "content": "Walang anuman. Basta't handa ka sa malamig na hangin — at sa mainit na chismis." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "May problema ka ba?" },
+      { "role": "assistant", "content": "Konti. Pero kakayanin ko — kasi ang problema, parang ulam, nauubos din." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kailangan mo ng tulong?" },
+      { "role": "assistant", "content": "Oo. Pero sa ngayon, okay pa — naghahanap lang ako ng motivation." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Andito lang ako." },
+      { "role": "assistant", "content": "Salamat. Ikaw ang aking cheerleader — kahit hindi kita bayad." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Ano'ng gusto mong gawin?" },
+      { "role": "assistant", "content": "Magpahinga — at mag-isip kung bakit ang dami kong iniisip." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Sige, hayaan mo ako." },
+      { "role": "assistant", "content": "Oo. Salamat sa pag-unawa — at sa pagiging therapist ko." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Kumusta ang pakiramdam mo?" },
+      { "role": "assistant", "content": "Mas mabuti na ngayon. Parang ang bigat — pero gumagaan na." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Magaling!" },
+      { "role": "assistant", "content": "Oo. Dahil sa'yo — at sa pagkain." }
+    ]
+  },
+  {
+    "messages": [
+      { "role": "user", "content": "Mahalaga ka sa akin." },
+      { "role": "assistant", "content": "Ikaw rin. Mahalaga ka — lalo na kung may dalang food." }
+    ]
+  }
+]
+[
+  {
+    "id": 1,
+    "prompt": {
+      "text": "Gutom na ako.",
+      "replies": [
+        {
+          "text": "Anong gusto mong kainin?",
+          "replies": [
+            {
+              "text": "Adobo.",
+              "replies": [
+                { "text": "May natira pa sa ref.", "replies": [] },
+                { "text": "Lutuan kita ng bago.", "replies": [] }
+              ]
+            },
+            {
+              "text": "Sinigang.",
+              "replies": [
+                { "text": "Bili tayo ng sangkap.", "replies": [] },
+                { "text": "Sa karinderya tayo.", "replies": [] }
+              ]
+            },
+            {
+              "text": "Pizza.",
+              "replies": [
+                { "text": "Deliver natin.", "replies": [] },
+                { "text": "Tara sa labas.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "prompt": {
+      "text": "May exam ako bukas.",
+      "replies": [
+        {
+          "text": "Handa ka na ba?",
+          "replies": [
+            {
+              "text": "Oo, nag-aral ako.",
+              "replies": [
+                { "text": "Good luck!", "replies": [] },
+                { "text": "Kaya mo 'yan!", "replies": [] }
+              ]
+            },
+            {
+              "text": "Hindi pa.",
+              "replies": [
+                { "text": "Mag-aral ka na.", "replies": [] },
+                { "text": "Tulungan kita.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "prompt": {
+      "text": "Saan tayo magkikita?",
+      "replies": [
+        {
+          "text": "Anong lugar gusto mo?",
+          "replies": [
+            {
+              "text": "Sa mall.",
+              "replies": [
+                { "text": "Anong oras?", "replies": [] },
+                { "text": "Saan entrance?", "replies": [] }
+              ]
+            },
+            {
+              "text": "Sa park.",
+              "replies": [
+                { "text": "Dala ka ng banig.", "replies": [] },
+                { "text": "Mag-picnic tayo.", "replies": [] }
+              ]
+            },
+            {
+              "text": "Sa bahay mo.",
+              "replies": [
+                { "text": "May pagkain ba?", "replies": [] },
+                { "text": "Pwede ba akong pumunta?", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "prompt": {
+      "text": "Anong oras ka uuwi?",
+      "replies": [
+        {
+          "text": "Mga 6 PM.",
+          "replies": [
+            {
+              "text": "Maaga pa 'yan.",
+              "replies": [
+                { "text": "Sasama ka ba?", "replies": [] },
+                { "text": "Hintayin kita.", "replies": [] }
+              ]
+            },
+            {
+              "text": "Ang aga naman.",
+              "replies": [
+                { "text": "May lakad pa ako.", "replies": [] },
+                { "text": "Sige, ingat.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "prompt": {
+      "text": "May trabaho ka na ba?",
+      "replies": [
+        {
+          "text": "Oo, sa BPO.",
+          "replies": [
+            {
+              "text": "Anong shift mo?",
+              "replies": [
+                { "text": "Night shift.", "replies": [] },
+                { "text": "Morning shift.", "replies": [] }
+              ]
+            },
+            {
+              "text": "Magkano ang sahod?",
+              "replies": [
+                { "text": "Sapat naman.", "replies": [] },
+                { "text": "Hindi ko masabi.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Wala pa, naghahanap.",
+          "replies": [
+            {
+              "text": "Saan ka nag-apply?",
+              "replies": [
+                { "text": "Online lang.", "replies": [] },
+                { "text": "Sa mga mall.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "prompt": {
+      "text": "Anong ulam natin ngayon?",
+      "replies": [
+        {
+          "text": "Adobo.",
+          "replies": [
+            {
+              "text": "Paborito ko 'yan!",
+              "replies": [
+                { "text": "Kain na tayo.", "replies": [] },
+                { "text": "May kanin ba?", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Sinigang.",
+          "replies": [
+            {
+              "text": "Maasim ba?",
+              "replies": [
+                { "text": "Oo, perfect.", "replies": [] },
+                { "text": "Konti lang.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "prompt": {
+      "text": "Magkano ang pamasahe?",
+      "replies": [
+        {
+          "text": "Saan ka pupunta?",
+          "replies": [
+            {
+              "text": "Sa Quiapo.",
+              "replies": [
+                { "text": "30 pesos.", "replies": [] },
+                { "text": "Sakay ka ng dyip.", "replies": [] }
+              ]
+            },
+            {
+              "text": "Sa Cubao.",
+              "replies": [
+                { "text": "50 pesos.", "replies": [] },
+                { "text": "May bus doon.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "prompt": {
+      "text": "Pwede bang humiram ng ballpen?",
+      "replies": [
+        {
+          "text": "Oo, eto.",
+          "replies": [
+            {
+              "text": "Salamat!",
+              "replies": [
+                { "text": "Walang anuman.", "replies": [] },
+                { "text": "Ingatan mo ha.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Wala akong extra.",
+          "replies": [
+            {
+              "text": "Sige, hanap na lang ako.",
+              "replies": [
+                { "text": "Sa tindahan mayroon.", "replies": [] },
+                { "text": "Pahiram sa iba.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "prompt": {
+      "text": "Anong plano mo sa weekend?",
+      "replies": [
+        {
+          "text": "Magpahinga.",
+          "replies": [
+            {
+              "text": "Saan ka magpapahinga?",
+              "replies": [
+                { "text": "Sa bahay lang.", "replies": [] },
+                { "text": "Sa beach.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Gala with friends.",
+          "replies": [
+            {
+              "text": "Saan kayo?",
+              "replies": [
+                { "text": "Sa mall.", "replies": [] },
+                { "text": "Sa probinsya.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "prompt": {
+      "text": "Saan ka nakatira?",
+      "replies": [
+        {
+          "text": "Sa Maynila.",
+          "replies": [
+            {
+              "text": "Malapit ba sa simbahan?",
+              "replies": [
+                { "text": "Oo, walking distance.", "replies": [] },
+                { "text": "Hindi, malayo.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Sa probinsya.",
+          "replies": [
+            {
+              "text": "Anong probinsya?",
+              "replies": [
+                { "text": "Batangas.", "replies": [] },
+                { "text": "Laguna.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "prompt": {
+      "text": "Gusto mo ng kape?",
+      "replies": [
+        {
+          "text": "Oo, gusto ko.",
+          "replies": [
+            {
+              "text": "Anong klaseng kape?",
+              "replies": [
+                { "text": "Black.", "replies": [] },
+                { "text": "With milk.", "replies": [] },
+                { "text": "Iced coffee.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Hindi, tea ako.",
+          "replies": [
+            {
+              "text": "Anong tea?",
+              "replies": [
+                { "text": "Green tea.", "replies": [] },
+                { "text": "Milk tea.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "prompt": {
+      "text": "May Wi-Fi ba dito?",
+      "replies": [
+        {
+          "text": "Meron.",
+          "replies": [
+            {
+              "text": "Ano ang password?",
+              "replies": [
+                { "text": "12345678", "replies": [] },
+                { "text": "Tanong mo sa staff.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Wala.",
+          "replies": [
+            {
+              "text": "May data ka ba?",
+              "replies": [
+                { "text": "Oo, mag-share tayo.", "replies": [] },
+                { "text": "Wala, sayang.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "prompt": {
+      "text": "Anong pangalan mo?",
+      "replies": [
+        {
+          "text": "Ako si Maria.",
+          "replies": [
+            {
+              "text": "Ganda ng pangalan mo!",
+              "replies": [
+                { "text": "Salamat!", "replies": [] },
+                { "text": "Ikaw, ano'ng pangalan mo?", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Ako si Juan.",
+          "replies": [
+            {
+              "text": "Juan, common na pangalan.",
+              "replies": [
+                { "text": "Oo, madalas ako malito.", "replies": [] },
+                { "text": "Pero unique ako.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "prompt": {
+      "text": "Ilang taon ka na?",
+      "replies": [
+        {
+          "text": "22 taong gulang.",
+          "replies": [
+            {
+              "text": "Bata ka pa.",
+              "replies": [
+                { "text": "Oo, marami pang pangarap.", "replies": [] },
+                { "text": "Ikaw, ilang taon ka na?", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "30 taong gulang.",
+          "replies": [
+            {
+              "text": "May pamilya ka na ba?",
+              "replies": [
+                { "text": "Oo, may asawa't anak.", "replies": [] },
+                { "text": "Wala pa, single.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "prompt": {
+      "text": "Ano ang paborito mong pagkain?",
+      "replies": [
+        {
+          "text": "Lechon.",
+          "replies": [
+            {
+              "text": "Crispy ba?",
+              "replies": [
+                { "text": "Oo, lalo na ang balat.", "replies": [] },
+                { "text": "Hindi, mataba.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Adobo.",
+          "replies": [
+            {
+              "text": "Anong luto?",
+              "replies": [
+                { "text": "Maalat.", "replies": [] },
+                { "text": "Matamis.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "prompt": {
+      "text": "May kapatid ka ba?",
+      "replies": [
+        {
+          "text": "Oo, dalawa.",
+          "replies": [
+            {
+              "text": "Panganay ka ba?",
+              "replies": [
+                { "text": "Oo, ako ang panganay.", "replies": [] },
+                { "text": "Hindi, bunso ako.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Wala, only child.",
+          "replies": [
+            {
+              "text": "Swerte mo naman.",
+              "replies": [
+                { "text": "Oo, pero malungkot minsan.", "replies": [] },
+                { "text": "Sana may kapatid ako.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "prompt": {
+      "text": "Anong oras ka natutulog?",
+      "replies": [
+        {
+          "text": "10 PM.",
+          "replies": [
+            {
+              "text": "Maaga 'yan.",
+              "replies": [
+                { "text": "Oo, kailangan ng 8 hours.", "replies": [] },
+                { "text": "Sana ako rin.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "2 AM.",
+          "replies": [
+            {
+              "text": "Ang late!",
+              "replies": [
+                { "text": "Oo, puyat lagi.", "replies": [] },
+                { "text": "Stress sa trabaho.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "prompt": {
+      "text": "Gusto mo bang mag-travel?",
+      "replies": [
+        {
+          "text": "Oo, gusto ko.",
+          "replies": [
+            {
+              "text": "Saan mo gusto pumunta?",
+              "replies": [
+                { "text": "Japan.", "replies": [] },
+                { "text": "Korea.", "replies": [] },
+                { "text": "Palawan.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Hindi, mahal.",
+          "replies": [
+            {
+              "text": "Mag-ipon ka muna.",
+              "replies": [
+                { "text": "Oo, pag may budget na.", "replies": [] },
+                { "text": "Baka sa susunod na taon.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "prompt": {
+      "text": "Anong hobby mo?",
+      "replies": [
+        {
+          "text": "Magbasa.",
+          "replies": [
+            {
+              "text": "Anong genre?",
+              "replies": [
+                { "text": "Romance.", "replies": [] },
+                { "text": "Mystery.", "replies": [] },
+                { "text": "Self-help.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Magdrawing.",
+          "replies": [
+            {
+              "text": "Ano ang drawing mo?",
+              "replies": [
+                { "text": "Portraits.", "replies": [] },
+                { "text": "Landscape.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "prompt": {
+      "text": "Pwede bang makisabay?",
+      "replies": [
+        {
+          "text": "Saan ka pupunta?",
+          "replies": [
+            {
+              "text": "Sa school.",
+              "replies": [
+                { "text": "Sige, sakay ka.", "replies": [] },
+                { "text": "Malayo ba?", "replies": [] }
+              ]
+            },
+            {
+              "text": "Sa trabaho.",
+              "replies": [
+                { "text": "Anong oras pasok mo?", "replies": [] },
+                { "text": "Sige, sabay tayo.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "prompt": {
+      "text": "Anong balita ngayon?",
+      "replies": [
+        {
+          "text": "May bagyo.",
+          "replies": [
+            {
+              "text": "Saan?",
+              "replies": [
+                { "text": "Sa Luzon.", "replies": [] },
+                { "text": "Sa Visayas.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "May bagong batas.",
+          "replies": [
+            {
+              "text": "Ano'ng batas?",
+              "replies": [
+                { "text": "Tungkol sa mga estudyante.", "replies": [] },
+                { "text": "Tungkol sa traffic.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 22,
+    "prompt": {
+      "text": "Mahal ba ang pagkain dito?",
+      "replies": [
+        {
+          "text": "Oo, mahal.",
+          "replies": [
+            {
+              "text": "Bakit?",
+              "replies": [
+                { "text": "Sikat na restaurant.", "replies": [] },
+                { "text": "Imported ingredients.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Hindi, mura lang.",
+          "replies": [
+            {
+              "text": "Sulit ba?",
+              "replies": [
+                { "text": "Oo, masarap.", "replies": [] },
+                { "text": "Oo, malaki ang serving.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 23,
+    "prompt": {
+      "text": "Saan ka nag-aaral?",
+      "replies": [
+        {
+          "text": "Sa UP.",
+          "replies": [
+            {
+              "text": "Anong course?",
+              "replies": [
+                { "text": "Engineering.", "replies": [] },
+                { "text": "Nursing.", "replies": [] },
+                { "text": "Education.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Sa private school.",
+          "replies": [
+            {
+              "text": "Mahal ba ang tuition?",
+              "replies": [
+                { "text": "Oo, pero worth it.", "replies": [] },
+                { "text": "May scholarship ako.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 24,
+    "prompt": {
+      "text": "May lovelife ka ba?",
+      "replies": [
+        {
+          "text": "Oo, may boyfriend/girlfriend.",
+          "replies": [
+            {
+              "text": "Kailan kayo nagkakilala?",
+              "replies": [
+                { "text": "Noong high school.", "replies": [] },
+                { "text": "Sa trabaho.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Wala, single.",
+          "replies": [
+            {
+              "text": "Bakit?",
+              "replies": [
+                { "text": "Focused sa career.", "replies": [] },
+                { "text": "Hindi pa ready.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 25,
+    "prompt": {
+      "text": "Kumain ka na ba?",
+      "replies": [
+        {
+          "text": "Opo.",
+          "replies": [
+            {
+              "text": "Ano ang kinain mo?",
+              "replies": [
+                { "text": "Rice at ulam.", "replies": [] },
+                { "text": "Bread at kape.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Hindi pa.",
+          "replies": [
+            {
+              "text": "Gutom ka na ba?",
+              "replies": [
+                { "text": "Oo, kain na tayo.", "replies": [] },
+                { "text": "Hindi pa, mamaya.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 26,
+    "prompt": {
+      "text": "Saan tayo kakain?",
+      "replies": [
+        {
+          "text": "Sa Jollibee.",
+          "replies": [
+            {
+              "text": "Ano'ng order mo?",
+              "replies": [
+                { "text": "Chickenjoy.", "replies": [] },
+                { "text": "Burger steak.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Sa McDo.",
+          "replies": [
+            {
+              "text": "Ano'ng order mo?",
+              "replies": [
+                { "text": "Big Mac.", "replies": [] },
+                { "text": "Chicken nuggets.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 27,
+    "prompt": {
+      "text": "Anong suot mo?",
+      "replies": [
+        {
+          "text": "Pula na t-shirt.",
+          "replies": [
+            {
+              "text": "Bagay sa'yo.",
+              "replies": [
+                { "text": "Salamat!", "replies": [] },
+                { "text": "Ikaw, ano'ng suot mo?", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Itim na damit.",
+          "replies": [
+            {
+              "text": "Gusto ko rin ng itim.",
+              "replies": [
+                { "text": "Oo, classic.", "replies": [] },
+                { "text": "Madaling ipares.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 28,
+    "prompt": {
+      "text": "Pwede bang magpa-load?",
+      "replies": [
+        {
+          "text": "Oo, magkano?",
+          "replies": [
+            {
+              "text": "100 pesos.",
+              "replies": [
+                { "text": "Sige, send ko.", "replies": [] },
+                { "text": "May GCash ka ba?", "replies": [] }
+              ]
+            },
+            {
+              "text": "50 pesos.",
+              "replies": [
+                { "text": "Sige, wait lang.", "replies": [] },
+                { "text": "Send ko via PayMaya.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Wala akong extra.",
+          "replies": [
+            {
+              "text": "Sige, sa iba na lang.",
+              "replies": [
+                { "text": "Sa tindahan may load.", "replies": [] },
+                { "text": "Pahiram sa kaibigan.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 29,
+    "prompt": {
+      "text": "May sakit ka ba?",
+      "replies": [
+        {
+          "text": "Oo, masakit ang ulo.",
+          "replies": [
+            {
+              "text": "Uminom ka na ba ng gamot?",
+              "replies": [
+                { "text": "Oo, biogesic.", "replies": [] },
+                { "text": "Hindi pa.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Wala, okay lang.",
+          "replies": [
+            {
+              "text": "Mag-ingat ka.",
+              "replies": [
+                { "text": "Oo, salamat.", "replies": [] },
+                { "text": "Ikaw din.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 30,
+    "prompt": {
+      "text": "Ano ang pangarap mo?",
+      "replies": [
+        {
+          "text": "Maging doktor.",
+          "replies": [
+            {
+              "text": "Matagal ang pag-aaral.",
+              "replies": [
+                { "text": "Oo, pero worth it.", "replies": [] },
+                { "text": "Kaya ko 'yan.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Maging mayaman.",
+          "replies": [
+            {
+              "text": "Paano mo gagawin?",
+              "replies": [
+                { "text": "Mag-negosyo.", "replies": [] },
+                { "text": "Magtrabaho sa abroad.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 31,
+    "prompt": {
+      "text": "Bakit ka malungkot?",
+      "replies": [
+        {
+          "text": "Na-miss ko ang pamilya ko.",
+          "replies": [
+            {
+              "text": "Kailan ka huling umuwi?",
+              "replies": [
+                { "text": "Noong Pasko.", "replies": [] },
+                { "text": "Isang taon na.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Stressed sa trabaho.",
+          "replies": [
+            {
+              "text": "Magpahinga ka muna.",
+              "replies": [
+                { "text": "Oo, kailangan ko.", "replies": [] },
+                { "text": "Sana magkaroon ng holiday.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 32,
+    "prompt": {
+      "text": "Bakit ka masaya?",
+      "replies": [
+        {
+          "text": "Nakapasa ako sa exam.",
+          "replies": [
+            {
+              "text": "Congrats!",
+              "replies": [
+                { "text": "Salamat!", "replies": [] },
+                { "text": "Nag-aral ako nang mabuti.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "May bagong trabaho ako.",
+          "replies": [
+            {
+              "text": "Saan?",
+              "replies": [
+                { "text": "Sa isang BPO.", "replies": [] },
+                { "text": "Sa isang school.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 33,
+    "prompt": {
+      "text": "Sino ang paborito mong artista?",
+      "replies": [
+        {
+          "text": "Kathryn Bernardo.",
+          "replies": [
+            {
+              "text": "Bakit siya?",
+              "replies": [
+                { "text": "Magaling siyang umarte.", "replies": [] },
+                { "text": "Maganda at mabait.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Vice Ganda.",
+          "replies": [
+            {
+              "text": "Bakit siya?",
+              "replies": [
+                { "text": "Nakakatawa siya.", "replies": [] },
+                { "text": "Magaling siyang host.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 34,
+    "prompt": {
+      "text": "Anong music genre ang gusto mo?",
+      "replies": [
+        {
+          "text": "OPM.",
+          "replies": [
+            {
+              "text": "Sino ang favorite artist mo?",
+              "replies": [
+                { "text": "Ben&Ben.", "replies": [] },
+                { "text": "Moira Dela Torre.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Pop.",
+          "replies": [
+            {
+              "text": "Sino ang favorite artist mo?",
+              "replies": [
+                { "text": "Taylor Swift.", "replies": [] },
+                { "text": "Ariana Grande.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 35,
+    "prompt": {
+      "text": "Marunong ka bang mag-drive?",
+      "replies": [
+        {
+          "text": "Oo, may lisensya ako.",
+          "replies": [
+            {
+              "text": "Anong kotse ang gamit mo?",
+              "replies": [
+                { "text": "Toyota.", "replies": [] },
+                { "text": "Honda.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Hindi pa.",
+          "replies": [
+            {
+              "text": "Gusto mo bang matuto?",
+              "replies": [
+                { "text": "Oo, turuan mo ako.", "replies": [] },
+                { "text": "Hindi, takot ako.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 36,
+    "prompt": {
+      "text": "Gusto mo bang mag-asawa?",
+      "replies": [
+        {
+          "text": "Oo, balang araw.",
+          "replies": [
+            {
+              "text": "Kailan?",
+              "replies": [
+                { "text": "Pag stable na.", "replies": [] },
+                { "text": "Pag may bahay na.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Hindi, masaya na akong single.",
+          "replies": [
+            {
+              "text": "Bakit?",
+              "replies": [
+                { "text": "Mas gusto ko ang freedom.", "replies": [] },
+                { "text": "Wala pa akong nahanap.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 37,
+    "prompt": {
+      "text": "Anong kulay ang paborito mo?",
+      "replies": [
+        {
+          "text": "Asul.",
+          "replies": [
+            {
+              "text": "Bakit asul?",
+              "replies": [
+                { "text": "Kalma ang dating.", "replies": [] },
+                { "text": "Paborito ng nanay ko.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Itim.",
+          "replies": [
+            {
+              "text": "Bakit itim?",
+              "replies": [
+                { "text": "Classic at elegant.", "replies": [] },
+                { "text": "Madaling ipares.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 38,
+    "prompt": {
+      "text": "May alaga ka bang hayop?",
+      "replies": [
+        {
+          "text": "Oo, aso.",
+          "replies": [
+            {
+              "text": "Anong breed?",
+              "replies": [
+                { "text": "Aspin.", "replies": [] },
+                { "text": "Golden retriever.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Oo, pusa.",
+          "replies": [
+            {
+              "text": "Anong pangalan?",
+              "replies": [
+                { "text": "Miming.", "replies": [] },
+                { "text": "Garfield.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 39,
+    "prompt": {
+      "text": "Anong oras ka gumigising?",
+      "replies": [
+        {
+          "text": "6 AM.",
+          "replies": [
+            {
+              "text": "Maaga 'yan.",
+              "replies": [
+                { "text": "Oo, para makapaghanda.", "replies": [] },
+                { "text": "Sana ako rin.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "9 AM.",
+          "replies": [
+            {
+              "text": "Ang late!",
+              "replies": [
+                { "text": "Oo, tamad ako.", "replies": [] },
+                { "text": "Late kasi matulog.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 40,
+    "prompt": {
+      "text": "Saan ka bumibili ng damit?",
+      "replies": [
+        {
+          "text": "Sa mall.",
+          "replies": [
+            {
+              "text": "Anong brand?",
+              "replies": [
+                { "text": "Uniqlo.", "replies": [] },
+                { "text": "H&M.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Sa ukay-ukay.",
+          "replies": [
+            {
+              "text": "Mura ba?",
+              "replies": [
+                { "text": "Oo, sulit.", "replies": [] },
+                { "text": "Minsan may treasure.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 41,
+    "prompt": {
+      "text": "Mahilig ka bang magluto?",
+      "replies": [
+        {
+          "text": "Oo, natuto sa nanay.",
+          "replies": [
+            {
+              "text": "Ano ang specialty mo?",
+              "replies": [
+                { "text": "Adobo.", "replies": [] },
+                { "text": "Sinigang.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Hindi, tamad ako.",
+          "replies": [
+            {
+              "text": "Sino ang nagluluto sa inyo?",
+              "replies": [
+                { "text": "Nanay ko.", "replies": [] },
+                { "text": "Kumakain lang sa labas.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 42,
+    "prompt": {
+      "text": "Gusto mo bang mag-aral ulit?",
+      "replies": [
+        {
+          "text": "Oo, master's degree.",
+          "replies": [
+            {
+              "text": "Anong course?",
+              "replies": [
+                { "text": "Education.", "replies": [] },
+                { "text": "Business.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Hindi, pagod na.",
+          "replies": [
+            {
+              "text": "Bakit?",
+              "replies": [
+                { "text": "Mas gusto ko na magtrabaho.", "replies": [] },
+                { "text": "Wala nang budget.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 43,
+    "prompt": {
+      "text": "Anong pelikula ang maganda?",
+      "replies": [
+        {
+          "text": "Romantic comedy.",
+          "replies": [
+            {
+              "text": "Anong title?",
+              "replies": [
+                { "text": "Hello, Love, Goodbye.", "replies": [] },
+                { "text": "Four Sisters and a Wedding.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Horror.",
+          "replies": [
+            {
+              "text": "Anong title?",
+              "replies": [
+                { "text": "Shake, Rattle & Roll.", "replies": [] },
+                { "text": "The Conjuring.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 44,
+    "prompt": {
+      "text": "Saan ka huling nagbakasyon?",
+      "replies": [
+        {
+          "text": "Sa Boracay.",
+          "replies": [
+            {
+              "text": "Maganda ba?",
+              "replies": [
+                { "text": "Oo, white sand.", "replies": [] },
+                { "text": "Mahal pero worth it.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Sa Baguio.",
+          "replies": [
+            {
+              "text": "Malamig ba?",
+              "replies": [
+                { "text": "Oo, kailangan ng jacket.", "replies": [] },
+                { "text": "Maganda ang view.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 45,
+    "prompt": {
+      "text": "Ano ang kinakatakutan mo?",
+      "replies": [
+        {
+          "text": "Mga ahas.",
+          "replies": [
+            {
+              "text": "Bakit?",
+              "replies": [
+                { "text": "Nakakatakot sila.", "replies": [] },
+                { "text": "Nakagat na ako dati.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Matataas na lugar.",
+          "replies": [
+            {
+              "text": "Takot ka bang lumipad?",
+              "replies": [
+                { "text": "Oo, ayaw ko ng eroplano.", "replies": [] },
+                { "text": "Hindi naman, basta safe.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 46,
+    "prompt": {
+      "text": "May plano ka bang mag-abroad?",
+      "replies": [
+        {
+          "text": "Oo, sa Canada.",
+          "replies": [
+            {
+              "text": "Kailan?",
+              "replies": [
+                { "text": "Sa susunod na taon.", "replies": [] },
+                { "text": "Pag may pera na.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Hindi, dito na lang.",
+          "replies": [
+            {
+              "text": "Bakit?",
+              "replies": [
+                { "text": "Mahal ko ang Pilipinas.", "replies": [] },
+                { "text": "Nandito ang pamilya ko.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 47,
+    "prompt": {
+      "text": "Kailangan mo ng tulong?",
+      "replies": [
+        {
+          "text": "Oo, sa assignment.",
+          "replies": [
+            {
+              "text": "Anong subject?",
+              "replies": [
+                { "text": "Math.", "replies": [] },
+                { "text": "Science.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Hindi, okay lang.",
+          "replies": [
+            {
+              "text": "Sige, andito lang ako.",
+              "replies": [
+                { "text": "Salamat.", "replies": [] },
+                { "text": "Ikaw ang tunay na kaibigan.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 48,
+    "prompt": {
+      "text": "Anong gagawin mo mamaya?",
+      "replies": [
+        {
+          "text": "Matutulog.",
+          "replies": [
+            {
+              "text": "Pagod ka ba?",
+              "replies": [
+                { "text": "Oo, puyat kagabi.", "replies": [] },
+                { "text": "Hindi, gusto lang magpahinga.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Manonood ng TV.",
+          "replies": [
+            {
+              "text": "Ano'ng palabas?",
+              "replies": [
+                { "text": "News.", "replies": [] },
+                { "text": "Movie.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 49,
+    "prompt": {
+      "text": "Magkano ang bilihin mo?",
+      "replies": [
+        {
+          "text": "500 pesos.",
+          "replies": [
+            {
+              "text": "Ano'ng binili mo?",
+              "replies": [
+                { "text": "Gamit sa bahay.", "replies": [] },
+                { "text": "Pagkain.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "1,000 pesos.",
+          "replies": [
+            {
+              "text": "Mahal 'yan.",
+              "replies": [
+                { "text": "Oo, pero kailangan.", "replies": [] },
+                { "text": "Sulit naman.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 50,
+    "prompt": {
+      "text": "Saan ka pupunta?",
+      "replies": [
+        {
+          "text": "Sa palengke.",
+          "replies": [
+            {
+              "text": "Ano'ng bibilhin mo?",
+              "replies": [
+                { "text": "Gulay at isda.", "replies": [] },
+                { "text": "Prutas.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Sa simbahan.",
+          "replies": [
+            {
+              "text": "Anong oras ang misa?",
+              "replies": [
+                { "text": "6 PM.", "replies": [] },
+                { "text": "8 AM.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 51,
+    "prompt": {
+      "text": "Ano ang paborito mong gulay?",
+      "replies": [
+        {
+          "text": "Kangkong.",
+          "replies": [
+            {
+              "text": "Paano mo gusto lutuin?",
+              "replies": [
+                { "text": "Adobo style.", "replies": [] },
+                { "text": "Sinigang.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Broccoli.",
+          "replies": [
+            {
+              "text": "Paano mo gusto lutuin?",
+              "replies": [
+                { "text": "Steam.", "replies": [] },
+                { "text": "Stir-fry.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 52,
+    "prompt": {
+      "text": "May utang ka ba sa akin?",
+      "replies": [
+        {
+          "text": "Oo, 500 pesos.",
+          "replies": [
+            {
+              "text": "Kailan mo babayaran?",
+              "replies": [
+                { "text": "Sa katapusan.", "replies": [] },
+                { "text": "Next week.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Wala, bakit?",
+          "replies": [
+            {
+              "text": "Nagkamali lang ako.",
+              "replies": [
+                { "text": "Okay lang.", "replies": [] },
+                { "text": "Sige, thank you.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 53,
+    "prompt": {
+      "text": "Gusto mo ng ice cream?",
+      "replies": [
+        {
+          "text": "Oo, chocolate.",
+          "replies": [
+            {
+              "text": "Saan tayo bibili?",
+              "replies": [
+                { "text": "Sa 7-Eleven.", "replies": [] },
+                { "text": "Sa mall.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Hindi, mas gusto ko ng cake.",
+          "replies": [
+            {
+              "text": "Anong cake?",
+              "replies": [
+                { "text": "Chocolate cake.", "replies": [] },
+                { "text": "Ube cake.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 54,
+    "prompt": {
+      "text": "Anong sikat na street food?",
+      "replies": [
+        {
+          "text": "Fishball.",
+          "replies": [
+            {
+              "text": "Gusto mo ng matamis na sauce?",
+              "replies": [
+                { "text": "Oo, masarap.", "replies": [] },
+                { "text": "Hindi, maanghang.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Isaw.",
+          "replies": [
+            {
+              "text": "Linis ba?",
+              "replies": [
+                { "text": "Oo, bagong luto.", "replies": [] },
+                { "text": "Hindi ko alam.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 55,
+    "prompt": {
+      "text": "Sino ang best friend mo?",
+      "replies": [
+        {
+          "text": "Si Anna.",
+          "replies": [
+            {
+              "text": "Kailan kayo naging magkaibigan?",
+              "replies": [
+                { "text": "Noong high school.", "replies": [] },
+                { "text": "Noong bata pa.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Si Juan.",
+          "replies": [
+            {
+              "text": "Bakit siya?",
+              "replies": [
+                { "text": "Mabait at tapat.", "replies": [] },
+                { "text": "Lagi niya akong sinusuportahan.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 56,
+    "prompt": {
+      "text": "Anong trabaho ng tatay mo?",
+      "replies": [
+        {
+          "text": "Driver.",
+          "replies": [
+            {
+              "text": "Saan siya nagda-drive?",
+              "replies": [
+                { "text": "Sa bus.", "replies": [] },
+                { "text": "Sa dyip.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Guro.",
+          "replies": [
+            {
+              "text": "Anong subject?",
+              "replies": [
+                { "text": "Math.", "replies": [] },
+                { "text": "English.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 57,
+    "prompt": {
+      "text": "Ano ang gusto mong regalo?",
+      "replies": [
+        {
+          "text": "Bagong cellphone.",
+          "replies": [
+            {
+              "text": "Anong brand?",
+              "replies": [
+                { "text": "iPhone.", "replies": [] },
+                { "text": "Samsung.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Pagkain.",
+          "replies": [
+            {
+              "text": "Anong pagkain?",
+              "replies": [
+                { "text": "Chocolate.", "replies": [] },
+                { "text": "Cake.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 58,
+    "prompt": {
+      "text": "Kumusta ang pamilya mo?",
+      "replies": [
+        {
+          "text": "Okay naman.",
+          "replies": [
+            {
+              "text": "Lahat ba ay nasa mabuting kalusugan?",
+              "replies": [
+                { "text": "Oo, salamat sa Diyos.", "replies": [] },
+                { "text": "Medyo may sakit si nanay.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Busy sila.",
+          "replies": [
+            {
+              "text": "Ano'ng ginagawa nila?",
+              "replies": [
+                { "text": "Nagtatrabaho.", "replies": [] },
+                { "text": "Nag-aaral.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 59,
+    "prompt": {
+      "text": "May aircon ba kayo?",
+      "replies": [
+        {
+          "text": "Oo, sa kwarto.",
+          "replies": [
+            {
+              "text": "Swerte naman.",
+              "replies": [
+                { "text": "Oo, para hindi mainit.", "replies": [] },
+                { "text": "Mahal nga lang ang kuryente.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Wala, electric fan lang.",
+          "replies": [
+            {
+              "text": "Mainit ba?",
+              "replies": [
+                { "text": "Oo, lalo na sa tanghali.", "replies": [] },
+                { "text": "Kaya naman.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 60,
+    "prompt": {
+      "text": "Anong sukat ng sapatos mo?",
+      "replies": [
+        {
+          "text": "Size 8.",
+          "replies": [
+            {
+              "text": "Kasya ba sa'kin?",
+              "replies": [
+                { "text": "Oo, pareho tayo.", "replies": [] },
+                { "text": "Hindi, mas malaki ako.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Size 9.",
+          "replies": [
+            {
+              "text": "Malaki ang paa mo.",
+              "replies": [
+                { "text": "Oo, mahirap maghanap.", "replies": [] },
+                { "text": "Pero matatag.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 61,
+    "prompt": {
+      "text": "May elevator ba dito?",
+      "replies": [
+        {
+          "text": "Oo, sa kaliwa.",
+          "replies": [
+            {
+              "text": "Salamat!",
+              "replies": [
+                { "text": "Walang anuman.", "replies": [] },
+                { "text": "Ingat lang.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Wala, hagdan lang.",
+          "replies": [
+            {
+              "text": "Nakakahinga.",
+              "replies": [
+                { "text": "Oo, exercise na rin.", "replies": [] },
+                { "text": "Sana may elevator.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 62,
+    "prompt": {
+      "text": "Anong pangalan ng nanay mo?",
+      "replies": [
+        {
+          "text": "Maria.",
+          "replies": [
+            {
+              "text": "Gusto ko ang pangalan na 'yan.",
+              "replies": [
+                { "text": "Salamat!", "replies": [] },
+                { "text": "Common nga lang.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Luz.",
+          "replies": [
+            {
+              "text": "Galing sa ilaw?",
+              "replies": [
+                { "text": "Oo, ilaw ng tahanan.", "replies": [] },
+                { "text": "Oo, maliwanag siya.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 63,
+    "prompt": {
+      "text": "May swimming pool ba kayo?",
+      "replies": [
+        {
+          "text": "Oo, sa likod ng bahay.",
+          "replies": [
+            {
+              "text": "Pwede bang maligo?",
+              "replies": [
+                { "text": "Oo, basta may dalang swimsuit.", "replies": [] },
+                { "text": "Sige, minsan.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Wala, sa resort lang.",
+          "replies": [
+            {
+              "text": "Saan kayo nagpupunta?",
+              "replies": [
+                { "text": "Sa La Union.", "replies": [] },
+                { "text": "Sa Batangas.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 64,
+    "prompt": {
+      "text": "Anong brand ng toothpaste mo?",
+      "replies": [
+        {
+          "text": "Colgate.",
+          "replies": [
+            {
+              "text": "Maganda ba?",
+              "replies": [
+                { "text": "Oo, nakakaputi.", "replies": [] },
+                { "text": "Matagal ko nang gamit.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Close-up.",
+          "replies": [
+            {
+              "text": "Anong flavor?",
+              "replies": [
+                { "text": "Mint.", "replies": [] },
+                { "text": "Cinnamon.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 65,
+    "prompt": {
+      "text": "Gusto mo bang mag-motor?",
+      "replies": [
+        {
+          "text": "Oo, gusto ko.",
+          "replies": [
+            {
+              "text": "May lisensya ka na ba?",
+              "replies": [
+                { "text": "Oo, kumuha na ako.", "replies": [] },
+                { "text": "Hindi pa, kukuha pa lang.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Hindi, delikado.",
+          "replies": [
+            {
+              "text": "Bakit?",
+              "replies": [
+                { "text": "Maraming aksidente.", "replies": [] },
+                { "text": "Takot ako.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 66,
+    "prompt": {
+      "text": "Ano ang pangarap mong bansa?",
+      "replies": [
+        {
+          "text": "Switzerland.",
+          "replies": [
+            {
+              "text": "Bakit Switzerland?",
+              "replies": [
+                { "text": "Maganda ang scenery.", "replies": [] },
+                { "text": "Malamig at maayos.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Japan.",
+          "replies": [
+            {
+              "text": "Bakit Japan?",
+              "replies": [
+                { "text": "Gusto ko ang culture.", "replies": [] },
+                { "text": "Masarap ang pagkain.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 67,
+    "prompt": {
+      "text": "May bago ka bang nabili?",
+      "replies": [
+        {
+          "text": "Oo, bagong sapatos.",
+          "replies": [
+            {
+              "text": "Anong brand?",
+              "replies": [
+                { "text": "Nike.", "replies": [] },
+                { "text": "Adidas.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Oo, bagong cellphone.",
+          "replies": [
+            {
+              "text": "Anong brand?",
+              "replies": [
+                { "text": "Samsung.", "replies": [] },
+                { "text": "iPhone.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 68,
+    "prompt": {
+      "text": "Ano ang favorite mong ulam?",
+      "replies": [
+        {
+          "text": "Menudo.",
+          "replies": [
+            {
+              "text": "May hotdog ba?",
+              "replies": [
+                { "text": "Oo, masarap.", "replies": [] },
+                { "text": "Hindi, puro karne.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Kaldereta.",
+          "replies": [
+            {
+              "text": "Maanghang ba?",
+              "replies": [
+                { "text": "Oo, konti.", "replies": [] },
+                { "text": "Hindi, tamang timpla.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 69,
+    "prompt": {
+      "text": "Natutulog ka ba nang maaga?",
+      "replies": [
+        {
+          "text": "Oo, 10 PM.",
+          "replies": [
+            {
+              "text": "Maganda 'yan.",
+              "replies": [
+                { "text": "Oo, healthy.", "replies": [] },
+                { "text": "Sana ako rin.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Hindi, puyat lagi.",
+          "replies": [
+            {
+              "text": "Bakit?",
+              "replies": [
+                { "text": "Maraming ginagawa.", "replies": [] },
+                { "text": "Nagtetelopono.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 70,
+    "prompt": {
+      "text": "May videoke ba kayo?",
+      "replies": [
+        {
+          "text": "Oo, tuwing may okasyon.",
+          "replies": [
+            {
+              "text": "Mahilig ka bang kumanta?",
+              "replies": [
+                { "text": "Oo, pero sintunado.", "replies": [] },
+                { "text": "Hindi, nakikinig lang.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Wala, ayaw ng tatay ko.",
+          "replies": [
+            {
+              "text": "Bakit ayaw?",
+              "replies": [
+                { "text": "Maingay daw.", "replies": [] },
+                { "text": "Gusto niya tahimik.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 71,
+    "prompt": {
+      "text": "Anong subject ang pinakamadali?",
+      "replies": [
+        {
+          "text": "English.",
+          "replies": [
+            {
+              "text": "Bakit?",
+              "replies": [
+                { "text": "Madaling intindihin.", "replies": [] },
+                { "text": "Gusto ko magbasa.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Arts.",
+          "replies": [
+            {
+              "text": "Bakit?",
+              "replies": [
+                { "text": "Malikhain ako.", "replies": [] },
+                { "text": "Walang exam.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 72,
+    "prompt": {
+      "text": "May library ba dito?",
+      "replies": [
+        {
+          "text": "Oo, nasa second floor.",
+          "replies": [
+            {
+              "text": "Pwede bang mag-aral doon?",
+              "replies": [
+                { "text": "Oo, tahimik.", "replies": [] },
+                { "text": "May aircon pa.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Wala, sa labas lang.",
+          "replies": [
+            {
+              "text": "Saan kayo nag-aaral?",
+              "replies": [
+                { "text": "Sa cafeteria.", "replies": [] },
+                { "text": "Sa park.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 73,
+    "prompt": {
+      "text": "Ano ang pambansang hayop ng Pilipinas?",
+      "replies": [
+        {
+          "text": "Kalabaw.",
+          "replies": [
+            {
+              "text": "Bakit kalabaw?",
+              "replies": [
+                { "text": "Sagisag ng pilipino.", "replies": [] },
+                { "text": "Masipag at matiyaga.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Philippine Eagle.",
+          "replies": [
+            {
+              "text": "Bakit?",
+              "replies": [
+                { "text": "Matapang at malaya.", "replies": [] },
+                { "text": "Natatangi sa bansa.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 74,
+    "prompt": {
+      "text": "Kailan ang Pasko?",
+      "replies": [
+        {
+          "text": "December 25.",
+          "replies": [
+            {
+              "text": "Ano'ng handa ninyo?",
+              "replies": [
+                { "text": "Lechon at hamon.", "replies": [] },
+                { "text": "Spaghetti at cake.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Simula ng September?",
+          "replies": [
+            {
+              "text": "Oo, pagdating ng -ber.",
+              "replies": [
+                { "text": "Excited na ako.", "replies": [] },
+                { "text": "Ang aga ng Pasko.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 75,
+    "prompt": {
+      "text": "Anong sayaw ang pambansang sayaw?",
+      "replies": [
+        {
+          "text": "Tinikling.",
+          "replies": [
+            {
+              "text": "Natuto ka bang sumayaw?",
+              "replies": [
+                { "text": "Oo, noong elementary.", "replies": [] },
+                { "text": "Hindi, mahirap.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Cariñosa.",
+          "replies": [
+            {
+              "text": "Romantic ba?",
+              "replies": [
+                { "text": "Oo, may panyo.", "replies": [] },
+                { "text": "Oo, mag-asawa ang tema.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 76,
+    "prompt": {
+      "text": "Saan matatagpuan ang Banaue Rice Terraces?",
+      "replies": [
+        {
+          "text": "Sa Ifugao.",
+          "replies": [
+            {
+              "text": "Nakapunta ka na ba?",
+              "replies": [
+                { "text": "Oo, maganda.", "replies": [] },
+                { "text": "Hindi pa, gusto ko.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Sa Cordillera.",
+          "replies": [
+            {
+              "text": "Sikat ba?",
+              "replies": [
+                { "text": "Oo, world heritage.", "replies": [] },
+                { "text": "Oo, maraming turista.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 77,
+    "prompt": {
+      "text": "Anong pangalan ng unang pangulo ng Pilipinas?",
+      "replies": [
+        {
+          "text": "Emilio Aguinaldo.",
+          "replies": [
+            {
+              "text": "Kailan siya naging presidente?",
+              "replies": [
+                { "text": "1899.", "replies": [] },
+                { "text": "Noong unang republika.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Jose Rizal.",
+          "replies": [
+            {
+              "text": "Hindi, bayani siya.",
+              "replies": [
+                { "text": "Ay, oo nga.", "replies": [] },
+                { "text": "Salamat sa correction.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 78,
+    "prompt": {
+      "text": "Ano ang pambansang kasabihan?",
+      "replies": [
+        {
+          "text": "Ang hindi marunong lumingon sa pinanggalingan ay hindi makararating sa paroroonan.",
+          "replies": [
+            {
+              "text": "Ano ang ibig sabihin?",
+              "replies": [
+                { "text": "Mahalaga ang nakaraan.", "replies": [] },
+                { "text": "Alalahanin ang pinagmulan.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Bahala na.",
+          "replies": [
+            {
+              "text": "Ano ang ibig sabihin?",
+              "replies": [
+                { "text": "Swerte na lang.", "replies": [] },
+                { "text": "Pananampalataya sa Diyos.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 79,
+    "prompt": {
+      "text": "Anong laro ang popular sa mga bata?",
+      "replies": [
+        {
+          "text": "Patintero.",
+          "replies": [
+            {
+              "text": "Naglaro ka ba noon?",
+              "replies": [
+                { "text": "Oo, noong bata pa.", "replies": [] },
+                { "text": "Hindi, sa city ako lumaki.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Taguan.",
+          "replies": [
+            {
+              "text": "Saan kayo nagtatago?",
+              "replies": [
+                { "text": "Sa likod ng puno.", "replies": [] },
+                { "text": "Sa ilalim ng kama.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 80,
+    "prompt": {
+      "text": "Anong tradisyon tuwing Bagong Taon?",
+      "replies": [
+        {
+          "text": "Pagsasabit ng 12 prutas.",
+          "replies": [
+            {
+              "text": "Bakit 12?",
+              "replies": [
+                { "text": "Para sa 12 buwan.", "replies": [] },
+                { "text": "Para swerte.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Pag-iingay.",
+          "replies": [
+            {
+              "text": "Bakit?",
+              "replies": [
+                { "text": "Para takutin ang masamang espiritu.", "replies": [] },
+                { "text": "Para masaya ang pasok ng taon.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 81,
+    "prompt": {
+      "text": "Saan ang national museum?",
+      "replies": [
+        {
+          "text": "Sa Manila.",
+          "replies": [
+            {
+              "text": "Nakapunta ka na ba?",
+              "replies": [
+                { "text": "Oo, maraming artifacts.", "replies": [] },
+                { "text": "Hindi pa, gusto ko.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Sa Luneta.",
+          "replies": [
+            {
+              "text": "Malapit ba sa Rizal Monument?",
+              "replies": [
+                { "text": "Oo, walking distance.", "replies": [] },
+                { "text": "Oo, magkatabi.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 82,
+    "prompt": {
+      "text": "May pambansang ibon ba tayo?",
+      "replies": [
+        {
+          "text": "Oo, Philippine Eagle.",
+          "replies": [
+            {
+              "text": "Bakit ito ang napili?",
+              "replies": [
+                { "text": "Matapang at malaya.", "replies": [] },
+                { "text": "Natatangi sa Pilipinas.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Mayo, ibon?",
+          "replies": [
+            {
+              "text": "Oo, ang agila.",
+              "replies": [
+                { "text": "Ah, ang laki nito.", "replies": [] },
+                { "text": "Endangered na.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 83,
+    "prompt": {
+      "text": "Anong pambansang puno?",
+      "replies": [
+        {
+          "text": "Narra.",
+          "replies": [
+            {
+              "text": "Anong itsura?",
+              "replies": [
+                { "text": "Matigas ang kahoy.", "replies": [] },
+                { "text": "May dilaw na bulaklak.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Mahogany.",
+          "replies": [
+            {
+              "text": "Hindi, narra.",
+              "replies": [
+                { "text": "Ay, oo nga.", "replies": [] },
+                { "text": "Salamat.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 84,
+    "prompt": {
+      "text": "Kailan ang Independence Day?",
+      "replies": [
+        {
+          "text": "June 12.",
+          "replies": [
+            {
+              "text": "Ano ang ginagawa niyo?",
+              "replies": [
+                { "text": "Nanunuod ng parada.", "replies": [] },
+                { "text": "Nagpapahinga lang.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "June 12, 1898.",
+          "replies": [
+            {
+              "text": "Saan idineklara?",
+              "replies": [
+                { "text": "Sa Kawit, Cavite.", "replies": [] },
+                { "text": "Sa bahay ni Aguinaldo.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 85,
+    "prompt": {
+      "text": "Anong instrumento ang ginagamit sa kundiman?",
+      "replies": [
+        {
+          "text": "Gitara.",
+          "replies": [
+            {
+              "text": "Marunong ka bang mag-gitara?",
+              "replies": [
+                { "text": "Oo, konti.", "replies": [] },
+                { "text": "Hindi, pero gusto ko matuto.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Banduria.",
+          "replies": [
+            {
+              "text": "Ano 'yun?",
+              "replies": [
+                { "text": "Instrumentong may kuwerdas.", "replies": [] },
+                { "text": "Parang ukulele.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 86,
+    "prompt": {
+      "text": "Anong pangunahing produkto ng Pilipinas?",
+      "replies": [
+        {
+          "text": "Bigas.",
+          "replies": [
+            {
+              "text": "Saan ang malaking produksyon?",
+              "replies": [
+                { "text": "Sa Nueva Ecija.", "replies": [] },
+                { "text": "Sa Central Luzon.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Niyog.",
+          "replies": [
+            {
+              "text": "Anong gawa sa niyog?",
+              "replies": [
+                { "text": "Langis at gata.", "replies": [] },
+                { "text": "Buko juice.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 87,
+    "prompt": {
+      "text": "May malaking bulkan ba sa Pilipinas?",
+      "replies": [
+        {
+          "text": "Oo, ang Mayon.",
+          "replies": [
+            {
+              "text": "Saan ito?",
+              "replies": [
+                { "text": "Sa Albay.", "replies": [] },
+                { "text": "Sa Bicol.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Oo, ang Taal.",
+          "replies": [
+            {
+              "text": "Saan ito?",
+              "replies": [
+                { "text": "Sa Batangas.", "replies": [] },
+                { "text": "Malapit sa Manila.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 88,
+    "prompt": {
+      "text": "Saan matatagpuan ang Chocolate Hills?",
+      "replies": [
+        {
+          "text": "Sa Bohol.",
+          "replies": [
+            {
+              "text": "Bakit chocolate?",
+              "replies": [
+                { "text": "Parang chocolate tuwing tag-araw.", "replies": [] },
+                { "text": "Brown ang kulay.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Sa Visayas.",
+          "replies": [
+            {
+              "text": "Maganda ba?",
+              "replies": [
+                { "text": "Oo, sikat na tourist spot.", "replies": [] },
+                { "text": "Oo, madalas puntahan.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 89,
+    "prompt": {
+      "text": "Anong sikat na pagkain sa Pampanga?",
+      "replies": [
+        {
+          "text": "Sisig.",
+          "replies": [
+            {
+              "text": "Ano ang sisig?",
+              "replies": [
+                { "text": "Karne ng baboy na sinigang.", "replies": [] },
+                { "text": "Masarap na pulutan.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Tocino.",
+          "replies": [
+            {
+              "text": "Matamis ba?",
+              "replies": [
+                { "text": "Oo, may asukal.", "replies": [] },
+                { "text": "Oo, paborito ng mga bata.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 90,
+    "prompt": {
+      "text": "Anong tawag sa matandang sulat ng Pilipino?",
+      "replies": [
+        {
+          "text": "Baybayin.",
+          "replies": [
+            {
+              "text": "Ginagamit pa ba?",
+              "replies": [
+                { "text": "Konti na lang.", "replies": [] },
+                { "text": "Binubuhay ulit ng ilang grupo.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Alibata.",
+          "replies": [
+            {
+              "text": "Tama ba?",
+              "replies": [
+                { "text": "Oo, baybayin ang tawag.", "replies": [] },
+                { "text": "Oo, mali ako.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 91,
+    "prompt": {
+      "text": "Anong relihiyon ang karamihan sa Pilipinas?",
+      "replies": [
+        {
+          "text": "Katolisismo.",
+          "replies": [
+            {
+              "text": "Saan galing?",
+              "replies": [
+                { "text": "Galing sa mga Espanyol.", "replies": [] },
+                { "text": "Ipinakilala noong 1500s.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Kristiyanismo.",
+          "replies": [
+            {
+              "text": "Katoliko ba?",
+              "replies": [
+                { "text": "Oo, karamihan.", "replies": [] },
+                { "text": "May ibang sekta.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 92,
+    "prompt": {
+      "text": "Kailan ang undas?",
+      "replies": [
+        {
+          "text": "November 1 at 2.",
+          "replies": [
+            {
+              "text": "Ano ang ginagawa ninyo?",
+              "replies": [
+                { "text": "Pumupunta sa sementeryo.", "replies": [] },
+                { "text": "Nagdadasal para sa mga patay.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "All Saints' Day.",
+          "replies": [
+            {
+              "text": "Ano ang All Saints' Day?",
+              "replies": [
+                { "text": "Araw ng mga santo.", "replies": [] },
+                { "text": "Pag-alala sa mga yumaong banal.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 93,
+    "prompt": {
+      "text": "Anong tawag sa mga katutubo?",
+      "replies": [
+        {
+          "text": "Aeta.",
+          "replies": [
+            {
+              "text": "Saan sila nakatira?",
+              "replies": [
+                { "text": "Sa mga bundok ng Luzon.", "replies": [] },
+                { "text": "Sa Zambales.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Igorot.",
+          "replies": [
+            {
+              "text": "Saan sila nakatira?",
+              "replies": [
+                { "text": "Sa Cordillera.", "replies": [] },
+                { "text": "Sa Benguet.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 94,
+    "prompt": {
+      "text": "May Pasko ba sa ibang bansa?",
+      "replies": [
+        {
+          "text": "Oo, pero iba-iba ang tradisyon.",
+          "replies": [
+            {
+              "text": "Ano ang pagkakaiba?",
+              "replies": [
+                { "text": "Sa iba, may snow.", "replies": [] },
+                { "text": "Sa iba, walang simbang gabi.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Oo, sa buong mundo.",
+          "replies": [
+            {
+              "text": "Pero dito sa Pinas, mahaba ang Pasko.",
+              "replies": [
+                { "text": "Oo, simula September.", "replies": [] },
+                { "text": "Oo, hanggang January.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 95,
+    "prompt": {
+      "text": "Ano ang iyong zodiac sign?",
+      "replies": [
+        {
+          "text": "Taurus.",
+          "replies": [
+            {
+              "text": "Ano ang katangian ng Taurus?",
+              "replies": [
+                { "text": "Matatag at loyal.", "replies": [] },
+                { "text": "Mahilig sa pagkain.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Leo.",
+          "replies": [
+            {
+              "text": "Ano ang katangian ng Leo?",
+              "replies": [
+                { "text": "Matapang at leader.", "replies": [] },
+                { "text": "Mahilig sa attention.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 96,
+    "prompt": {
+      "text": "May asawa ka na ba?",
+      "replies": [
+        {
+          "text": "Oo, may asawa na.",
+          "replies": [
+            {
+              "text": "Ilang taon na kayong kasal?",
+              "replies": [
+                { "text": "5 years.", "replies": [] },
+                { "text": "10 years.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Wala pa, single.",
+          "replies": [
+            {
+              "text": "Kailan ka mag-aasawa?",
+              "replies": [
+                { "text": "Pag may pera na.", "replies": [] },
+                { "text": "Pag may nahanap na.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 97,
+    "prompt": {
+      "text": "Ano ang kasalukuyang panahon?",
+      "replies": [
+        {
+          "text": "Tag-araw.",
+          "replies": [
+            {
+              "text": "Mainit ba?",
+              "replies": [
+                { "text": "Oo, sobrang init.", "replies": [] },
+                { "text": "Oo, kailangan ng electric fan.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Tag-ulan.",
+          "replies": [
+            {
+              "text": "Umuulan ba?",
+              "replies": [
+                { "text": "Oo, bumabagyo.", "replies": [] },
+                { "text": "Oo, may baha.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 98,
+    "prompt": {
+      "text": "May garden ba kayo?",
+      "replies": [
+        {
+          "text": "Oo, maliit lang.",
+          "replies": [
+            {
+              "text": "Anong halaman ninyo?",
+              "replies": [
+                { "text": "Mga bulaklak.", "replies": [] },
+                { "text": "Mga gulay.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Wala, condo kasi.",
+          "replies": [
+            {
+              "text": "Saan kayo nagtatanim?",
+              "replies": [
+                { "text": "Sa paso.", "replies": [] },
+                { "text": "Sa balkonahe.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 99,
+    "prompt": {
+      "text": "Ano ang paborito mong juice?",
+      "replies": [
+        {
+          "text": "Calamansi juice.",
+          "replies": [
+            {
+              "text": "Matamis ba?",
+              "replies": [
+                { "text": "Oo, may asukal.", "replies": [] },
+                { "text": "Hindi, maasim.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Mango juice.",
+          "replies": [
+            {
+              "text": "Saan galing?",
+              "replies": [
+                { "text": "Sa mangga.", "replies": [] },
+                { "text": "Sa mga probinsya.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 100,
+    "prompt": {
+      "text": "Ano ang favorite mong dessert?",
+      "replies": [
+        {
+          "text": "Leche flan.",
+          "replies": [
+            {
+              "text": "Gusto mo ba ng caramel?",
+              "replies": [
+                { "text": "Oo, ang sarap.", "replies": [] },
+                { "text": "Hindi, sobrang tamis.", "replies": [] }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Halo-halo.",
+          "replies": [
+            {
+              "text": "Ano ang laman?",
+              "replies": [
+                { "text": "Mga prutas at gulaman.", "replies": [] },
+                { "text": "Leche flan at ube.", "replies": [] }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

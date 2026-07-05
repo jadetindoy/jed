@@ -1,0 +1,38 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# JedAI 50M — tuned for a 4 GB NVIDIA GTX 1650 (local training).
+#
+# ~50M params (d_model 640 x 8 layers x 16k vocab, tied embeddings).
+# 4 GB is tight for 50M, so we keep seq_len + batch small and lean on
+# gradient accumulation to reach a usable effective batch. AMP (fp16) is
+# enabled automatically by the trainer whenever CUDA is available.
+#
+# If you hit CUDA out-of-memory:
+#   1. lower batch_size 4 -> 2 (and raise grad_accum_steps 8 -> 16), then
+#   2. lower max_seq_len 512 -> 256 if it still won't fit.
+# ─────────────────────────────────────────────────────────────────────────────
+vocab_size:   16000
+d_model:      640
+n_heads:      10
+n_kv_heads:   10
+n_layers:     8
+max_seq_len:  512
+ffn_mult:     2.6875
+rms_norm_eps: 1.0e-5
+tie_word_embeddings: true
+rope_theta:   10000.0
+dropout:      0.0
+attention_dropout: 0.0
+
+lr:               3.0e-4
+lr_min:           3.0e-5
+weight_decay:     0.1
+warmup_steps:     300
+max_steps:        10000      # ~164M tokens at effective batch 32 x 512; bump later, it auto-resumes
+grad_clip:        1.0
+grad_accum_steps: 8
+batch_size:       4          # effective batch = 4 x 8 = 32 sequences
+num_workers:      0          # 0 is safest on Windows (avoids dataloader spawn issues)
+
+log_every:  10
+save_every: 250      # ~1.1h between saves at ~1k tok/s; crash insurance for the long run
+output_dir: checkpoints/50m_gtx1650

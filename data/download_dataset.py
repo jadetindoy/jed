@@ -12,10 +12,20 @@ Recommended datasets (small -> large):
     wikitext-103   ~100M tokens (~520 MB)  realistic small-model target
     openwebtext    ~8B tokens   (~38 GB)   GPT-2-scale reproduction (needs a real GPU + time)
 
+Code corpora (for training a coding model — permissively licensed GitHub code):
+    the-stack-smol ~1 GB, 30 languages mixed   first end-to-end code run on Colab
+    github-code    streamable, huge           bigger code runs (cap with --max_docs)
+
+IMPORTANT for code: after downloading, clean with the code-safe flag so
+indentation (which is syntax in Python!) is preserved:
+    python -m data.clean --code
+
 Usage:
     python -m data.download_dataset --dataset wikitext-2
     python -m data.download_dataset --dataset wikitext-103
     python -m data.download_dataset --dataset openwebtext --max_docs 200000
+    python -m data.download_dataset --dataset the-stack-smol
+    python -m data.download_dataset --dataset github-code --max_docs 50000
 """
 
 import argparse
@@ -37,7 +47,14 @@ DATASETS = {
     "wikitext-2":   ("Salesforce/wikitext", "wikitext-2-raw-v1", "text"),
     "wikitext-103": ("Salesforce/wikitext", "wikitext-103-raw-v1", "text"),
     "openwebtext":  ("Skylion007/openwebtext", None, "text"),
+    # Code corpora. Column names differ: the-stack uses "content",
+    # github-code uses "code".
+    "the-stack-smol": ("bigcode/the-stack-smol", None, "content"),
+    "github-code":    ("codeparrot/github-code-clean", None, "code"),
 }
+
+# Datasets that contain source code -> need the code-safe cleaning path.
+CODE_DATASETS = {"the-stack-smol", "github-code"}
 
 
 def download(
@@ -102,7 +119,10 @@ def download(
         f"~{n_written_chars/1e6:.1f} MB of text into {output_dir}"
     )
     log.info("Next steps:")
-    log.info("  python -m data.clean")
+    if dataset in CODE_DATASETS:
+        log.info("  python -m data.clean --code   # preserves code indentation")
+    else:
+        log.info("  python -m data.clean")
     log.info("  python -m tokenizer.train --vocab_size 8000")
     log.info("  python -m data.tokenize_dataset")
     log.info("  python training/trainer.py --config configs/free.yaml")

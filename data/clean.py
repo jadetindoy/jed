@@ -66,19 +66,48 @@ def normalize_whitespace(text: str) -> str:
     return "\n".join(cleaned_lines)
 
 
+def normalize_whitespace_code(text: str) -> str:
+    """Whitespace normalization that is safe for source code.
+
+    Unlike ``normalize_whitespace``, this PRESERVES leading indentation
+    (which is syntactically significant in Python and matters for
+    readability everywhere). It only strips trailing whitespace per line
+    and collapses runs of >2 blank lines into 2.
+    """
+    lines = [line.rstrip() for line in text.split("\n")]
+    cleaned_lines: list[str] = []
+    blank_count = 0
+    for line in lines:
+        if line == "":
+            blank_count += 1
+            if blank_count <= 2:
+                cleaned_lines.append(line)
+        else:
+            blank_count = 0
+            cleaned_lines.append(line)
+    return "\n".join(cleaned_lines)
+
+
 def remove_urls(text: str, placeholder: str = "") -> str:
     """Optionally replace URLs with a placeholder."""
     url_pattern = re.compile(r"https?://\S+|www\.\S+")
     return url_pattern.sub(placeholder, text)
 
 
-def clean_document(text: str, remove_url: bool = False) -> str:
-    """Apply the full cleaning pipeline to a single document string."""
+def clean_document(text: str, remove_url: bool = False, code: bool = False) -> str:
+    """Apply the full cleaning pipeline to a single document string.
+
+    When ``code=True``, indentation is preserved (URLs are never stripped
+    from code, since they may be meaningful, e.g. in comments/imports).
+    """
     text = normalize_unicode(text)
     text = remove_control_characters(text)
-    if remove_url:
-        text = remove_urls(text)
-    text = normalize_whitespace(text)
+    if code:
+        text = normalize_whitespace_code(text)
+    else:
+        if remove_url:
+            text = remove_urls(text)
+        text = normalize_whitespace(text)
     return text.strip()
 
 
@@ -137,6 +166,7 @@ def process_directory(
     output_dir: Path,
     remove_url: bool = False,
     min_chars: int = 50,
+    code: bool = False,
 ) -> None:
     """Clean every .txt and .jsonl file in input_dir and write to output_dir.
 
@@ -167,7 +197,7 @@ def process_directory(
         kept_docs: list[str] = []
         for raw in raw_docs:
             docs_total += 1
-            cleaned = clean_document(raw, remove_url=remove_url)
+            cleaned = clean_document(raw, remove_url=remove_url, code=code)
 
             if len(cleaned) < min_chars:
                 skipped_short += 1
@@ -209,6 +239,10 @@ def parse_args() -> argparse.Namespace:
         "--min_chars", type=int, default=50,
         help="Minimum characters for a document to be kept"
     )
+    parser.add_argument(
+        "--code", action="store_true",
+        help="Code-safe cleaning: preserve indentation (use for source code)",
+    )
     return parser.parse_args()
 
 
@@ -219,4 +253,5 @@ if __name__ == "__main__":
         output_dir=args.output_dir,
         remove_url=args.remove_urls,
         min_chars=args.min_chars,
+        code=args.code,
     )

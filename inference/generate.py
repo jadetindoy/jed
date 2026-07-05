@@ -11,6 +11,7 @@ Usage:
 """
 
 import torch
+import torch.nn.functional as F
 from pathlib import Path
 from typing import Optional
 
@@ -61,19 +62,31 @@ class Generator:
         self,
         prompt: str,
         max_new_tokens: int = 256,
-        temperature: float = 0.8,
+        temperature: float = 0.9,
         top_k: int = 50,
         top_p: float = 0.95,
+        repetition_penalty: float = 1.3,
+        min_new_tokens: int = 0,
+        skip_special_tokens: bool = False,
+        speculative: bool = False,
+        max_draft_tokens: int = 8,
     ) -> str:
         """
         Generate text continuation from a prompt.
 
         Args:
-            prompt:         Input text to condition on.
-            max_new_tokens: Maximum number of tokens to generate.
-            temperature:    Sampling temperature (0 = greedy).
-            top_k:          Top-k filtering (0 = disabled).
-            top_p:          Nucleus filtering (1.0 = disabled).
+            prompt:             Input text to condition on.
+            max_new_tokens:     Maximum number of tokens to generate.
+            temperature:        Sampling temperature (0 = greedy).
+            top_k:              Top-k filtering (0 = disabled).
+            top_p:              Nucleus filtering (1.0 = disabled).
+            repetition_penalty: > 1.0 discourages repeats (1.0 = off).
+            min_new_tokens:     Minimum tokens before EOS is allowed.
+            skip_special_tokens: Whether to strip special tokens from output.
+            speculative:        Use DSpark-style speculative decoding
+                                (inference/speculative.py) — same output
+                                distribution, fewer forward passes.
+            max_draft_tokens:   Draft budget per round when speculative=True.
 
         Returns:
             Full generated string (prompt + continuation).
@@ -82,16 +95,65 @@ class Generator:
         input_ids = torch.tensor([enc.ids], dtype=torch.long, device=self.device)
 
         with torch.inference_mode():
-            output_ids = self.model.generate(
-                input_ids,
-                max_new_tokens=max_new_tokens,
-                temperature=temperature,
-                top_k=top_k,
-                top_p=top_p,
-            )
+            if speculative:
+                from inference.speculative import speculative_generate
+
+                output_ids = speculative_generate(
+                    self.model,
+                    input_ids,
+                    max_new_tokens=max_new_tokens,
+                    temperature=temperature,
+                    top_k=top_k,
+                    top_p=top_p,
+                    repetition_penalty=repetition_penalty,
+                    min_new_tokens=min_new_tokens,
+                    max_draft_tokens=max_draft_tokens,
+                )
+            else:
+                output_ids = self.model.generate(
+                    input_ids,
+                    max_new_tokens=max_new_tokens,
+                    temperature=temperature,
+                    top_k=top_k,
+                    top_p=top_p,
+                    repetition_penalty=repetition_penalty,
+                    min_new_tokens=min_new_tokens,
+                )
 
         generated = output_ids[0].tolist()
-        return self.tokenizer.decode(generated)
+        return self.tokenizer.decode(generated, skip_special_tokens=skip_special_tokens)
+
+    def logprob_of(self, prompt: str, continuation: str) -> float:
+        """
+        Mean per-token log-probability the model assigns to `continuation`
+        given `prompt`. Closer to 0.0 = more confident; very negative = the
+        model finds its own answer unlikely. Used as a confidence signal by
+        the guarded-answer layer (inference/guarded_answer.py).
+
+        Prompt and continuation are tokenized separately then concatenated so a
+        BPE merge can't straddle the boundary and shift the scored positions.
+        """
+        prompt_ids = self.tokenizer.encode(prompt).ids
+        cont_ids = self.tokenizer.encode(continuation).ids
+        if not cont_ids:
+            return float("-inf")
+
+        seq = prompt_ids + cont_ids
+        max_len = self.model.config.max_seq_len
+        if len(seq) > max_len:                 # keep the continuation, drop old context
+            seq = seq[-max_len:]
+        start = len(seq) - len(cont_ids)       # first scored (continuation) position
+
+        ids = torch.tensor([seq], dtype=torch.long, device=self.device)
+        with torch.inference_mode():
+            logits, _ = self.model(ids)                 # (1, T, vocab)
+        logprobs = F.log_softmax(logits[0].float(), dim=-1)  # (T, vocab)
+
+        # token at position t is predicted by the logits at position t-1
+        total = 0.0
+        for t in range(start, len(seq)):
+            total += logprobs[t - 1, seq[t]].item()
+        return total / len(cont_ids)
 
     def __call__(self, prompt: str, **kwargs) -> str:
         return self.generate(prompt, **kwargs)

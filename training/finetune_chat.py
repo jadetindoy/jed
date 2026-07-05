@@ -23,7 +23,6 @@ import math
 import sys
 from pathlib import Path
 
-import numpy as np
 import torch
 import torch.nn as nn
 from tokenizers import Tokenizer as HFTokenizer
@@ -34,6 +33,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from model.config import ModelConfig
 from model.model import JedAI
+from tokenizer.chat_template import encode_for_training, iter_conversations
 from training.checkpoint import load_checkpoint, save_checkpoint
 from training.optimizer import build_optimizer
 
@@ -41,27 +41,69 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s | %(levelname)s | %(
 log = logging.getLogger(__name__)
 
 
-class TextChunkDataset(Dataset):
-    """Tokenize a text file once, then serve non-overlapping max_seq_len chunks."""
+class ChatDataset(Dataset):
+    """
+    One training example per conversation, with the loss MASKED to the
+    assistant's tokens only.
 
-    def __init__(self, token_ids: np.ndarray, max_seq_len: int) -> None:
-        self.ids = token_ids
-        self.max_seq_len = max_seq_len
-        self.n = max(len(token_ids) // max_seq_len, 0)
-        if self.n == 0:
+    Why this matters: the old version concatenated everything and served blind
+    fixed-size chunks, so the model spent capacity learning to predict the
+    *user's* questions too (and chunks straddled conversation boundaries). A
+    50M model can't afford that. Here, every position that isn't part of an
+    assistant reply is set to `ignore_id` (the pad id, which the model's
+    cross-entropy ignores), so gradients only teach it to *answer*.
+
+    Format + masking live in tokenizer/chat_template.py (single source of truth),
+    so training matches inference exactly. Reads .jsonl (preferred) or legacy
+    flat .txt — see iter_conversations().
+    """
+
+    def __init__(
+        self,
+        data_path: str,
+        tokenizer: HFTokenizer,
+        max_seq_len: int,
+        ignore_id: int,
+    ) -> None:
+        self.examples: list[tuple[list[int], list[int]]] = []
+
+        for messages in iter_conversations(data_path):
+            ids, labels = encode_for_training(messages, tokenizer, max_seq_len, ignore_id)
+            if not ids or all(lbl == ignore_id for lbl in labels):
+                continue  # empty, or truncation left no assistant tokens to train on
+            self.examples.append((ids, labels))
+
+        if not self.examples:
             raise ValueError(
-                f"Dialogue data has only {len(token_ids)} tokens, "
-                f"less than max_seq_len {max_seq_len}. Use more data or a smaller seq len."
+                f"No usable conversations found in {data_path}. Expected JSONL "
+                '({"messages": [...]}) or legacy <|user|>/<|assistant|> blocks.'
             )
 
     def __len__(self) -> int:
-        return self.n
+        return len(self.examples)
 
     def __getitem__(self, idx: int) -> dict:
-        s = idx * self.max_seq_len
-        chunk = np.asarray(self.ids[s : s + self.max_seq_len], dtype=np.int64)
-        x = torch.from_numpy(chunk)
-        return {"input_ids": x, "labels": x}
+        ids, labels = self.examples[idx]
+        return {
+            "input_ids": torch.tensor(ids, dtype=torch.long),
+            "labels": torch.tensor(labels, dtype=torch.long),
+        }
+
+
+def make_collate(pad_id: int, ignore_id: int):
+    """Right-pad a batch to its longest example (causal attention makes this safe)."""
+
+    def collate(batch: list[dict]) -> dict:
+        max_len = max(len(b["input_ids"]) for b in batch)
+        input_ids, labels = [], []
+        for b in batch:
+            ii, ll = b["input_ids"], b["labels"]
+            pad = max_len - len(ii)
+            input_ids.append(torch.cat([ii, torch.full((pad,), pad_id, dtype=torch.long)]))
+            labels.append(torch.cat([ll, torch.full((pad,), ignore_id, dtype=torch.long)]))
+        return {"input_ids": torch.stack(input_ids), "labels": torch.stack(labels)}
+
+    return collate
 
 
 def load_base_model(checkpoint: str, device: torch.device) -> tuple[JedAI, ModelConfig]:
@@ -96,15 +138,18 @@ def main() -> None:
     model, cfg = load_base_model(args.base_checkpoint, device)
     log.info(f"Loaded base model: {sum(p.numel() for p in model.parameters())/1e6:.1f}M params")
 
-    # 2. Tokenize the dialogue text
+    # 2. Build the chat dataset (one masked example per conversation)
     tok = HFTokenizer.from_file(args.tokenizer)
-    text = Path(args.data).read_text(encoding="utf-8", errors="replace")
-    ids = np.array(tok.encode(text).ids, dtype=np.int64)
-    log.info(f"Dialogue data: {len(ids):,} tokens")
+    ds = ChatDataset(args.data, tok, max_seq_len=cfg.max_seq_len, ignore_id=cfg.pad_token_id)
+    log.info(f"Loaded {len(ds):,} conversations (loss masked to assistant replies)")
 
-    ds = TextChunkDataset(ids, max_seq_len=cfg.max_seq_len)
-    loader = DataLoader(ds, batch_size=args.batch_size, shuffle=True,
-                        pin_memory=torch.cuda.is_available())
+    loader = DataLoader(
+        ds,
+        batch_size=args.batch_size,
+        shuffle=True,
+        pin_memory=torch.cuda.is_available(),
+        collate_fn=make_collate(pad_id=cfg.pad_token_id, ignore_id=cfg.pad_token_id),
+    )
 
     # 3. Optimizer (low LR continued training)
     optimizer = build_optimizer(model, lr=args.lr, weight_decay=0.0)

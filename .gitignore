@@ -21,6 +21,9 @@ checkpoints/
 # Tokenized data (large binary files)
 data/tokenized/
 
+# Generated Obsidian coverage vault (regenerate with data/build_vault.py)
+data/graph_vault/
+
 # Raw & cleaned data (tracked by metadata only)
 data/raw/*.txt
 data/cleaned/*.txt

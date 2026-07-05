@@ -1,0 +1,36 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# JedAI 3B — step 4 of the ladder (50M → 300M → 1B → 3B → 7B).
+#
+# ~2.8B params: d_model 3072 · 24 heads (GQA 6 kv, head_dim 128) · 26 layers.
+# Multi-GPU territory: train with torchrun + training/distributed.py (DDP), and
+# expect to add activation checkpointing / ZeRO once a single card can't hold it.
+#
+# Chinchilla-optimal data budget ≈ 20 tokens/param ≈ 56B tokens. This is where
+# free/cheap data sourcing gets genuinely hard — plan the corpus first.
+# ─────────────────────────────────────────────────────────────────────────────
+vocab_size:   32000
+d_model:      3072
+n_heads:      24
+n_kv_heads:   6            # GQA: 6 kv heads (n_rep = 4), head_dim = 128
+n_layers:     26
+max_seq_len:  4096
+ffn_mult:     2.6875
+rms_norm_eps: 1.0e-5
+tie_word_embeddings: false
+rope_theta:   10000.0
+dropout:      0.0
+attention_dropout: 0.0
+
+lr:               1.2e-4
+lr_min:           1.0e-5
+weight_decay:     0.1
+warmup_steps:     2000
+max_steps:        600000
+grad_clip:        1.0
+grad_accum_steps: 48
+batch_size:       3
+num_workers:      4
+
+log_every:  100
+save_every: 5000
+output_dir: checkpoints/3b

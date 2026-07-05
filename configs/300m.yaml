@@ -1,0 +1,36 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# JedAI 300M — step 2 of the ladder (50M → 300M → 1B → 3B → 7B).
+#
+# ~330M params: d_model 1280 · 16 heads (GQA 8 kv) · 16 layers · tied embeddings.
+# First size where GQA is on and where you'll really want a rented GPU
+# (A5000 / 4090-class, 24 GB) rather than free Colab.
+#
+# Chinchilla-optimal data budget ≈ 20 tokens/param ≈ 6.6B tokens.
+# vocab_size is auto-synced from data/tokenized/metadata.json at train time.
+# ─────────────────────────────────────────────────────────────────────────────
+vocab_size:   32000
+d_model:      1280
+n_heads:      16
+n_kv_heads:   8            # GQA: 8 kv heads (n_rep = 2)
+n_layers:     16
+max_seq_len:  2048
+ffn_mult:     2.6875
+rms_norm_eps: 1.0e-5
+tie_word_embeddings: true
+rope_theta:   10000.0
+dropout:      0.0
+attention_dropout: 0.0
+
+lr:               2.2e-4
+lr_min:           1.0e-5
+weight_decay:     0.1
+warmup_steps:     1500
+max_steps:        150000    # ~10B tokens at effective batch 128 × 2048 / 2
+grad_clip:        1.0
+grad_accum_steps: 16
+batch_size:       8         # effective batch = 8 × 16 = 128 sequences
+num_workers:      4
+
+log_every:  50
+save_every: 2000
+output_dir: checkpoints/300m

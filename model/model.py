@@ -109,6 +109,8 @@ class JedAI(nn.Module):
         temperature: float = 1.0,
         top_k: int = 0,
         top_p: float = 1.0,
+        repetition_penalty: float = 1.0,
+        min_new_tokens: int = 0,
         eos_token_id: Optional[int] = None,
     ) -> torch.Tensor:
         """
@@ -120,6 +122,9 @@ class JedAI(nn.Module):
             temperature:    softmax temperature (1.0 = no change)
             top_k:          keep only top-k logits (0 = disabled)
             top_p:          nucleus sampling threshold (1.0 = disabled)
+            repetition_penalty: > 1.0 discourages repeats (1.0 = off)
+            min_new_tokens: don't allow EOS before this many tokens (enforces a
+                            minimum reply length so answers aren't cut short)
             eos_token_id:   stop generation when this token is produced
 
         Returns:
@@ -129,17 +134,24 @@ class JedAI(nn.Module):
 
         eos = eos_token_id if eos_token_id is not None else self.config.eos_token_id
 
-        for _ in range(max_new_tokens):
+        for step in range(max_new_tokens):
             # Crop context to max_seq_len
             ctx = input_ids[:, -self.config.max_seq_len:]
             logits, _ = self.forward(ctx)
-            next_logits = logits[:, -1, :]  # (1, vocab_size)
+            next_logits = logits[:, -1, :].clone()  # (1, vocab_size)
+
+            # Block EOS until we've produced at least min_new_tokens so short,
+            # canned one-liners get extended into a fuller reply.
+            if eos is not None and step < min_new_tokens:
+                next_logits[:, eos] = float("-inf")
 
             next_token = sample_logits(
                 next_logits,
                 temperature=temperature,
                 top_k=top_k,
                 top_p=top_p,
+                repetition_penalty=repetition_penalty,
+                prev_ids=input_ids,
             )
             input_ids = torch.cat([input_ids, next_token], dim=1)
 
