@@ -1,0 +1,45 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# JedAI 300M — squeezed onto a FREE Colab/Kaggle T4 (16 GB).
+#
+# Same ~312M architecture as configs/300m.yaml (d_model 1280 · 16 heads ·
+# GQA 8 kv · 16 layers · 16k vocab after auto-sync); only the batch/schedule
+# differ. Training state (weights + grads + AdamW) is ~5 GB, so a 4 GB card
+# is out — measured on a GTX 1650: the driver spills to system RAM and
+# throughput collapses to ~54 tok/s (216 days per 1B tokens).
+#
+# On a T4 expect very roughly 2–4k tok/s → 10k steps (~1.3B tokens) is
+# ~4–7 days of GPU time spread over many auto-resumed sessions. A rented
+# 24 GB card (4090/A5000) with configs/300m.yaml does the same in 1–2 days.
+#
+# DATA REALITY: the current corpus is ~114M train tokens, so 1.3B tokens
+# seen = ~11 epochs. Chinchilla-optimal for 312M params is ~6.6B UNIQUE
+# tokens — grow data/raw before expecting this to clearly beat the 50M.
+#
+# If you hit CUDA out-of-memory: batch_size 2 → 1 (grad_accum 32 → 64).
+# ─────────────────────────────────────────────────────────────────────────────
+vocab_size:   32000        # auto-synced from data/tokenized/metadata.json
+d_model:      1280
+n_heads:      16
+n_kv_heads:   8            # GQA: 8 kv heads (n_rep = 2)
+n_layers:     16
+max_seq_len:  2048
+ffn_mult:     2.6875
+rms_norm_eps: 1.0e-5
+tie_word_embeddings: true
+rope_theta:   10000.0
+dropout:      0.0
+attention_dropout: 0.0
+
+lr:               2.2e-4
+lr_min:           1.0e-5
+weight_decay:     0.1
+warmup_steps:     500
+max_steps:        10000    # ~1.3B tokens at effective batch 64 × 2048
+grad_clip:        1.0
+grad_accum_steps: 32
+batch_size:       2        # effective batch = 2 × 32 = 64 sequences
+num_workers:      2
+
+log_every:  20
+save_every: 100    # ~1–2 h between saves on a T4; ckpt ≈ 3.7 GB, keeps last 3
+output_dir: checkpoints/300m_t4
