@@ -9,8 +9,8 @@ Outputs:
 
 Usage:
     python -m tokenizer.train \
-        --input_dir datasets/cleaned \
-        --vocab_size 32000 \
+        --input_dir data/cleaned \
+        --vocab_size 16000 \
         --output_dir tokenizer
 """
 
@@ -56,7 +56,7 @@ def train(
 ) -> None:
     files = collect_files(input_dir)
     if not files:
-        log.warning("No files found. Add .txt files to datasets/cleaned/ first.")
+        log.warning("No files found. Add .txt files to data/cleaned/ first.")
         return
 
     # Build tokenizer

@@ -6,7 +6,7 @@ Orchestrates all evaluation tasks and produces a consolidated report.
 Usage:
     python -m evaluation.benchmark \
         --checkpoint checkpoints/ckpt_0010000.pt \
-        --data_dir datasets/cleaned \
+        --data_dir data/cleaned \
         --output eval_results.json
 """
 
@@ -79,7 +79,7 @@ def print_report(results: dict) -> None:
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Run JedAI evaluation benchmark")
     parser.add_argument("--checkpoint", required=True)
-    parser.add_argument("--data_dir", type=Path, default=Path("datasets/cleaned"))
+    parser.add_argument("--data_dir", type=Path, default=Path("data/cleaned"))
     parser.add_argument("--tokenizer", default="tokenizer/tokenizer.json")
     parser.add_argument("--max_docs", type=int, default=100)
     parser.add_argument("--output", type=str, default=None)

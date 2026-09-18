@@ -11,7 +11,7 @@ as uncertain as if choosing uniformly from K options at each step.
 Usage:
     python -m evaluation.perplexity \
         --checkpoint checkpoints/ckpt_0010000.pt \
-        --data_dir datasets/cleaned \
+        --data_dir data/cleaned \
         --tokenizer tokenizer/tokenizer.json
 """
 
@@ -117,7 +117,7 @@ def evaluate_directory(
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Evaluate JedAI perplexity")
     parser.add_argument("--checkpoint", required=True)
-    parser.add_argument("--data_dir", type=Path, default=Path("datasets/cleaned"))
+    parser.add_argument("--data_dir", type=Path, default=Path("data/cleaned"))
     parser.add_argument("--tokenizer", default="tokenizer/tokenizer.json")
     parser.add_argument("--max_docs", type=int, default=100)
     return parser.parse_args()
