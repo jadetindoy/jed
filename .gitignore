@@ -27,6 +27,9 @@ data/graph_vault/
 # Raw & cleaned data (tracked by metadata only)
 data/raw/*.txt
 data/cleaned/*.txt
+data/cleaned/*.json
+data/cleaned/*.jsonl
+data/dialogue/2023-11-05_oasst2_*.jsonl
 
 # Tokenizer artefacts (regenerate with tokenizer/train.py)
 tokenizer/tokenizer.json
