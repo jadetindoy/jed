@@ -34,11 +34,13 @@ def apply_repetition_penalty(
     Returns:
         New logits tensor (the input is not modified in place).
     """
+    if penalty <= 0:
+        raise ValueError(f"repetition_penalty must be > 0, got {penalty}")
     if penalty == 1.0 or prev_ids is None or prev_ids.numel() == 0:
         return logits
     logits = logits.clone()
     for b in range(logits.size(0)):
-        ids = prev_ids[b]
+        ids = prev_ids[b].unique()
         score = logits[b, ids]
         logits[b, ids] = torch.where(score > 0, score / penalty, score * penalty)
     return logits
@@ -72,14 +74,18 @@ def top_p_filter(logits: torch.Tensor, p: float) -> torch.Tensor:
     Returns:
         Filtered logits.
     """
+    if p < 0.0:
+        raise ValueError(f"top_p must be in [0, 1], got {p}")
     if p >= 1.0:
         return logits
 
     sorted_logits, sorted_indices = torch.sort(logits, dim=-1, descending=True)
-    cumulative_probs = torch.cumsum(F.softmax(sorted_logits, dim=-1), dim=-1)
+    probs = F.softmax(sorted_logits, dim=-1)
+    cumulative_probs = torch.cumsum(probs, dim=-1)
 
-    # Remove tokens with cumulative prob above threshold
-    sorted_to_remove = cumulative_probs - F.softmax(sorted_logits, dim=-1) > p
+    # Remove tokens with cumulative prob above threshold, always keeping the top token
+    sorted_to_remove = cumulative_probs - probs > p
+    sorted_to_remove[:, 0] = False
     sorted_logits[sorted_to_remove] = float("-inf")
 
     # Scatter back to original ordering
@@ -110,6 +116,12 @@ def sample_logits(
     Returns:
         (batch, 1) tensor of sampled token IDs.
     """
+    if temperature < 0.0:
+        raise ValueError(f"temperature must be >= 0, got {temperature}")
+
+    # Score in float32 for numerical stability under fp16/bf16 autocast
+    logits = logits.float()
+
     # Repetition penalty applies before temperature so it shapes both the
     # greedy and the sampled paths.
     logits = apply_repetition_penalty(logits, prev_ids, repetition_penalty)

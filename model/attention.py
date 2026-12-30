@@ -8,7 +8,6 @@ reducing the KV-cache memory footprint during inference without significant
 quality loss. When n_kv_heads == n_heads, this is standard MHA.
 """
 
-import math
 from typing import Optional, Tuple
 
 import torch
@@ -33,7 +32,18 @@ class KVCache:
 
     @property
     def seq_len(self) -> int:
-        return 0 if self.layers[0] is None else self.layers[0][0].shape[1]
+        if not self.layers or self.layers[0] is None:
+            return 0
+        return self.layers[0][0].shape[1]
+
+    def truncate(self, seq_len: int) -> None:
+        """Roll back cached keys/values to the first `seq_len` positions."""
+        if seq_len <= 0:
+            self.layers = [None] * len(self.layers)
+            return
+        for i, entry in enumerate(self.layers):
+            if entry is not None and entry[0].shape[1] > seq_len:
+                self.layers[i] = (entry[0][:, :seq_len], entry[1][:, :seq_len])
 
 
 class CausalSelfAttention(nn.Module):
@@ -51,7 +61,6 @@ class CausalSelfAttention(nn.Module):
         self.n_heads = config.n_heads
         self.n_kv_heads = config.n_kv_heads
         self.head_dim = config.head_dim
-        self.scale = math.sqrt(self.head_dim)
         self.n_rep = self.n_heads // self.n_kv_heads  # GQA repetition factor
 
         d = config.d_model
@@ -67,13 +76,14 @@ class CausalSelfAttention(nn.Module):
         self._rope_cos: Optional[torch.Tensor] = None
         self._rope_sin: Optional[torch.Tensor] = None
         self._rope_theta = config.rope_theta
+        self._rope_scaling = config.rope_scaling
 
     # ------------------------------------------------------------------
     # RoPE helpers
     # ------------------------------------------------------------------
 
     def _get_rope(
-        self, seq_len: int, device: torch.device, dtype: torch.dtype
+        self, seq_len: int, device: torch.device
     ) -> Tuple[torch.Tensor, torch.Tensor]:
         if (
             self._rope_cos is None
@@ -86,6 +96,7 @@ class CausalSelfAttention(nn.Module):
                 theta=self._rope_theta,
                 device=device,
                 dtype=torch.float32,
+                rope_scaling=self._rope_scaling,
             )
         return self._rope_cos[:seq_len], self._rope_sin[:seq_len]
 
@@ -135,7 +146,7 @@ class CausalSelfAttention(nn.Module):
         v = self.v_proj(x).view(B, T, self.n_kv_heads, self.head_dim)
 
         # Apply RoPE at the tokens' absolute positions
-        cos, sin = self._get_rope(start_pos + T, x.device, x.dtype)
+        cos, sin = self._get_rope(start_pos + T, x.device)
         cos, sin = cos[start_pos:], sin[start_pos:]
         q = apply_rope(q, cos, sin)
         k = apply_rope(k, cos, sin)

@@ -63,7 +63,12 @@ def init_distributed(backend: str = "nccl") -> None:
         log.info("Single-process run; skipping distributed init.")
         return
 
-    torch.cuda.set_device(local_rank)
+    if torch.cuda.is_available():
+        torch.cuda.set_device(local_rank)
+    elif backend == "nccl":
+        log.warning("CUDA not available; switching DDP backend from 'nccl' to 'gloo'.")
+        backend = "gloo"
+
     dist.init_process_group(backend=backend, rank=rank, world_size=world_size)
     log.info(
         f"[DDP] Initialized | rank={rank}/{world_size} | "

@@ -68,8 +68,13 @@ def best_child(node: dict, lang: str | None) -> dict | None:
 def walk_best_path(root: dict, lang: str | None) -> list[dict]:
     """Follow the best reply at each step -> a linear list of {role, content}."""
     messages: list[dict] = []
+    visited: set[int] = set()
     node = root
     while node is not None:
+        node_id = id(node)
+        if node_id in visited:
+            break
+        visited.add(node_id)
         role = ROLE.get(node.get("role"))
         text = (node.get("text") or "").strip()
         if role is None or not text:
@@ -88,22 +93,49 @@ def is_usable(messages: list[dict]) -> bool:
 
 def iter_roots(path: Path):
     """Yield root prompt nodes, auto-detecting tree vs flat-message layout."""
-    raw_lines = [ln for ln in path.read_text(encoding="utf-8", errors="replace").splitlines() if ln.strip()]
-    if not raw_lines:
-        return
+    with path.open(encoding="utf-8", errors="replace") as fh:
+        first_line = None
+        first_lineno = 0
+        for lineno, line in enumerate(fh, 1):
+            stripped = line.strip()
+            if stripped:
+                first_line = stripped
+                first_lineno = lineno
+                break
+        if first_line is None:
+            return
 
-    first = json.loads(raw_lines[0])
-    if "prompt" in first:  # *.trees.jsonl — already nested
-        for ln in raw_lines:
-            obj = json.loads(ln)
-            prompt = obj.get("prompt")
-            if prompt:
-                yield prompt
-        return
+        first = json.loads(first_line)
+        if "prompt" in first:  # *.trees.jsonl — stream line-by-line
+            if first.get("prompt"):
+                yield first["prompt"]
+            for lineno, line in enumerate(fh, first_lineno + 1):
+                stripped = line.strip()
+                if not stripped:
+                    continue
+                try:
+                    obj = json.loads(stripped)
+                except json.JSONDecodeError:
+                    log.warning(f"{path.name}:{lineno} is not valid JSON, skipping")
+                    continue
+                prompt = obj.get("prompt")
+                if prompt:
+                    yield prompt
+            return
 
-    # *.messages.jsonl — flat; rebuild parent -> replies links
-    messages = [json.loads(ln) for ln in raw_lines]
-    by_id = {m["message_id"]: m for m in messages}
+        # *.messages.jsonl — flat; rebuild parent -> replies links
+        messages = [first]
+        for lineno, line in enumerate(fh, first_lineno + 1):
+            stripped = line.strip()
+            if not stripped:
+                continue
+            try:
+                messages.append(json.loads(stripped))
+            except json.JSONDecodeError:
+                log.warning(f"{path.name}:{lineno} is not valid JSON, skipping")
+                continue
+
+    by_id = {m["message_id"]: m for m in messages if "message_id" in m}
     for m in messages:
         m.setdefault("replies", [])
     roots = []

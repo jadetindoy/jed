@@ -64,14 +64,14 @@ def print_report(results: dict) -> None:
     ppl = results.get("perplexity", {})
     acc = results.get("accuracy", {})
 
-    if ppl:
-        table.add_row("Perplexity (mean)", f"{ppl.get('mean_ppl', 0):.2f}")
-        table.add_row("Perplexity (min)",  f"{ppl.get('min_ppl',  0):.2f}")
-        table.add_row("Perplexity (max)",  f"{ppl.get('max_ppl',  0):.2f}")
-        table.add_row("Docs evaluated",    str(ppl.get("n_docs", 0)))
-    if acc:
-        table.add_row("Token Accuracy",    f"{acc.get('token_accuracy', 0):.4f}")
-        table.add_row("Total Tokens",      f"{acc.get('total_tokens', 0):,}")
+    if "mean_ppl" in ppl:
+        table.add_row("Perplexity (mean)", f"{ppl['mean_ppl']:.2f}")
+        table.add_row("Perplexity (min)",  f"{ppl['min_ppl']:.2f}")
+        table.add_row("Perplexity (max)",  f"{ppl['max_ppl']:.2f}")
+        table.add_row("Docs evaluated",    str(ppl["n_docs"]))
+    if "token_accuracy" in acc:
+        table.add_row("Token Accuracy",    f"{acc['token_accuracy']:.4f}")
+        table.add_row("Total Tokens",      f"{acc['total_tokens']:,}")
 
     console.print(table)
 
@@ -92,9 +92,8 @@ if __name__ == "__main__":
     from inference.generate import Generator
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     gen = Generator(args.checkpoint, args.tokenizer, device=str(device))
-    tokenizer = HFTokenizer.from_file(args.tokenizer)
-    results = run_benchmark(gen.model, tokenizer, args.data_dir, device, max_docs=args.max_docs)
+    results = run_benchmark(gen.model, gen.tokenizer, args.data_dir, device, max_docs=args.max_docs)
     print_report(results)
     if args.output:
-        Path(args.output).write_text(json.dumps(results, indent=2))
+        Path(args.output).write_text(json.dumps(results, indent=2), encoding="utf-8")
         console.print(f"\n[green]Report saved → {args.output}")

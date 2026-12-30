@@ -11,7 +11,7 @@ This gives strong relative-position awareness without extra parameters.
 """
 
 import torch
-from typing import Tuple
+from typing import Optional, Tuple
 
 
 def build_rope_cache(
@@ -20,6 +20,7 @@ def build_rope_cache(
     theta: float = 10_000.0,
     device: torch.device | None = None,
     dtype: torch.dtype = torch.float32,
+    rope_scaling: Optional[float] = None,
 ) -> Tuple[torch.Tensor, torch.Tensor]:
     """
     Pre-compute cosine and sine rotation matrices.
@@ -29,14 +30,17 @@ def build_rope_cache(
         sin: (seq_len, head_dim/2)
     """
     assert head_dim % 2 == 0, "head_dim must be even for RoPE"
+    if rope_scaling is not None and rope_scaling <= 0:
+        raise ValueError(f"rope_scaling must be > 0, got {rope_scaling}")
 
-    half_dim = head_dim // 2
     # Frequency bands: θ_i = 1 / (theta^(2i/head_dim))
     freqs = 1.0 / (
         theta ** (torch.arange(0, head_dim, 2, device=device, dtype=dtype) / head_dim)
     )
     positions = torch.arange(seq_len, device=device, dtype=dtype)
-    # Outer product: (seq_len, half_dim)
+    if rope_scaling is not None and rope_scaling != 1.0:
+        positions = positions / rope_scaling
+    # Outer product: (seq_len, head_dim/2)
     angles = torch.outer(positions, freqs)
 
     cos = angles.cos()

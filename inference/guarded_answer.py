@@ -140,7 +140,7 @@ class GuardedAnswerer:
 
         # 1) REASON: independent samples (different reasoning paths).
         samples = [self._sample_once(prompt) for _ in range(self.n_samples)]
-        samples = [s for s in samples if s]
+        samples = [s for s in samples if _normalize(s)]
         if not samples:
             return GuardedResult(
                 answer="I couldn't produce a reliable answer to that.",
@@ -150,9 +150,11 @@ class GuardedAnswerer:
             )
 
         # 2) CONFIDENCE: self-consistency (vote) + the model's own log-prob.
+        # Divide by requested self.n_samples so empty/failed samples lower
+        # confidence instead of inflating it.
         norms = [_normalize(s) for s in samples]
         top_norm, top_count = Counter(norms).most_common(1)[0]
-        agreement = top_count / len(samples)
+        agreement = top_count / self.n_samples
         # Pick the fullest phrasing among the agreeing answers as the candidate.
         candidate = max(
             (s for s, n in zip(samples, norms) if n == top_norm), key=len
@@ -160,6 +162,8 @@ class GuardedAnswerer:
         mean_logprob = self.gen.logprob_of(prompt, candidate)
 
         notes: list[str] = []
+        if self.n_samples > 1 and self.temperature == 0.0:
+            notes.append("temperature=0 makes all samples identical")
 
         # 3) FACT-CHECK: real verification only if a hook is wired in.
         if self.fact_check is not None:

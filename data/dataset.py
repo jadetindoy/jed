@@ -27,6 +27,8 @@ class PretokenizedDataset(Dataset):
         dtype: str = "uint16",
     ) -> None:
         super().__init__()
+        if max_seq_len <= 0:
+            raise ValueError(f"max_seq_len must be > 0, got {max_seq_len}")
         self.bin_path = Path(bin_path)
         self.max_seq_len = max_seq_len
         
@@ -41,12 +43,12 @@ class PretokenizedDataset(Dataset):
         if not self.bin_path.exists():
             raise FileNotFoundError(f"Binary file not found at {self.bin_path}")
 
-        # Memory map the file
-        self.data = np.memmap(self.bin_path, dtype=self.np_dtype, mode="r")
-        self.total_tokens = len(self.data)
+        # Open memmap lazily so the Dataset pickles cleanly across DataLoader workers
+        self._data: np.memmap | None = None
+        item_size = np.dtype(self.np_dtype).itemsize
+        self.total_tokens = self.bin_path.stat().st_size // item_size
 
         # Number of non-overlapping chunks of size max_seq_len
-        # We need max_seq_len tokens per sequence.
         self.num_samples = self.total_tokens // self.max_seq_len
 
         if self.num_samples == 0:
@@ -54,6 +56,17 @@ class PretokenizedDataset(Dataset):
                 f"Binary file {self.bin_path} only has {self.total_tokens} tokens, "
                 f"which is less than max_seq_len {self.max_seq_len}."
             )
+
+    @property
+    def data(self) -> np.memmap:
+        if self._data is None:
+            self._data = np.memmap(self.bin_path, dtype=self.np_dtype, mode="r")
+        return self._data
+
+    def __getstate__(self) -> Dict:
+        state = self.__dict__.copy()
+        state["_data"] = None
+        return state
 
     def __len__(self) -> int:
         return self.num_samples

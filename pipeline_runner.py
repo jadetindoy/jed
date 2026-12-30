@@ -71,13 +71,15 @@ def run_tokenize_dataset(input_dir: Path, tokenizer_path: Path, output_dir: Path
     print("Dataset pre-tokenization completed successfully.")
 
 
-def run_pretrain(config_path: Path, output_dir: str = None) -> None:
+def run_pretrain(config_path: Path, output_dir: str = None, data_dir: Path = None) -> None:
     print("\n" + "=" * 80)
     print(f"STAGE 4: Pretraining model using config '{config_path}'")
     print("=" * 80)
     cmd = [sys.executable, "training/trainer.py", "--config", str(config_path)]
     if output_dir:
         cmd.extend(["--output_dir", output_dir])
+    if data_dir:
+        cmd.extend(["--data_dir", str(data_dir)])
     
     print(f"Executing: {' '.join(cmd)}")
     result = subprocess.run(cmd, cwd=PROJECT_ROOT)
@@ -87,7 +89,15 @@ def run_pretrain(config_path: Path, output_dir: str = None) -> None:
     print("Pretraining completed successfully.")
 
 
-def run_finetune(base_checkpoint: Path, chat_data: Path, output_dir: Path, epochs: int, lr: float, batch_size: int) -> None:
+def run_finetune(
+    base_checkpoint: Path,
+    chat_data: Path,
+    output_dir: Path,
+    epochs: int,
+    lr: float,
+    batch_size: int,
+    tokenizer_path: Path = None,
+) -> None:
     print("\n" + "=" * 80)
     print(f"STAGE 5: Instruction Fine-tuning on conversational data '{chat_data}'")
     print("=" * 80)
@@ -100,6 +110,8 @@ def run_finetune(base_checkpoint: Path, chat_data: Path, output_dir: Path, epoch
         "--lr", str(lr),
         "--batch_size", str(batch_size),
     ]
+    if tokenizer_path:
+        cmd.extend(["--tokenizer", str(tokenizer_path)])
     print(f"Executing: {' '.join(cmd)}")
     result = subprocess.run(cmd, cwd=PROJECT_ROOT)
     if result.returncode != 0:
@@ -108,11 +120,13 @@ def run_finetune(base_checkpoint: Path, chat_data: Path, output_dir: Path, epoch
     print("Instruction fine-tuning completed successfully.")
 
 
-def run_chat(checkpoint_path: Path, chat_mode: bool) -> None:
+def run_chat(checkpoint_path: Path, chat_mode: bool, tokenizer_path: Path = None) -> None:
     print("\n" + "=" * 80)
     print(f"STAGE 6: Launching Interactive Chat Loop using '{checkpoint_path}'")
     print("=" * 80)
     cmd = [sys.executable, "chat.py", "--checkpoint", str(checkpoint_path)]
+    if tokenizer_path:
+        cmd.extend(["--tokenizer", str(tokenizer_path)])
     if chat_mode:
         cmd.append("--chat")
     
@@ -203,13 +217,14 @@ def main() -> None:
         run_pretrain(
             config_path=args.config,
             output_dir=args.pretrain_output,
+            data_dir=args.tokenized_dir,
         )
 
     # 5. Fine-tune Base Model on Chat Dialogues
     if args.all or args.finetune:
         # Determine the latest pretraining checkpoint to use as base_checkpoint if not explicitly provided
         import yaml
-        with open(args.config) as f:
+        with open(args.config, encoding="utf-8") as f:
             cfg = yaml.safe_load(f)
         pretrain_out = args.pretrain_output or cfg.get("output_dir", "checkpoints")
         
@@ -227,6 +242,7 @@ def main() -> None:
             epochs=args.ft_epochs,
             lr=args.ft_lr,
             batch_size=args.ft_batch_size,
+            tokenizer_path=args.tokenizer_dir / "tokenizer.json",
         )
 
     # 6. Interactive Chat Interface
@@ -259,6 +275,7 @@ def main() -> None:
         run_chat(
             checkpoint_path=target_checkpoint,
             chat_mode=chat_mode,
+            tokenizer_path=args.tokenizer_dir / "tokenizer.json",
         )
 
 

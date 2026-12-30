@@ -161,7 +161,14 @@ class TinyRecursionModel(nn.Module):
         target:    (B, L) sorted sequence (or None at inference)
         Returns (logits_from_last_step, mean_loss_or_None).
         """
-        x = self.embed(input_ids) + self.pos      # Input (x) [Question] — stays fixed
+        if n_sup < 1:
+            raise ValueError(f"n_sup must be >= 1, got {n_sup}")
+        L = input_ids.size(1)
+        if L > self.pos.size(1):
+            raise ValueError(
+                f"Input length {L} exceeds max seq_len {self.pos.size(1)}"
+            )
+        x = self.embed(input_ids) + self.pos[:, :L, :]  # Input (x) [Question] — stays fixed
         y = torch.zeros_like(x)                   # Prediction (y) starts empty
         z = torch.zeros_like(x)                   # Latent (z) starts empty
 
@@ -235,8 +242,10 @@ def main() -> None:
         opt.step()
 
         if step % 100 == 0 or step == 1:
+            model.eval()
             xe, ye = make_batch(512, args.seq_len, args.vocab_size, device)
             pred = model.solve(xe, n_reason=args.n_reason, n_sup=args.n_sup)
+            model.train()
             token_acc = (pred == ye).float().mean().item()
             exact = (pred == ye).all(dim=-1).float().mean().item()
             print(f"step {step:4d}  loss {loss.item():.4f}  "
@@ -244,6 +253,7 @@ def main() -> None:
 
     # Show a few worked examples.
     print("\nExamples (input -> model output, want = sorted):")
+    model.eval()
     xe, ye = make_batch(3, args.seq_len, args.vocab_size, device)
     pred = model.solve(xe, n_reason=args.n_reason, n_sup=args.n_sup)
     for i in range(3):

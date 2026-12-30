@@ -33,6 +33,9 @@ def tokenize_files(
     output_dir: Path,
     val_ratio: float = 0.1,
 ) -> None:
+    if not (0.0 <= val_ratio < 1.0):
+        raise ValueError(f"val_ratio must be in [0, 1), got {val_ratio}")
+
     # 1. Load tokenizer
     if not tokenizer_path.exists():
         raise FileNotFoundError(f"Tokenizer not found at {tokenizer_path}")
@@ -92,39 +95,36 @@ def tokenize_files(
     train_tokens = []
     val_tokens = []
 
-    if len(all_doc_tokens) > 1:
-        # Split documents
-        val_target = int(total_tokens * val_ratio)
-        current_val_tokens = 0
-        
-        # We can put the last few documents into val split
-        for tokens in reversed(all_doc_tokens):
-            if current_val_tokens < val_target:
-                val_tokens.extend(tokens)
-                current_val_tokens += len(tokens)
-            else:
-                train_tokens.extend(tokens)
-        
-        # Reverse train back to keep original order if possible, though order doesn't strictly matter
-        # Since we popped from the end, the remaining goes to train (which is currently the front docs)
-        # Let's rebuild train/val properly:
-        train_tokens = []
-        val_tokens = []
-        accumulated = 0
+    if len(all_doc_tokens) > 1 and val_ratio > 0.0:
+        val_target = max(1, int(total_tokens * val_ratio))
         train_target = total_tokens - val_target
-        
+        accumulated = 0
+
         for tokens in all_doc_tokens:
             if accumulated < train_target:
                 train_tokens.extend(tokens)
                 accumulated += len(tokens)
             else:
                 val_tokens.extend(tokens)
+
+        # Fallback if a single large document straddled train_target leaving val empty
+        if not val_tokens or not train_tokens:
+            flat = [tok for doc in all_doc_tokens for tok in doc]
+            split_idx = max(1, min(len(flat) - 1, len(flat) - val_target))
+            train_tokens = flat[:split_idx]
+            val_tokens = flat[split_idx:]
+    elif len(all_doc_tokens) > 1:
+        for tokens in all_doc_tokens:
+            train_tokens.extend(tokens)
     else:
         # Single document case
         single_doc = all_doc_tokens[0]
-        split_idx = int(len(single_doc) * (1 - val_ratio))
-        train_tokens = single_doc[:split_idx]
-        val_tokens = single_doc[split_idx:]
+        if val_ratio > 0.0 and len(single_doc) > 1:
+            split_idx = max(1, min(len(single_doc) - 1, int(len(single_doc) * (1 - val_ratio))))
+            train_tokens = single_doc[:split_idx]
+            val_tokens = single_doc[split_idx:]
+        else:
+            train_tokens = single_doc
 
     log.info(f"Train split: {len(train_tokens):,} tokens ({len(train_tokens)/total_tokens*100:.1f}%)")
     log.info(f"Val split: {len(val_tokens):,} tokens ({len(val_tokens)/total_tokens*100:.1f}%)")

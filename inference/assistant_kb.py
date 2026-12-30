@@ -506,6 +506,7 @@ class AssistantKB:
                     u = (m_cur.get("content") or "").strip()
                     a = (m_nxt.get("content") or "").strip()
                     if not u or not a or len(u) > 220 or len(a) > 600:
+                        prev_asst = a
                         continue
                     key = _normalize(u)
                     sig = (key, prev_asst[:40])

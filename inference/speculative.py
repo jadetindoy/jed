@@ -24,13 +24,15 @@ draft only on an exact match, so every emitted token is drawn from the
 target's own conditional distribution: with temperature=0 the output is
 token-identical to JedAI.generate, and with sampling it is distribution-
 preserving. The speedup is purely in forward-pass count — up to
-`max_draft_tokens + 1` tokens per pass instead of 1 — which matters extra
-here because each pass re-runs the full context (no KV cache yet).
+`max_draft_tokens + 1` tokens per pass instead of 1 — and with `use_cache=True`
+the verify pass reuses the KV cache and rolls it back on rejection.
 """
 
 from typing import Callable, Optional
 
 import torch
+
+from model.attention import KVCache
 
 Drafter = Callable[[list[int], int], list[int]]
 
@@ -79,6 +81,7 @@ def speculative_generate(
     drafter: Optional[Drafter] = None,
     max_draft_tokens: int = 8,
     return_stats: bool = False,
+    use_cache: bool = True,
 ):
     """
     Drop-in alternative to JedAI.generate with the same sampling semantics.
@@ -90,6 +93,7 @@ def speculative_generate(
                           Defaults to NGramDrafter().
         max_draft_tokens: keep/drop budget per round (the scheduler cap).
         return_stats:     also return {"forward_passes", "drafted", "accepted"}.
+        use_cache:        reuse KV cache with rollback on rejected drafts.
         (remaining args match JedAI.generate)
 
     Returns:
@@ -98,67 +102,93 @@ def speculative_generate(
     """
     from inference.sampling import sample_logits  # local import to avoid circular
 
+    if input_ids.ndim != 2 or input_ids.size(1) < 1:
+        raise ValueError(
+            f"input_ids must have shape (batch, seq_len >= 1), got {tuple(input_ids.shape)}"
+        )
+
     eos = eos_token_id if eos_token_id is not None else model.config.eos_token_id
     if drafter is None:
         drafter = NGramDrafter()
 
     device = input_ids.device
+    max_seq = model.config.max_seq_len
     n_new = 0
     stats = {"forward_passes": 0, "drafted": 0, "accepted": 0}
     done = False
+    cache: Optional[KVCache] = KVCache(model.config.n_layers) if use_cache else None
 
-    while n_new < max_new_tokens and not done:
-        # ── Step 2: draft + keep/drop cap ─────────────────────────────────
-        # Reserve one slot: the verify pass always yields >= 1 real token,
-        # so never draft past the remaining budget.
-        budget = min(max_draft_tokens, max_new_tokens - n_new - 1)
-        drafts = list(drafter(input_ids[0].tolist(), budget))[:budget]
-        stats["drafted"] += len(drafts)
+    was_training = model.training
+    model.eval()
+    try:
+        while n_new < max_new_tokens and not done:
+            L = input_ids.size(1)
+            # ── Step 2: draft + keep/drop cap ─────────────────────────────────
+            # Reserve one slot: the verify pass always yields >= 1 real token,
+            # so never draft past the remaining budget or context window.
+            room = max(0, max_seq - L)
+            budget = min(max_draft_tokens, max_new_tokens - n_new - 1, room)
+            drafts = list(drafter(input_ids[0].tolist(), budget))[:budget] if budget > 0 else []
+            stats["drafted"] += len(drafts)
 
-        if drafts:
-            draft_t = torch.tensor([drafts], dtype=torch.long, device=device)
-            cand = torch.cat([input_ids, draft_t], dim=1)
-        else:
-            cand = input_ids  # no drafts -> this round is a plain anchor step
+            if drafts:
+                draft_t = torch.tensor([drafts], dtype=torch.long, device=device)
+                cand = torch.cat([input_ids, draft_t], dim=1)
+            else:
+                cand = input_ids  # no drafts -> this round is a plain anchor step
 
-        # ── Step 3: single verify pass over anchor + drafts ──────────────
-        ctx = cand[:, -model.config.max_seq_len :]
-        logits, _ = model.forward(ctx)
-        stats["forward_passes"] += 1
+            # ── Step 3: single verify pass over anchor + drafts ──────────────
+            if cache is not None and cand.size(1) <= max_seq:
+                feed = cand[:, cache.seq_len:]
+                logits, _ = model.forward(feed, kv_cache=cache)
+            else:
+                # Uncached or window slid past max_seq_len: recompute cropped window
+                cache = None
+                ctx = cand[:, -max_seq:]
+                logits, _ = model.forward(ctx)
+            stats["forward_passes"] += 1
 
-        # The last len(drafts)+1 positions predict: draft[0..], then one
-        # bonus token past the final draft (all-accepted case).
-        n_check = len(drafts) + 1
-        L = input_ids.size(1)
-        new_tokens: list[int] = []
+            # The last len(drafts)+1 positions predict: draft[0..], then one
+            # bonus token past the final draft (all-accepted case).
+            n_check = len(drafts) + 1
+            new_tokens: list[int] = []
+            n_accepted = 0
 
-        for j in range(n_check):
-            pos_logits = logits[:, logits.size(1) - n_check + j, :].clone()
-            if eos is not None and (n_new + j) < min_new_tokens:
-                pos_logits[:, eos] = float("-inf")
+            for j in range(n_check):
+                pos_logits = logits[:, logits.size(1) - n_check + j, :].clone()
+                if eos is not None and (n_new + j) < min_new_tokens:
+                    pos_logits[:, eos] = float("-inf")
 
-            target_tok = sample_logits(
-                pos_logits,
-                temperature=temperature,
-                top_k=top_k,
-                top_p=top_p,
-                repetition_penalty=repetition_penalty,
-                prev_ids=cand[:, : L + j],
-            ).item()
+                target_tok = sample_logits(
+                    pos_logits,
+                    temperature=temperature,
+                    top_k=top_k,
+                    top_p=top_p,
+                    repetition_penalty=repetition_penalty,
+                    prev_ids=cand[:, : L + j],
+                ).item()
 
-            if j < len(drafts) and target_tok == drafts[j]:
-                stats["accepted"] += 1
-            new_tokens.append(target_tok)
-            if target_tok == eos:
-                done = True
-                break
-            if j < len(drafts) and target_tok != drafts[j]:
-                break  # rejection: target's token replaces the draft (G -> G*)
+                if j < len(drafts) and target_tok == drafts[j]:
+                    stats["accepted"] += 1
+                    n_accepted += 1
+                new_tokens.append(target_tok)
+                if target_tok == eos:
+                    done = True
+                    break
+                if j < len(drafts) and target_tok != drafts[j]:
+                    break  # rejection: target's token replaces the draft (G -> G*)
 
-        input_ids = torch.cat(
-            [input_ids, torch.tensor([new_tokens], dtype=torch.long, device=device)],
-            dim=1,
-        )
-        n_new += len(new_tokens)
+            # Keep KV cache aligned to new_L - 1 so the next round always feeds
+            # at least the newly sampled anchor token.
+            if cache is not None:
+                cache.truncate(L + n_accepted)
+
+            input_ids = torch.cat(
+                [input_ids, torch.tensor([new_tokens], dtype=torch.long, device=device)],
+                dim=1,
+            )
+            n_new += len(new_tokens)
+    finally:
+        model.train(was_training)
 
     return (input_ids, stats) if return_stats else input_ids

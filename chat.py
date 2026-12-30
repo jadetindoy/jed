@@ -21,6 +21,27 @@ def find_latest_checkpoint() -> str | None:
     return str(ckpts[-1]) if ckpts else None
 
 
+def _trim_history(gen, user_msg: str, history: list[dict], max_new_tokens: int) -> list[dict]:
+    """Drop oldest turns so prompt + generation budget fit inside max_seq_len."""
+    if not history:
+        return history
+    from tokenizer.chat_template import build_prompt
+
+    max_seq = int(getattr(gen.model.config, "max_seq_len", 512))
+    reserve = min(max(64, max_new_tokens), max_seq // 2)
+    budget = max(64, max_seq - reserve)
+    trimmed = list(history)
+    while trimmed:
+        prompt = build_prompt(user_msg, trimmed)
+        if len(gen.tokenizer.encode(prompt).ids) <= budget:
+            break
+        if len(trimmed) >= 2 and trimmed[0]["role"] == "user" and trimmed[1]["role"] == "assistant":
+            trimmed = trimmed[2:]
+        else:
+            trimmed = trimmed[1:]
+    return trimmed
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Interactive JedAI tester")
     parser.add_argument("--checkpoint", default=None, help="Path to a .pt checkpoint")
@@ -35,6 +56,8 @@ def main() -> None:
                         help="Force at least this many tokens before stopping")
     parser.add_argument("--chat", action="store_true",
                         help="Use chat format (for models fine-tuned with finetune_chat.py)")
+    parser.add_argument("--speculative", action="store_true",
+                        help="Use DSpark-style speculative decoding")
     parser.add_argument("--guard", action="store_true",
                         help="Reason/confidence/fact-check before answering "
                              "(self-consistency over several samples). Implies chat format.")
@@ -67,7 +90,8 @@ def main() -> None:
             max_new_tokens=args.max_new_tokens,
             min_new_tokens=args.min_new_tokens,
         )
-    print("Model ready. Type a prompt and press Enter. Type 'quit' to exit.\n")
+    print("Model ready. Type a prompt and press Enter. Type 'quit' to exit (or '/clear' to reset chat history).\n")
+    history: list[dict] = []
 
     while True:
         try:
@@ -80,22 +104,34 @@ def main() -> None:
         if prompt.lower() in {"quit", "exit", "q"}:
             print("bye!")
             break
+        if prompt.lower() in {"/clear", "/reset"}:
+            history.clear()
+            print("      [history cleared]\n")
+            continue
 
         # Guarded mode: run the reason/confidence/fact-check rules, then print
         # the vetted answer plus a small confidence tag.
         if answerer is not None:
-            result = answerer.answer(prompt)
+            trimmed = _trim_history(gen, prompt, history, args.max_new_tokens)
+            result = answerer.answer(prompt, history=trimmed)
             print(f"ai  > {result.answer}")
             print(f"      {result.tag()}\n")
+            if result.action != "abstain":
+                history = trimmed + [
+                    {"role": "user", "content": prompt},
+                    {"role": "assistant", "content": result.answer},
+                ]
             continue
 
         # In --chat mode, wrap the prompt in the exact same template used for
         # fine-tuning (tokenizer/chat_template.py) so a chat-tuned model knows
         # to produce an assistant reply.
         if args.chat:
-            from tokenizer.chat_template import build_prompt
-            full_prompt = build_prompt(prompt)
+            from tokenizer.chat_template import ASSISTANT, EOS, USER, build_prompt
+            trimmed = _trim_history(gen, prompt, history, args.max_new_tokens)
+            full_prompt = build_prompt(prompt, history=trimmed)
         else:
+            trimmed = []
             full_prompt = prompt
 
         output = gen.generate(
@@ -106,12 +142,23 @@ def main() -> None:
             top_p=args.top_p,
             repetition_penalty=args.repetition_penalty,
             min_new_tokens=args.min_new_tokens,
+            speculative=args.speculative,
         )
         # Show only the newly generated continuation
         continuation = output[len(full_prompt):] if output.startswith(full_prompt) else output
-        # Stop at the next turn marker if the model produced one
-        continuation = continuation.split("<|user|>")[0].split("<eos>")[0]
-        print(f"ai  > {continuation.strip()}\n")
+        if args.chat:
+            for marker in (USER, ASSISTANT, EOS):
+                idx = continuation.find(marker)
+                if idx != -1:
+                    continuation = continuation[:idx]
+            reply = continuation.strip()
+            history = trimmed + [
+                {"role": "user", "content": prompt},
+                {"role": "assistant", "content": reply},
+            ]
+        else:
+            reply = continuation.strip()
+        print(f"ai  > {reply}\n")
 
 
 if __name__ == "__main__":

@@ -44,12 +44,14 @@ def compute_perplexity(
     """
     if max_seq_len is None:
         max_seq_len = getattr(getattr(model, "config", None), "max_seq_len", 2048)
-    stride = min(stride, max_seq_len)
+    seq_len = token_ids.size(1)
+    if seq_len < 2:
+        return float("nan")
+    stride = max(1, min(stride, max(1, max_seq_len - 1)))
 
     model.eval()
     total_nll = 0.0
     total_tokens = 0
-    seq_len = token_ids.size(1)
 
     prev_end = 0
     with torch.inference_mode():
@@ -60,13 +62,17 @@ def compute_perplexity(
                 continue
 
             chunk = token_ids[:, begin:end].to(device)
+            if chunk.size(1) < 2:
+                continue
             logits, _ = model(chunk)
 
             shift_logits = logits[:, :-1, :].contiguous()
             shift_labels = chunk[:, 1:].contiguous()
 
-            shift_logits = shift_logits[:, -target_len:, :]
-            shift_labels = shift_labels[:, -target_len:]
+            # Clamp target_len to available shifted positions (first window has end-1)
+            eff_len = min(target_len, shift_labels.size(1))
+            shift_logits = shift_logits[:, -eff_len:, :]
+            shift_labels = shift_labels[:, -eff_len:]
 
             nll = F.cross_entropy(
                 shift_logits.view(-1, shift_logits.size(-1)),
@@ -76,9 +82,13 @@ def compute_perplexity(
             total_nll += nll.item()
             total_tokens += shift_labels.numel()
             prev_end = end
+            if end == seq_len:
+                break
 
-    avg_nll = total_nll / max(total_tokens, 1)
-    return math.exp(avg_nll)
+    if total_tokens == 0:
+        return float("nan")
+    avg_nll = total_nll / total_tokens
+    return float("inf") if avg_nll > 700.0 else math.exp(avg_nll)
 
 
 def evaluate_directory(
@@ -88,7 +98,7 @@ def evaluate_directory(
     device: torch.device,
     max_docs: int = 100,
 ) -> dict:
-    files = list(data_dir.rglob("*.txt"))[:max_docs]
+    files = sorted(data_dir.rglob("*.txt"))[:max_docs]
     if not files:
         log.warning("No .txt files found for evaluation.")
         return {}
@@ -129,8 +139,7 @@ if __name__ == "__main__":
     from inference.generate import Generator
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     gen = Generator(args.checkpoint, args.tokenizer, device=str(device))
-    tokenizer = HFTokenizer.from_file(args.tokenizer)
-    results = evaluate_directory(gen.model, tokenizer, args.data_dir, device, max_docs=args.max_docs)
+    results = evaluate_directory(gen.model, gen.tokenizer, args.data_dir, device, max_docs=args.max_docs)
     print("\n=== Perplexity Results ===")
     for k, v in results.items():
         print(f"  {k}: {v:.2f}" if isinstance(v, float) else f"  {k}: {v}")

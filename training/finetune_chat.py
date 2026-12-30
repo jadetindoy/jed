@@ -34,7 +34,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from model.config import ModelConfig
 from model.model import JedAI
 from tokenizer.chat_template import encode_for_training, iter_conversations
-from training.checkpoint import load_checkpoint, save_checkpoint
+from training.checkpoint import save_checkpoint
 from training.optimizer import build_optimizer
 from training.scheduler import apply_lr, get_lr
 
@@ -72,8 +72,9 @@ class ChatDataset(Dataset):
             before = len(self.examples)
             for messages in iter_conversations(data_path):
                 ids, labels = encode_for_training(messages, tokenizer, max_seq_len, ignore_id)
-                if not ids or all(lbl == ignore_id for lbl in labels):
-                    continue  # empty, or truncation left no assistant tokens to train on
+                # Shift-aware check: model loss ignores position 0
+                if len(ids) < 2 or not any(lbl != ignore_id for lbl in labels[1:]):
+                    continue  # too short, or truncation left no shifted assistant tokens
                 self.examples.append((ids, labels))
             log.info(f"  {data_path}: {len(self.examples) - before:,} conversations")
 
@@ -111,13 +112,15 @@ def make_collate(pad_id: int, ignore_id: int):
 
 
 def load_base_model(checkpoint: str, device: torch.device) -> tuple[JedAI, ModelConfig]:
-    state = torch.load(checkpoint, map_location=device, weights_only=True)
+    state = torch.load(checkpoint, map_location="cpu", weights_only=True)
     cfg_dict = state.get("config", {})
     cfg = ModelConfig.from_dict(
         {k: v for k, v in cfg_dict.items() if k in ModelConfig.__dataclass_fields__}
     )
-    model = JedAI(cfg).to(device)
-    load_checkpoint(checkpoint, model, device=device)
+    model = JedAI(cfg)
+    model.load_state_dict(state["model_state_dict"])
+    del state
+    model.to(device)
     return model, cfg
 
 
@@ -150,11 +153,16 @@ def main() -> None:
 
     # 2. Build the chat dataset (one masked example per conversation)
     tok = HFTokenizer.from_file(args.tokenizer)
+    if tok.get_vocab_size() > cfg.vocab_size:
+        raise ValueError(
+            f"Tokenizer vocab size ({tok.get_vocab_size()}) exceeds base model "
+            f"vocab_size ({cfg.vocab_size})."
+        )
     ds = ChatDataset(args.data, tok, max_seq_len=cfg.max_seq_len, ignore_id=cfg.pad_token_id)
     log.info(f"Loaded {len(ds):,} conversations (loss masked to assistant replies)")
 
     collate = make_collate(pad_id=cfg.pad_token_id, ignore_id=cfg.pad_token_id)
-    n_val = int(len(ds) * args.val_frac)
+    n_val = min(int(len(ds) * args.val_frac), len(ds) - 1) if len(ds) > 1 and args.val_frac > 0 else 0
     val_loader = None
     if n_val > 0:
         ds, val_ds = random_split(ds, [len(ds) - n_val, n_val],
@@ -173,7 +181,14 @@ def main() -> None:
     # 3. Optimizer (low LR continued training)
     optimizer = build_optimizer(model, lr=args.lr, weight_decay=0.0)
     use_cuda = torch.cuda.is_available()
-    scaler = torch.amp.GradScaler("cuda" if use_cuda else "cpu", enabled=use_cuda)
+    device_type = "cuda" if use_cuda else "cpu"
+    amp_dtype = (
+        (torch.bfloat16 if torch.cuda.is_bf16_supported() else torch.float16)
+        if use_cuda
+        else torch.float32
+    )
+    use_scaler = use_cuda and amp_dtype == torch.float16
+    scaler = torch.amp.GradScaler(device_type, enabled=use_scaler)
 
     # 4. Fine-tune
     model.train()
@@ -187,7 +202,7 @@ def main() -> None:
         model.eval()
         total, n = 0.0, 0
         for vb in val_loader:
-            with torch.amp.autocast("cuda" if use_cuda else "cpu", enabled=use_cuda):
+            with torch.amp.autocast(device_type, dtype=amp_dtype, enabled=use_cuda):
                 _, vloss = model(vb["input_ids"].to(device), labels=vb["labels"].to(device))
             total += vloss.item()
             n += 1
@@ -204,7 +219,7 @@ def main() -> None:
             # weights (Adam's first updates are the largest) and forgets pretraining.
             apply_lr(optimizer, get_lr(step, warmup_steps, total_steps, args.lr, args.lr / 10))
             optimizer.zero_grad(set_to_none=True)
-            with torch.amp.autocast("cuda" if use_cuda else "cpu", enabled=use_cuda):
+            with torch.amp.autocast(device_type, dtype=amp_dtype, enabled=use_cuda):
                 _, loss = model(input_ids, labels=labels)
 
             scaler.scale(loss).backward()
@@ -220,9 +235,10 @@ def main() -> None:
             pbar.update(1)
             pbar.set_postfix(epoch=f"{epoch+1}/{args.epochs}",
                              loss=f"{loss_val:.4f}", ppl=f"{ppl:.1f}")
-            if step % args.save_every == 0:
+            if args.save_every > 0 and step % args.save_every == 0:
                 save_checkpoint(model=model, optimizer=optimizer, step=step,
-                                config=cfg.to_dict(), output_dir=args.output_dir, tag="chat")
+                                config=cfg.to_dict(), output_dir=args.output_dir,
+                                tag="chat", scaler=scaler)
         if val_loader is not None:
             val_loss = evaluate()
             log.info(f"epoch {epoch+1}: val_loss={val_loss:.4f} "

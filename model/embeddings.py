@@ -17,8 +17,8 @@ from model.config import ModelConfig
 
 class TokenEmbedding(nn.Module):
     """
-    Learnable token embedding table.
-    Scaling by sqrt(d_model) follows the original "Attention Is All You Need".
+    Learnable token embedding table (LLaMA-style, without sqrt(d_model) scaling).
+    Weight initialization is handled by JedAI._init_weights.
     """
 
     def __init__(self, config: ModelConfig) -> None:
@@ -29,13 +29,6 @@ class TokenEmbedding(nn.Module):
             embedding_dim=config.d_model,
             padding_idx=config.pad_token_id,
         )
-        self._reset_parameters()
-
-    def _reset_parameters(self) -> None:
-        nn.init.normal_(self.embedding.weight, mean=0.0, std=self.d_model ** -0.5)
-        # Zero-out the padding embedding
-        with torch.no_grad():
-            self.embedding.weight[self.embedding.padding_idx].fill_(0.0)
 
     def forward(self, token_ids: torch.Tensor) -> torch.Tensor:
         """

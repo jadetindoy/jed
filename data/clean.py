@@ -24,6 +24,7 @@ from tqdm import tqdm
 
 # Candidate field names to pull document text from, in priority order.
 TEXT_FIELDS = ("text", "content", "body", "raw")
+_URL_PATTERN = re.compile(r"https?://\S+|www\.\S+")
 
 logging.basicConfig(
     level=logging.INFO,
@@ -120,8 +121,7 @@ def detokenize_wikitext(text: str) -> str:
 
 def remove_urls(text: str, placeholder: str = "") -> str:
     """Optionally replace URLs with a placeholder."""
-    url_pattern = re.compile(r"https?://\S+|www\.\S+")
-    return url_pattern.sub(placeholder, text)
+    return _URL_PATTERN.sub(placeholder, text)
 
 
 def clean_document(
@@ -173,7 +173,32 @@ def _iter_documents(path: Path):
       (falls back to other common field names).
     """
     suffix = path.suffix.lower()
-    if suffix in (".jsonl", ".ndjson", ".json"):
+    if suffix == ".json":
+        raw_text = path.read_text(encoding="utf-8", errors="replace")
+        try:
+            payload = json.loads(raw_text)
+        except json.JSONDecodeError:
+            payload = None
+        if isinstance(payload, dict):
+            text = _extract_text(payload)
+            if text is not None:
+                yield text
+            return
+        if isinstance(payload, list):
+            for idx, record in enumerate(payload, 1):
+                text = _extract_text(record) if isinstance(record, dict) else None
+                if text is None:
+                    log.warning(
+                        f"{path.name}[{idx}] has no usable text field "
+                        f"(looked for {TEXT_FIELDS}), skipping"
+                    )
+                    continue
+                yield text
+            return
+        # Fall back to line-by-line JSONL parsing for malformed/streamed .json files
+        suffix = ".jsonl"
+
+    if suffix in (".jsonl", ".ndjson"):
         with path.open(encoding="utf-8", errors="replace") as fh:
             for line_no, line in enumerate(fh, 1):
                 line = line.strip()
@@ -212,6 +237,7 @@ def process_directory(
     output_dir.mkdir(parents=True, exist_ok=True)
 
     seen_hashes: set[str] = set()
+    written_paths: set[Path] = set()
     files_seen = docs_total = skipped_short = skipped_dup = docs_written = 0
 
     patterns = ("*.txt", "*.jsonl", "*.ndjson", "*.json")
@@ -259,6 +285,15 @@ def process_directory(
         # the file boundary.
         rel = path.relative_to(input_dir).with_suffix(".txt")
         out_path = output_dir / rel
+        if out_path in written_paths:
+            ext_tag = path.suffix.lstrip(".").lower() or "dup"
+            candidate = output_dir / rel.with_name(f"{rel.stem}_{ext_tag}.txt")
+            counter = 2
+            while candidate in written_paths:
+                candidate = output_dir / rel.with_name(f"{rel.stem}_{ext_tag}_{counter}.txt")
+                counter += 1
+            out_path = candidate
+        written_paths.add(out_path)
         out_path.parent.mkdir(parents=True, exist_ok=True)
         out_path.write_text("\n\n".join(kept_docs), encoding="utf-8")
 

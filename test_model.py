@@ -6,13 +6,13 @@ measure parameter count, perform a causal forward pass, and test token generatio
 """
 
 import sys
-import io
 import torch
 import yaml
 from pathlib import Path
 
 # Force UTF-8 output on Windows consoles
-sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 from model.config import ModelConfig
 from model.model import JedAI
@@ -83,6 +83,7 @@ def main():
 
     # 5. Token Generation Demonstration
     print("\n--- Testing Autoregressive Token Generation ---")
+    model.eval()
     prompt_len = 5
     prompt = torch.randint(0, model_cfg.vocab_size, (1, prompt_len), device=device)
     print(f"Prompt input token IDs: {prompt.tolist()[0]}")
@@ -91,6 +92,7 @@ def main():
     generated = model.generate(
         prompt,
         max_new_tokens=max_new_tokens,
+        min_new_tokens=max_new_tokens,
         temperature=0.8,
         top_k=40,
     )

@@ -15,6 +15,7 @@ from typing import Optional
 
 import torch
 import torch.nn as nn
+from torch.utils.checkpoint import checkpoint
 
 from model.attention import CausalSelfAttention, KVCache
 from model.config import ModelConfig
@@ -64,6 +65,7 @@ class Transformer(nn.Module):
         self.layers = nn.ModuleList(
             [TransformerBlock(config) for _ in range(config.n_layers)]
         )
+        self.gradient_checkpointing: bool = False
 
     def forward(
         self,
@@ -77,6 +79,10 @@ class Transformer(nn.Module):
         Returns:
             (batch, seq_len, d_model)
         """
+        use_ckpt = self.gradient_checkpointing and self.training and kv_cache is None
         for i, layer in enumerate(self.layers):
-            x = layer(x, kv_cache, i, start_pos)
+            if use_ckpt:
+                x = checkpoint(layer, x, None, i, start_pos, use_reentrant=False)
+            else:
+                x = layer(x, kv_cache, i, start_pos)
         return x

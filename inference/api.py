@@ -24,9 +24,11 @@ Optional flags:
 from __future__ import annotations
 
 import argparse
+import asyncio
 import logging
 import math
 import sys
+import threading
 from pathlib import Path
 from typing import Optional
 
@@ -65,6 +67,7 @@ app.add_middleware(
 # Global runtime state — loaded once at startup
 _generator = None
 _kb: Optional[AssistantKB] = None
+_infer_lock = threading.Lock()
 _default_guard: bool = False
 _default_guard_samples: int = 3
 _model_meta: dict = {
@@ -226,11 +229,12 @@ def _generate_single(
     # keeping whichever candidate scored higher logprob.
     if looks_degenerate(reply) or mean_lp < -1.85:
         retry_temp = max(0.35, min(temperature * 0.55, 0.5))
+        retry_top_k = min(top_k, 30) if top_k > 0 else 20
         full_text2 = _generator.generate(
             prompt=prompt,
             max_new_tokens=safe_new,
             temperature=retry_temp,
-            top_k=max(20, top_k),
+            top_k=retry_top_k,
             top_p=min(0.9, top_p),
             repetition_penalty=max(1.35, repetition_penalty),
         )
@@ -302,15 +306,26 @@ async def health() -> dict:
 async def complete(request: CompletionRequest) -> CompletionResponse:
     if _generator is None:
         raise HTTPException(status_code=503, detail="Model not loaded")
-    full_text = _generator.generate(
-        prompt=request.prompt,
-        max_new_tokens=request.max_new_tokens,
-        temperature=request.temperature,
-        top_k=request.top_k,
-        top_p=request.top_p,
-        repetition_penalty=request.repetition_penalty,
+    if not request.prompt:
+        raise HTTPException(status_code=400, detail="Empty prompt")
+
+    def _run() -> str:
+        with _infer_lock:
+            return _generator.generate(
+                prompt=request.prompt,
+                max_new_tokens=request.max_new_tokens,
+                temperature=request.temperature,
+                top_k=request.top_k,
+                top_p=request.top_p,
+                repetition_penalty=request.repetition_penalty,
+            )
+
+    full_text = await asyncio.to_thread(_run)
+    completion = (
+        full_text[len(request.prompt):]
+        if full_text.startswith(request.prompt)
+        else full_text
     )
-    completion = full_text[len(request.prompt):]
     return CompletionResponse(prompt=request.prompt, completion=completion, full_text=full_text)
 
 
@@ -338,19 +353,23 @@ async def chat(request: ChatRequest) -> ChatResponse:
     # 2. Optional self-consistency guarded reasoning
     guard_on = _default_guard if request.use_guard is None else request.use_guard
     if guard_on:
-        from inference.guarded_answer import GuardedAnswerer
-        trimmed = _trim_history_to_budget(user_msg, history, request.max_new_tokens)
-        guard = GuardedAnswerer(
-            _generator,
-            n_samples=_default_guard_samples,
-            temperature=max(0.6, request.temperature),
-            top_k=request.top_k,
-            top_p=request.top_p,
-            repetition_penalty=request.repetition_penalty,
-            max_new_tokens=min(request.max_new_tokens, 140),
-            min_new_tokens=8,
-        )
-        res = guard.answer(user_msg, history=trimmed)
+        def _run_guard():
+            from inference.guarded_answer import GuardedAnswerer
+            with _infer_lock:
+                trimmed = _trim_history_to_budget(user_msg, history, request.max_new_tokens)
+                guard = GuardedAnswerer(
+                    _generator,
+                    n_samples=_default_guard_samples,
+                    temperature=max(0.6, request.temperature),
+                    top_k=request.top_k,
+                    top_p=request.top_p,
+                    repetition_penalty=request.repetition_penalty,
+                    max_new_tokens=min(request.max_new_tokens, 140),
+                    min_new_tokens=8,
+                )
+                return guard.answer(user_msg, history=trimmed)
+
+        res = await asyncio.to_thread(_run_guard)
         return ChatResponse(
             user_message=user_msg,
             assistant_response=res.answer,
@@ -360,15 +379,19 @@ async def chat(request: ChatRequest) -> ChatResponse:
         )
 
     # 3. Direct multi-turn neural generation with JedAI's exact chat template
-    reply, conf, action = _generate_single(
-        user_msg=user_msg,
-        history=history,
-        max_new_tokens=request.max_new_tokens,
-        temperature=request.temperature,
-        top_k=request.top_k,
-        top_p=request.top_p,
-        repetition_penalty=request.repetition_penalty,
-    )
+    def _run_single():
+        with _infer_lock:
+            return _generate_single(
+                user_msg=user_msg,
+                history=history,
+                max_new_tokens=request.max_new_tokens,
+                temperature=request.temperature,
+                top_k=request.top_k,
+                top_p=request.top_p,
+                repetition_penalty=request.repetition_penalty,
+            )
+
+    reply, conf, action = await asyncio.to_thread(_run_single)
     return ChatResponse(
         user_message=user_msg,
         assistant_response=reply,

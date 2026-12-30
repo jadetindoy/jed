@@ -4,7 +4,7 @@ training/scheduler.py
 Cosine learning-rate scheduler with linear warmup.
 
 Schedule:
-  Phase 1 (0 → warmup_steps):        linear ramp from lr_min → lr_max
+  Phase 1 (0 → warmup_steps):        linear ramp from lr_max/warmup_steps → lr_max
   Phase 2 (warmup_steps → max_steps): cosine decay from lr_max → lr_min
 """
 
@@ -32,15 +32,18 @@ def get_lr(
     Returns:
         Scalar learning rate value.
     """
-    if step < warmup_steps:
-        # Linear warm-up
-        return lr_max * step / max(warmup_steps, 1)
-
     if step >= max_steps:
         return lr_min
 
+    if step < warmup_steps:
+        # Linear warm-up (avoid a dead 0-LR step at step 0)
+        return lr_max * (step + 1) / max(warmup_steps, 1)
+
     # Cosine decay
-    progress = (step - warmup_steps) / max(max_steps - warmup_steps, 1)
+    progress = min(
+        max((step - warmup_steps) / max(max_steps - warmup_steps, 1), 0.0),
+        1.0,
+    )
     cosine = 0.5 * (1.0 + math.cos(math.pi * progress))
     return lr_min + cosine * (lr_max - lr_min)
 

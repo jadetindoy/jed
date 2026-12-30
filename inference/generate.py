@@ -19,7 +19,6 @@ from tokenizers import Tokenizer as HFTokenizer
 
 from model.config import ModelConfig
 from model.model import JedAI
-from training.checkpoint import load_checkpoint
 
 
 class Generator:
@@ -46,14 +45,23 @@ class Generator:
         # Load tokenizer
         self.tokenizer = HFTokenizer.from_file(str(tokenizer_path))
 
-        # Reconstruct model from checkpoint
-        state = torch.load(model_path, map_location=self.device, weights_only=True)
+        # Load checkpoint once on CPU to avoid doubling peak GPU VRAM
+        state = torch.load(model_path, map_location="cpu", weights_only=True)
         cfg_dict = state.get("config", {})
         model_cfg = ModelConfig.from_dict(
             {k: v for k, v in cfg_dict.items() if k in ModelConfig.__dataclass_fields__}
         )
-        self.model = JedAI(model_cfg).to(self.device)
-        load_checkpoint(model_path, self.model, device=self.device)
+        tok_vocab = self.tokenizer.get_vocab_size()
+        if tok_vocab > model_cfg.vocab_size:
+            raise ValueError(
+                f"Tokenizer vocab size ({tok_vocab}) exceeds model vocab_size "
+                f"({model_cfg.vocab_size}). Make sure you pass the tokenizer "
+                f"that matches {model_path}."
+            )
+        self.model = JedAI(model_cfg)
+        self.model.load_state_dict(state["model_state_dict"])
+        del state
+        self.model.to(self.device)
         self.model.eval()
 
     # ------------------------------------------------------------------
@@ -92,6 +100,8 @@ class Generator:
             Full generated string (prompt + continuation).
         """
         enc = self.tokenizer.encode(prompt)
+        if not enc.ids:
+            raise ValueError("Prompt must encode to at least one token.")
         input_ids = torch.tensor([enc.ids], dtype=torch.long, device=self.device)
 
         with torch.inference_mode():
@@ -142,7 +152,9 @@ class Generator:
         max_len = self.model.config.max_seq_len
         if len(seq) > max_len:                 # keep the continuation, drop old context
             seq = seq[-max_len:]
-        start = len(seq) - len(cont_ids)       # first scored (continuation) position
+        start = max(1, len(seq) - len(cont_ids))  # first scored position (needs >= 1 prior token)
+        if start >= len(seq):
+            return float("-inf")
 
         ids = torch.tensor([seq], dtype=torch.long, device=self.device)
         with torch.inference_mode():
@@ -150,10 +162,10 @@ class Generator:
         logprobs = F.log_softmax(logits[0].float(), dim=-1)  # (T, vocab)
 
         # token at position t is predicted by the logits at position t-1
-        total = 0.0
-        for t in range(start, len(seq)):
-            total += logprobs[t - 1, seq[t]].item()
-        return total / len(cont_ids)
+        target_ids = ids[0, start:]
+        pred_lp = logprobs[start - 1 : len(seq) - 1]
+        total = pred_lp.gather(1, target_ids.unsqueeze(1)).sum().item()
+        return total / (len(seq) - start)
 
     def __call__(self, prompt: str, **kwargs) -> str:
         return self.generate(prompt, **kwargs)

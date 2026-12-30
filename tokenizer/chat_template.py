@@ -165,7 +165,7 @@ def iter_conversations(path: Union[str, Path]) -> Iterator[list[Message]]:
     path = Path(path)
     if path.is_dir():
         for sub_path in sorted(path.rglob("*")):
-            if sub_path.is_file():
+            if sub_path.is_file() and not sub_path.name.startswith("."):
                 yield from iter_conversations(sub_path)
         return
 
@@ -207,6 +207,8 @@ def iter_conversations(path: Union[str, Path]) -> Iterator[list[Message]]:
                 data = json.loads(stripped)
                 if isinstance(data, list):
                     for obj in data:
+                        if not isinstance(obj, dict):
+                            continue
                         messages = obj.get("messages") or []
                         if any(m.get("role") == "assistant" for m in messages):
                             yield messages
@@ -226,9 +228,10 @@ def iter_conversations(path: Union[str, Path]) -> Iterator[list[Message]]:
                 break
             try:
                 obj, new_pos = decoder.raw_decode(text, pos)
-                messages = obj.get("messages") or []
-                if any(m.get("role") == "assistant" for m in messages):
-                    conversations.append(messages)
+                if isinstance(obj, dict):
+                    messages = obj.get("messages") or []
+                    if any(m.get("role") == "assistant" for m in messages):
+                        conversations.append(messages)
                 pos = new_pos
             except json.JSONDecodeError:
                 # Attempt recovery by skipping to the next object start
@@ -249,6 +252,8 @@ def iter_conversations(path: Union[str, Path]) -> Iterator[list[Message]]:
             try:
                 obj = json.loads(line)
             except json.JSONDecodeError:
+                continue
+            if not isinstance(obj, dict):
                 continue
             messages = obj.get("messages") or []
             if any(m.get("role") == "assistant" for m in messages):
