@@ -17,6 +17,7 @@ Usage:
 
 import argparse
 import logging
+import math
 import time
 import sys
 from pathlib import Path
@@ -50,8 +51,10 @@ class Trainer:
         config: dict,
         output_dir: str = "checkpoints",
         resume: bool = True,
+        val_loader=None,
     ) -> None:
         self.config = config
+        self.val_loader = val_loader
         self.output_dir = Path(output_dir)
         self.device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
@@ -74,6 +77,8 @@ class Trainer:
         self.grad_accum   = config.get("grad_accum_steps", 1)
         self.save_every   = config.get("save_every", 1000)
         self.log_every    = config.get("log_every", 10)
+        self.eval_every   = config.get("eval_every", self.save_every)
+        self.eval_batches = config.get("eval_batches", 50)
 
         raw_model = self.model.module if hasattr(self.model, "module") else self.model
         self.optimizer = build_optimizer(
@@ -93,6 +98,27 @@ class Trainer:
                 state = load_checkpoint(ckpt, raw_model, self.optimizer, self.device)
                 self.step = state.get("step", 0)
                 log.info(f"Resumed from step {self.step}")
+
+    @torch.no_grad()
+    def evaluate(self) -> float | None:
+        """Mean loss over the first `eval_batches` val batches (same batches every time,
+        so values are comparable across steps). Train loss alone can't show overfitting,
+        which matters once small corpora are repeated for many epochs."""
+        if self.val_loader is None:
+            return None
+        raw_model = self.model.module if hasattr(self.model, "module") else self.model
+        raw_model.eval()
+        total, n = 0.0, 0
+        for batch in self.val_loader:
+            if n >= self.eval_batches:
+                break
+            input_ids = batch["input_ids"].to(self.device)
+            with torch.amp.autocast(self.device_type, enabled=self.device_type == "cuda"):
+                _, loss = raw_model(input_ids, labels=input_ids)
+            total += loss.item()
+            n += 1
+        raw_model.train()
+        return total / max(n, 1)
 
     def train(self) -> None:
         from tqdm import tqdm
@@ -160,6 +186,15 @@ class Trainer:
                 tokens_seen = 0
                 t0 = time.perf_counter()
 
+            if self.step % self.eval_every == 0 and is_main_process():
+                val_loss = self.evaluate()
+                if val_loss is not None:
+                    log.info(
+                        f"step={self.step:>7d} | val_loss={val_loss:.4f} | "
+                        f"val_ppl={math.exp(min(val_loss, 20)):.1f}"
+                    )
+                t0 = time.perf_counter()  # don't count eval time in tok/s
+
             if self.step % self.save_every == 0 and is_main_process():
                 raw_model = self.model.module if hasattr(self.model, "module") else self.model
                 save_checkpoint(
@@ -223,6 +258,7 @@ if __name__ == "__main__":
         print(f"Total params: {sum(p.numel() for p in model.parameters())/1e6:.1f}M")
 
     # Load dataset
+    val_loader = None
     tokenized_dir = Path("data/tokenized")
     train_bin = tokenized_dir / "train.bin"
     
@@ -255,6 +291,11 @@ if __name__ == "__main__":
             pin_memory=torch.cuda.is_available(),
             num_workers=cfg.get("num_workers", 0),
         )
+
+        val_bin = tokenized_dir / "val.bin"
+        if val_bin.exists():
+            val_dataset = PretokenizedDataset(val_bin, max_seq_len=model_cfg.max_seq_len, dtype=dtype)
+            val_loader = DataLoader(val_dataset, batch_size=cfg.get("batch_size", 4), shuffle=False)
     else:
         if is_main_process():
             log.warning(
@@ -297,5 +338,6 @@ if __name__ == "__main__":
         config=cfg,
         output_dir=output_dir,
         resume=not args.no_resume,
+        val_loader=val_loader,
     )
     trainer.train()

@@ -19,6 +19,23 @@ from model.config import ModelConfig
 from model.rope import apply_rope, build_rope_cache
 
 
+class KVCache:
+    """
+    Keys/values of already-processed positions, one (k, v) pair per layer.
+
+    Lets generation feed only the NEW token each step instead of re-running the
+    whole prefix: O(T) work per token instead of O(T^2). Stored pre-GQA-repeat,
+    i.e. (B, T, Hkv, D), so GQA's memory savings apply to the cache too.
+    """
+
+    def __init__(self, n_layers: int) -> None:
+        self.layers: list[Optional[Tuple[torch.Tensor, torch.Tensor]]] = [None] * n_layers
+
+    @property
+    def seq_len(self) -> int:
+        return 0 if self.layers[0] is None else self.layers[0][0].shape[1]
+
+
 class CausalSelfAttention(nn.Module):
     """
     Grouped-Query Multi-Head Causal Self-Attention.
@@ -97,12 +114,16 @@ class CausalSelfAttention(nn.Module):
     def forward(
         self,
         x: torch.Tensor,
-        mask: Optional[torch.Tensor] = None,
+        kv_cache: Optional[KVCache] = None,
+        layer_idx: int = 0,
+        start_pos: int = 0,
     ) -> torch.Tensor:
         """
         Args:
-            x:    (B, T, d_model)
-            mask: (T, T) causal mask — True where attention should be blocked
+            x:         (B, T, d_model) — the new positions only when using a cache
+            kv_cache:  optional cache; this layer's entry is read and extended in place
+            layer_idx: which cache entry belongs to this layer
+            start_pos: absolute position of x[:, 0] (= tokens already in the cache)
         Returns:
             (B, T, d_model)
         """
@@ -113,10 +134,19 @@ class CausalSelfAttention(nn.Module):
         k = self.k_proj(x).view(B, T, self.n_kv_heads, self.head_dim)
         v = self.v_proj(x).view(B, T, self.n_kv_heads, self.head_dim)
 
-        # Apply RoPE
-        cos, sin = self._get_rope(T, x.device, x.dtype)
+        # Apply RoPE at the tokens' absolute positions
+        cos, sin = self._get_rope(start_pos + T, x.device, x.dtype)
+        cos, sin = cos[start_pos:], sin[start_pos:]
         q = apply_rope(q, cos, sin)
         k = apply_rope(k, cos, sin)
+
+        if kv_cache is not None:
+            past = kv_cache.layers[layer_idx]
+            if past is not None:
+                k = torch.cat([past[0], k], dim=1)
+                v = torch.cat([past[1], v], dim=1)
+            kv_cache.layers[layer_idx] = (k, v)
+        S = k.shape[1]  # total key length (past + new)
 
         # GQA: expand k/v to match q
         k = self._repeat_kv(k, self.n_rep)
@@ -127,12 +157,19 @@ class CausalSelfAttention(nn.Module):
         k = k.transpose(1, 2)
         v = v.transpose(1, 2)
 
+        # Causal mask. No past: plain is_causal (Flash path). One new token: it
+        # may see every key, so no mask. Several new tokens after a past: query i
+        # sees keys up to S - T + i (is_causal would wrongly align to the top-left).
+        attn_mask, is_causal = None, S == T
+        if S != T and T > 1:
+            attn_mask = torch.ones(T, S, dtype=torch.bool, device=x.device).tril(S - T)
+
         # Scaled dot-product attention (uses Flash Attention when available)
         attn_out = F.scaled_dot_product_attention(
             q, k, v,
-            attn_mask=None,
+            attn_mask=attn_mask,
             dropout_p=self.attn_dropout.p if self.training else 0.0,
-            is_causal=True,
+            is_causal=is_causal,
         )
 
         # (B, H, T, D) → (B, T, d_model)

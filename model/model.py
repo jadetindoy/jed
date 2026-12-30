@@ -17,6 +17,7 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
+from model.attention import KVCache
 from model.config import ModelConfig
 from model.embeddings import TokenEmbedding
 from model.rmsnorm import RMSNorm
@@ -66,23 +67,27 @@ class JedAI(nn.Module):
         self,
         input_ids: torch.Tensor,
         labels: Optional[torch.Tensor] = None,
+        kv_cache: Optional[KVCache] = None,
     ) -> tuple[torch.Tensor, Optional[torch.Tensor]]:
         """
         Args:
-            input_ids: (batch, seq_len) — token IDs
+            input_ids: (batch, seq_len) — token IDs (only the NEW ones when kv_cache
+                       already holds a prefix)
             labels:    (batch, seq_len) — shifted targets for LM loss (optional)
+            kv_cache:  optional KVCache, extended in place (inference only)
 
         Returns:
             logits: (batch, seq_len, vocab_size)
             loss:   scalar cross-entropy loss (only if labels provided)
         """
         B, T = input_ids.shape
-        assert T <= self.config.max_seq_len, (
-            f"Sequence length {T} exceeds max_seq_len {self.config.max_seq_len}"
+        start_pos = kv_cache.seq_len if kv_cache is not None else 0
+        assert start_pos + T <= self.config.max_seq_len, (
+            f"Sequence length {start_pos + T} exceeds max_seq_len {self.config.max_seq_len}"
         )
 
         x = self.embedding(input_ids)    # (B, T, d_model)
-        x = self.transformer(x)           # (B, T, d_model)
+        x = self.transformer(x, kv_cache, start_pos)  # (B, T, d_model)
         x = self.norm(x)                  # (B, T, d_model)
         logits = self.lm_head(x)          # (B, T, vocab_size)
 
@@ -112,6 +117,7 @@ class JedAI(nn.Module):
         repetition_penalty: float = 1.0,
         min_new_tokens: int = 0,
         eos_token_id: Optional[int] = None,
+        use_cache: bool = True,
     ) -> torch.Tensor:
         """
         Auto-regressive token generation.
@@ -126,6 +132,8 @@ class JedAI(nn.Module):
             min_new_tokens: don't allow EOS before this many tokens (enforces a
                             minimum reply length so answers aren't cut short)
             eos_token_id:   stop generation when this token is produced
+            use_cache:      reuse keys/values of earlier tokens (same output,
+                            far fewer FLOPs); False = recompute the full context
 
         Returns:
             (1, prompt_len + n_generated) token IDs
@@ -134,10 +142,18 @@ class JedAI(nn.Module):
 
         eos = eos_token_id if eos_token_id is not None else self.config.eos_token_id
 
+        max_len = self.config.max_seq_len
+        cache: Optional[KVCache] = None
         for step in range(max_new_tokens):
-            # Crop context to max_seq_len
-            ctx = input_ids[:, -self.config.max_seq_len:]
-            logits, _ = self.forward(ctx)
+            if not use_cache:
+                logits, _ = self.forward(input_ids[:, -max_len:])  # crop to max_seq_len
+            elif cache is None or cache.seq_len >= max_len:
+                # Prefill (or window full: RoPE positions are absolute, so the
+                # cropped window has to be re-encoded from position 0).
+                cache = KVCache(self.config.n_layers)
+                logits, _ = self.forward(input_ids[:, -max_len:], kv_cache=cache)
+            else:
+                logits, _ = self.forward(input_ids[:, -1:], kv_cache=cache)
             next_logits = logits[:, -1, :].clone()  # (1, vocab_size)
 
             # Block EOS until we've produced at least min_new_tokens so short,

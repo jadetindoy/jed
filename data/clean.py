@@ -88,20 +88,55 @@ def normalize_whitespace_code(text: str) -> str:
     return "\n".join(cleaned_lines)
 
 
+_WIKITEXT_HEADER = re.compile(r"^\s*(?:= )+(.+?)(?: =)+\s*$")
+
+
+def detokenize_wikitext(text: str) -> str:
+    """Undo WikiText-103's tokenized formatting so the model learns normal prose.
+
+    WikiText ships as ``real @-@ time`` / ``1 @,@ 000`` / ``Japan , it is`` with
+    ``= = Section = =`` headers. Left in, a model trained on it writes the same
+    way (the artifacts leaked into the 50M checkpoint's output).
+    """
+    lines = []
+    for line in text.split("\n"):
+        # Number/word joiners: "real @-@ time" -> "real-time", "1 @,@ 000" -> "1,000"
+        line = re.sub(r" @([-,.])@ ", r"\1", line)
+        m = _WIKITEXT_HEADER.match(line)
+        if m:
+            line = m.group(1).strip()
+        else:
+            # Space before closing punctuation: "Japan , it" -> "Japan, it"
+            line = re.sub(r" ([.,;:!?%)\]}])", r"\1", line)
+            # Space after opening brackets: "( Japanese" -> "(Japanese"
+            line = re.sub(r"([(\[{]) ", r"\1", line)
+            # Contractions / possessives: "don 't", "Sega 's" -> "don't", "Sega's"
+            line = re.sub(r" (n't|'s|'re|'ve|'ll|'d|'m)\b", r"\1", line)
+            # Quoted spans: '" Nameless "' -> '"Nameless"'
+            line = re.sub(r'" ([^"]*?) "', r'"\1"', line)
+        lines.append(line)
+    return "\n".join(lines)
+
+
 def remove_urls(text: str, placeholder: str = "") -> str:
     """Optionally replace URLs with a placeholder."""
     url_pattern = re.compile(r"https?://\S+|www\.\S+")
     return url_pattern.sub(placeholder, text)
 
 
-def clean_document(text: str, remove_url: bool = False, code: bool = False) -> str:
+def clean_document(
+    text: str, remove_url: bool = False, code: bool = False, wikitext: bool = False
+) -> str:
     """Apply the full cleaning pipeline to a single document string.
 
     When ``code=True``, indentation is preserved (URLs are never stripped
     from code, since they may be meaningful, e.g. in comments/imports).
+    When ``wikitext=True``, WikiText formatting artifacts are undone first.
     """
     text = normalize_unicode(text)
     text = remove_control_characters(text)
+    if wikitext:
+        text = detokenize_wikitext(text)
     if code:
         text = normalize_whitespace_code(text)
     else:
@@ -194,10 +229,15 @@ def process_directory(
             log.warning(f"Could not read {path}: {exc}")
             continue
 
+        # WikiText shards (from data/download_dataset.py) are named wikitext-*.
+        is_wikitext = path.name.lower().startswith("wikitext")
+
         kept_docs: list[str] = []
         for raw in raw_docs:
             docs_total += 1
-            cleaned = clean_document(raw, remove_url=remove_url, code=code)
+            cleaned = clean_document(
+                raw, remove_url=remove_url, code=code, wikitext=is_wikitext
+            )
 
             if len(cleaned) < min_chars:
                 skipped_short += 1

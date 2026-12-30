@@ -164,10 +164,9 @@ polish/scaling fixes, not rewrites.
   stable than fp16 and avoids GradScaler headaches.
 
 **Do before serving/latency matters (Phase 9):**
-- **KV cache in `generate()`.** Today each new token re-runs the full forward over
-  the whole context → O(T²) and slow. A KV cache is the standard fix and makes chat
-  feel real-time. Also add **streaming** output (token-by-token) — it *feels* far
-  more alive even at the same speed.
+- ~~**KV cache in `generate()`.**~~ Done (`model/attention.py::KVCache`). Still
+  worth adding **streaming** output (token-by-token) — it *feels* far more alive
+  even at the same speed.
 - **`generate()` is batch-1 only** (`next_token.item() == eos`). Fine for `chat.py`;
   revisit if you serve batched requests.
 

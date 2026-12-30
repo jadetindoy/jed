@@ -145,8 +145,7 @@ you scale (details + rationale in [FINETUNING.md](FINETUNING.md#recommendations)
    stably if the residual output projections (`attn.o_proj`, `ffn.down_proj`) are
    scaled by `1/sqrt(2 * n_layers)` (GPT-2 / LLaMA practice). Low-risk, high-value
    before the 3B/7B runs.
-2. **No KV cache in `generate()`.** Fine for training; it makes chat inference
-   O(T²). Add a KV cache when you care about latency (Phase 9 serving).
+2. ~~**No KV cache in `generate()`.**~~ Done — see `model/attention.py::KVCache`.
 
 ---
 

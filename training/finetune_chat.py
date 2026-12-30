@@ -12,7 +12,7 @@ chat-tuned checkpoint.
 Usage:
     python -m training.finetune_chat \
         --base_checkpoint checkpoints/free/ckpt_0003000.pt \
-        --data data/dialogue/conversations.txt \
+        --data data/dialogue/conversations.txt data/dialogue_curated \
         --output_dir checkpoints/chat \
         --epochs 3
 """
@@ -26,7 +26,7 @@ from pathlib import Path
 import torch
 import torch.nn as nn
 from tokenizers import Tokenizer as HFTokenizer
-from torch.utils.data import DataLoader, Dataset
+from torch.utils.data import DataLoader, Dataset, random_split
 from tqdm import tqdm
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
@@ -36,6 +36,7 @@ from model.model import JedAI
 from tokenizer.chat_template import encode_for_training, iter_conversations
 from training.checkpoint import load_checkpoint, save_checkpoint
 from training.optimizer import build_optimizer
+from training.scheduler import apply_lr, get_lr
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s | %(levelname)s | %(message)s")
 log = logging.getLogger(__name__)
@@ -60,22 +61,25 @@ class ChatDataset(Dataset):
 
     def __init__(
         self,
-        data_path: str,
+        data_paths: list[str],
         tokenizer: HFTokenizer,
         max_seq_len: int,
         ignore_id: int,
     ) -> None:
         self.examples: list[tuple[list[int], list[int]]] = []
 
-        for messages in iter_conversations(data_path):
-            ids, labels = encode_for_training(messages, tokenizer, max_seq_len, ignore_id)
-            if not ids or all(lbl == ignore_id for lbl in labels):
-                continue  # empty, or truncation left no assistant tokens to train on
-            self.examples.append((ids, labels))
+        for data_path in data_paths:
+            before = len(self.examples)
+            for messages in iter_conversations(data_path):
+                ids, labels = encode_for_training(messages, tokenizer, max_seq_len, ignore_id)
+                if not ids or all(lbl == ignore_id for lbl in labels):
+                    continue  # empty, or truncation left no assistant tokens to train on
+                self.examples.append((ids, labels))
+            log.info(f"  {data_path}: {len(self.examples) - before:,} conversations")
 
         if not self.examples:
             raise ValueError(
-                f"No usable conversations found in {data_path}. Expected JSONL "
+                f"No usable conversations found in {data_paths}. Expected JSONL "
                 '({"messages": [...]}) or legacy <|user|>/<|assistant|> blocks.'
             )
 
@@ -120,13 +124,19 @@ def load_base_model(checkpoint: str, device: torch.device) -> tuple[JedAI, Model
 def main() -> None:
     p = argparse.ArgumentParser(description="Fine-tune JedAI on conversations (chat tuning)")
     p.add_argument("--base_checkpoint", required=True, help="Pretrained base .pt checkpoint")
-    p.add_argument("--data", default="data/dialogue/conversations.txt")
+    p.add_argument("--data", nargs="+", default=["data/dialogue/conversations.txt"],
+                   help="One or more conversation files/directories, e.g. "
+                        "data/dialogue/conversations.txt data/dialogue_curated")
     p.add_argument("--tokenizer", default="tokenizer/tokenizer.json")
     p.add_argument("--output_dir", default="checkpoints/chat")
     p.add_argument("--epochs", type=int, default=3)
     p.add_argument("--batch_size", type=int, default=8)
     p.add_argument("--lr", type=float, default=5e-5)  # low LR: don't wreck the base
     p.add_argument("--grad_clip", type=float, default=1.0)
+    p.add_argument("--warmup_frac", type=float, default=0.03,
+                   help="Fraction of steps for linear LR warmup (then cosine decay to lr/10)")
+    p.add_argument("--val_frac", type=float, default=0.02,
+                   help="Held-out fraction of conversations for eval loss (0 = off)")
     p.add_argument("--save_every", type=int, default=300,
                    help="Save a checkpoint every N steps (crash insurance)")
     args = p.parse_args()
@@ -143,12 +153,21 @@ def main() -> None:
     ds = ChatDataset(args.data, tok, max_seq_len=cfg.max_seq_len, ignore_id=cfg.pad_token_id)
     log.info(f"Loaded {len(ds):,} conversations (loss masked to assistant replies)")
 
+    collate = make_collate(pad_id=cfg.pad_token_id, ignore_id=cfg.pad_token_id)
+    n_val = int(len(ds) * args.val_frac)
+    val_loader = None
+    if n_val > 0:
+        ds, val_ds = random_split(ds, [len(ds) - n_val, n_val],
+                                  generator=torch.Generator().manual_seed(0))
+        val_loader = DataLoader(val_ds, batch_size=args.batch_size, collate_fn=collate)
+        log.info(f"Held out {n_val:,} conversations for eval")
+
     loader = DataLoader(
         ds,
         batch_size=args.batch_size,
         shuffle=True,
         pin_memory=torch.cuda.is_available(),
-        collate_fn=make_collate(pad_id=cfg.pad_token_id, ignore_id=cfg.pad_token_id),
+        collate_fn=collate,
     )
 
     # 3. Optimizer (low LR continued training)
@@ -160,7 +179,20 @@ def main() -> None:
     model.train()
     step = 0
     total_steps = args.epochs * len(loader)
+    warmup_steps = int(total_steps * args.warmup_frac)
     log.info(f"Fine-tuning for {args.epochs} epoch(s) = {total_steps} steps")
+
+    @torch.no_grad()
+    def evaluate() -> float:
+        model.eval()
+        total, n = 0.0, 0
+        for vb in val_loader:
+            with torch.amp.autocast("cuda" if use_cuda else "cpu", enabled=use_cuda):
+                _, vloss = model(vb["input_ids"].to(device), labels=vb["labels"].to(device))
+            total += vloss.item()
+            n += 1
+        model.train()
+        return total / max(n, 1)
 
     pbar = tqdm(total=total_steps, desc="Chat fine-tune", unit="step", dynamic_ncols=True)
     for epoch in range(args.epochs):
@@ -168,6 +200,9 @@ def main() -> None:
             input_ids = batch["input_ids"].to(device)
             labels = batch["labels"].to(device)
 
+            # Warmup then cosine decay: a flat LR from step 0 jolts the base model's
+            # weights (Adam's first updates are the largest) and forgets pretraining.
+            apply_lr(optimizer, get_lr(step, warmup_steps, total_steps, args.lr, args.lr / 10))
             optimizer.zero_grad(set_to_none=True)
             with torch.amp.autocast("cuda" if use_cuda else "cpu", enabled=use_cuda):
                 _, loss = model(input_ids, labels=labels)
@@ -188,6 +223,11 @@ def main() -> None:
             if step % args.save_every == 0:
                 save_checkpoint(model=model, optimizer=optimizer, step=step,
                                 config=cfg.to_dict(), output_dir=args.output_dir, tag="chat")
+        if val_loader is not None:
+            val_loss = evaluate()
+            log.info(f"epoch {epoch+1}: val_loss={val_loss:.4f} "
+                     f"val_ppl={math.exp(min(val_loss, 20)):.1f}  "
+                     "(stop adding epochs once this rises)")
     pbar.close()
 
     # 5. Save the chat-tuned model

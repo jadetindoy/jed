@@ -391,8 +391,9 @@ Test the result: `python chat.py --checkpoint checkpoints/chat/ckpt_chat.pt --ch
 - **`inference/generate.py` — `Generator`**: loads a checkpoint (rebuilding
   `ModelConfig` from the ckpt's embedded config) + `tokenizer.json`, runs
   autoregressive generation with `inference/sampling.py` (temperature, top-k,
-  top-p). **No KV cache yet** — every new token re-runs the full context. This
-  is the #1 inference performance item on the backlog.
+  top-p). `JedAI.generate` uses a **KV cache** (`model/attention.py::KVCache`):
+  each new token runs only itself through the model (O(T) instead of O(T²));
+  output is token-identical to the uncached path (`tests/test_kv_cache.py`).
 - **`chat.py`** — interactive CLI; auto-finds the newest checkpoint; `--chat`
   enables the chat template.
 - **`inference/api.py`** — FastAPI server: `POST /complete`, `POST /chat`,
@@ -461,8 +462,8 @@ so regressions are catchable.
    feeds a 50M model at ~11 epochs for the planned 300M run; target ~1B tokens
    for a respectable 50M, ~6B for 300M. Tagalog & Chinese are severely
    under-covered for the multilingual goal (use `data/build_vault.py` to see gaps).
-2. **KV cache** in `model/attention.py` + `Generator` — biggest inference win;
-   also the prerequisite for speculative decoding to pay off.
+2. ~~**KV cache**~~ — done for `generate()`. Still TODO: wire it into
+   `inference/speculative.py` so verify passes stop re-running the prefix.
 3. **`<|system|>` special token** — needed for personas; a tokenizer change, so
    schedule it with the next major version's tokenizer retrain (32k planned).
 4. **Depth-scaled residual init + bf16 autocast** in trainer — cheap training
